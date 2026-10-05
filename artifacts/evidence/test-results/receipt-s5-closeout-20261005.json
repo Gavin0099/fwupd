@@ -1,0 +1,17 @@
+{
+  "receipt_schema": "test_evidence_receipt.v0.1",
+  "status": "report_only",
+  "command": "sg docker -c \"docker exec fwupd-p40w-s5-ubuntu2404-20261005 bash -c 'cd /tmp/fwupd-s5-build && meson test genesys-self-test fu-engine-test --print-errorlogs'\"",
+  "exit_code": 0,
+  "started_at": "2026-10-05T10:28:55Z",
+  "finished_at": "2026-10-05T10:28:57Z",
+  "runner": "container:fwupd-p40w-s5-ubuntu2404-20261005",
+  "linked_commit": "48879ef1afb556f33704f071c13e6e9020e033bb",
+  "output_artifacts": [
+    "artifacts/evidence/test-results/receipt-s5-closeout-20261005.txt"
+  ],
+  "cannot_claim": [
+    "semantic correctness of the tested behavior",
+    "receipt authenticity: every field is fabricatable by a direct writer"
+  ]
+}

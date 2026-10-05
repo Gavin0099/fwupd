@@ -1,0 +1,20 @@
+# Active Task
+
+> Owner-selected current-state summary candidate for 2026-10-02. This is an operational status projection, not independent evidence or authorization; current human instructions govern device operations. The exact predecessor remains at `memory/archive/active_task_20261001_pre_cutover.md` (SHA-256 `7db715bc1c53f3ab6fdb324e7598961c81d4ee249abd64cf5eeac3886645ff82`).
+
+## Current Status
+
+- P40 Genesys: `git status --short -- plugins/genesys` on 2026-10-02 showed four modified, uncommitted files: `fu-genesys-usbhub-device.c`, `fu-genesys-usbhub-device.h`, `fu-self-test.c`, and `genesys.quirk`. Source anchors: `plugins/genesys/genesys.quirk` sets P40 `RemoveDelay=40000`; `plugins/genesys/fu-genesys-usbhub-device.c` reapplies it after setup and device replacement; `plugins/genesys/fu-self-test.c` asserts P40=40000 ms and non-P40=5000 ms; `src/fu-device-list.c` waits using the maximum delay of devices awaiting replug. No durable run receipt for the added test was found. The live device-list delay remains unverified. Do not coldplug the dock solely to inspect it; setup can enter ISP mode. Prefer source/container validation of setup, replacement, and replug-delay aggregation, or a controlled non-writing probe with a reliable recovery path.
+- USB selective suspend was left disabled after `--uss=d`; its pre-run value is unknown and restoration is not claimed. Historical source: `memory/2026-09-23.md`.
+- The 2026-10-01 L2 attempt returned `rc=3` at attach after a 5000 ms replug wait. The retained pre/post dumps were byte-identical and a later descriptor baseline passed; neither establishes update success or proves an effective rewrite. The post-run provenance summary and its limitations are recorded in `artifacts/evidence/p40-l2-update-attempt-20261001.md` and `memory/2026-10-01.md`; the summary is not a contemporaneous signed receipt. The static write-path review records bank1 erase-first with no bank switch or rollback in `memory/2026-09-30.md`. That write authorization was consumed; no further firmware write without renewed explicit owner authorization, verified package provenance, and current pre-write safeguards.
+- P40 S3 remains partial; full S3 PASS and hardware-update correctness are not claimed. Preserve the existing topology, HID-proxy, and mode-transition boundaries in `PLAN.md` and the dated evidence.
+- Three Docker prerequisite obligations remain `pending` in their current ledger records: `MEM-OBL-00CB5E8FBB19229D` at `memory/.pending_memory_obligations/01a0f1d3-a92b-74b3-a2a6-60882a33078b/MEM-OBL-00CB5E8FBB19229D.json`, `MEM-OBL-7C719C7B8C40F717` at `memory/.pending_memory_obligations/01a0f1ca-1877-71b3-b056-a5d8301925b3/MEM-OBL-7C719C7B8C40F717.json`, and `MEM-OBL-DE6E16ADFFF19BFC` at `memory/.pending_memory_obligations/01a0f1e0-3e29-7ef3-9e42-ea11669fac72/MEM-OBL-DE6E16ADFFF19BFC.json`. Do not resolve or rewrite these ledgers based on a different later container result.
+- Local governance state: parent commit `0ad98b94dcf4c5e50554c73be2cdc494794a6539` points to framework commit `b1342c3abc5d1c7b1bbf52dca27721c6e492a190`, matching `governance/framework.lock.json`. The last recorded adoption maturity is partial because `validator_surface` is missing (`memory/evidence/active-task-cutover-20261001.md`); do not claim full adoption. Remote delivery and current maturity were not revalidated for this summary.
+- PLAN reconciliation is deferred because `git status --short -- PLAN.md` showed that `PLAN.md` is modified; this cutover does not edit it.
+
+## Next Steps
+
+1. Use source/container-only validation to determine why the 2026-10-01 transaction waited 5000 ms despite the P40 40000 ms configuration. Do not coldplug the dock just to read the value.
+2. Do not write firmware without renewed explicit owner authorization, verified package provenance, and current recovery safeguards.
+
+Historical session records remain in their dated daily files. The cutover preservation matrix is at `memory/evidence/active-task-cutover-20261001.md`; no dated history or obligation ledger is replaced by this summary.
