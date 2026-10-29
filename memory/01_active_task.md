@@ -20,3 +20,5 @@
 Historical session records remain in their dated daily files. The cutover preservation matrix is at `memory/evidence/active-task-cutover-20261001.md`; no dated history or obligation ledger is replaced by this summary.
 
 - 2026-10-05 supersedes the P40 Genesys bullet above: S5 software closed out; local commits 32ac6525e, 832e73fe7, 1001cd140 (genesys RemoveDelay 40000 via quirk, fallback only when still default 5000; CLI duplicate-device fix) and governance pin 48879ef1a; E3 write rc=0 at the effective 40000 ms window; hardware reliability, USB3/1154 and release readiness NOT CLAIMED; nothing pushed yet; see memory/2026-10-05.md <!-- memory_record_projection:active-task-summary:dae07d7761bb2b718554bc8e023466556b9463dd7e96256b23c7c60900d40c5c -->
+
+- P34 hid-transport verified on 1122/1123; F07/F09/final report open <!-- memory_record_projection:active-task-summary:4037b33b16faa40b77de709c7fa8464c71c0d2b72f29c47a7092c17eb3172295 -->
