@@ -1,0 +1,5 @@
+Idle?
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+Decompressing?
+Idle?
+firmware or metadata signature missing or not trusted; set OnlyTrusted=false in /tmp/f08a/etc/fwupd/fwupd.conf ONLY if you are a firmware developer

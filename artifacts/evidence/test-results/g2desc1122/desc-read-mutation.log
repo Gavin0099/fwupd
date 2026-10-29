@@ -1,0 +1,12 @@
+mutant  1 KILLED   BM_REQUEST_TYPE = 0x80
+mutant  2 KILLED   GET_DESCRIPTOR = 0x06
+mutant  3 KILLED   (ord("U") << 8) | 0
+mutant  4 KILLED   if value != want:
+mutant  5 KILLED   break  # STOP-ON-FAILURE
+mutant  6 KILLED   if req not in allowed:
+mutant  7 KILLED   if not execute:
+mutant  8 KILLED   if after != before and code == 0:
+mutant  9 KILLED   if typ == "Ii":
+mutant 10 KILLED   if seen == 0:
+mutant 11 KILLED   tok[4] != "0" or len(tok) < 6
+11 of 11 killed

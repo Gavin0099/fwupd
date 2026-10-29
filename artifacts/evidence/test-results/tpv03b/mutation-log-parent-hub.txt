@@ -1,0 +1,16 @@
+Parent-hub PID check (GenesysParentHubPid) mutation check (offline, container build /tmp/fwupd-s5-build, no hardware)
+Each mutant changed one condition in fu-genesys-usbhub-device.c, rebuilt, ran genesys-self-test, then the source was restored.
+The test binary aborts on the first failing assertion, so only the first failing test is shown, not every test that would fail.
+
+P1 parent PID comparison dropped                    -> KILLED  tpv/parent-hub (skipped level / swapped neighbour accepted)
+P2 parent VID comparison dropped                    -> KILLED  tpv/parent-hub (foreign VID accepted)
+P3 hub without require-hid-proxy skips the check    -> KILLED  tpv/parent-hub-entries
+P4 quirk value not stored (field stays 0)           -> KILLED  tpv/parent-hub-quirk
+P5 unresolved parent accepted in ensure_parent_hub  -> KILLED  tpv/parent-hub-entries
+P6 call in fu_genesys_usbhub_device_setup removed   -> SURVIVED (setup needs a real USB device; not exercised)
+P7 check after verify_hid_proxy success removed     -> SURVIVED (the bound-HID success path is not reachable with fakes)
+
+5/7 killed, 2 survived by design of the offline harness. Not claimed: setup and the post-HID gate are wired correctly.
+After restore: genesys-self-test 26 TAP lines ok (25 pass, 1 skip), meson genesys-self-test and fu-engine-test OK.
+Not covered: the real parent VID/PID populated by the udev/libusb backend on hardware; fake devices have no backend, so
+the resolver is only seen failing closed (NOT_SUPPORTED mapped to "parent hub topology cannot be resolved").

@@ -1,0 +1,45 @@
+fwupdmgr local-install exit: 0 (expected 0)
+replug wait: 11s; topology vs baseline: 0 diff lines (expected 0)
+version in the daemon after the install: 87.16 (expected 87.16); bcdDevice after: 1-4.1 17ef:1122 bcdDevice=8716 (expected 8716)
+--- fwupdmgr output (last lines) ---
+Verifying…: 82.3%
+Verifying…: 82.0%
+Verifying…: 82.3%
+Verifying…: 82.0%
+Verifying…: 82.3%
+Verifying…: 82.0%
+Verifying…: 82.3%
+Restarting device…: 82.3%
+Waiting…: 82.3%
+Waiting…: 99.0%
+Waiting…: 100.0%
+Successfully installed firmware
+--- engine path in the daemon log (trust, reinstall, version) ---
+      1 10:45:33.087 FuConfig             default config, ignoring [fwupd] OnlyTrusted=true
+      1 10:45:33.723 FuPluginDell         failed to find com.dell-wmi-sysman.AllowBiosDowngrade in cache
+      1 10:45:34.044 FuStruct             FuStructCabFolder:
+      1 10:45:34.045 FuJcat               GnuTLS: There was a non-CA certificate in the trusted list: O=P34WD-40 test only,CN=P34 F04 test signing key.
+      1 10:45:34.046 FuJcat               GnuTLS: There was a non-CA certificate in the trusted list: O=P34WD-40 test only,CN=P34 F04 test signing key.
+      1 10:45:53.088 FuPluginDell         failed to find com.dell-wmi-sysman.AllowBiosDowngrade in cache
+      1   Flags:                trusted-payload|trusted-metadata
+      1   nr_folders: 0x1
+--- history (UpdateState / version lines) ---
+  │   Previous version:   87.16
+  │   Update State:       Success
+        New version:      87.16
+kernel usb/xhci error lines (informational, the reset disconnects are expected): 6
+daemon log error/fail lines: 42
+--- bank decision in the daemon log ---
+      6       BackupHubFwBank1: false
+      3       Bank1Ver:         0x8716
+      6       Bank2Addr:        0x8000
+      3       Bank2Ver:         0x8716
+      6   RunningBank:          bank1
+--- HID command payloads ---
+erase 4083 0120 s0 01 0000, s = 0..7 (expect 8): 8
+write command 4083 0000 0000 ... (expect 1): 1
+other 4083 payloads (expect 0): 0
+ISP_ENTER 4081 0100 (>=1, enumeration counts too): 5   reset 4081 0300 (expect >=1, normally 1): 1   ISP_EXIT 4081 0200 (expect 0): 0
+flash reads c082 ....: 38
+WRITE HEALTH (fwupdmgr exit 0, topology = baseline): PASS
+WRITE EVIDENCE (8 erase + 1 write command, no other 4083, >=1 reset): PASS

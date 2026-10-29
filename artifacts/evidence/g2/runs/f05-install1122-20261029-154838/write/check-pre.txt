@@ -1,0 +1,13 @@
+PASS plugin uefi_capsule is disabled
+PASS plugin uefi_recovery is disabled
+PASS plugin genesys is enabled
+PASS no uefi_capsule / uefi_recovery device in the list
+INFO device genesys USB HID DEVICE 3e3a7b6582a010da5b343fcb34c655b3394be4a9 1.0
+INFO device genesys USB2.1 Hub a6ac74eb9d266e92632936d19976d755b043b55c 87.16
+PASS exactly one device carries the 1122 GUID 86123aec-72f8-5b77-94ff-d07116d47de3 (found 1)
+PASS device plugin 'genesys'
+PASS device version '87.16' (expected 87.16)
+PASS flags ['updatable', 'can-verify', 'can-verify-image', 'dual-image', 'unsigned-payload', 'can-emulation-tag'] contain updatable
+PASS problems []
+PASS DeviceId a6ac74eb9d266e92632936d19976d755b043b55c is a 40-hex id
+INFO DeviceId a6ac74eb9d266e92632936d19976d755b043b55c (F02: a6ac74eb9d266e92632936d19976d755b043b55c, same)

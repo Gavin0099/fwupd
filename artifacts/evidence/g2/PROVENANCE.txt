@@ -1,0 +1,37 @@
+P34WD-40 G2 evidence set, collected 2026-10-29 into branch ws/p34wd40 (local only, not pushed).
+
+Sources
+- Top-level scripts, tests and receipts: 49 files tracked on branch tpv03a-test-repair at e09e6a3e2
+  (worktree /home/gene/proj/fwupd-p40w-tpv03a, clean against HEAD when copied), minus three plan
+  documents that were never evidence and stay on that branch (g2-run4-runbook-DRAFT.md was added back
+  later because PLAN.md cites it by path):
+  g2-1122-desc-read-plan-DRAFT.md, g2-run4-runbook-DRAFT.md, g2-run3-runbook.md (the last one names
+  an SSH client address).
+- Nine untracked scripts from the same worktree, copied unchanged: g2-f04-prep-offline.sh,
+  g2-f04-daemon-install-1123.sh, g2-f05-daemon-install-1122.sh, g2-f06-daemon-install-1121.sh,
+  g2-f08a-offline.sh, g2-f10-daemon-identify.sh, g2-f10-daemon-install-1123.sh,
+  g2-f10-daemon-install-1122.sh, g2-f10-prep-offline.sh. g2-f10-prep-offline.sh was edited by the
+  owner after the agent's last read; its sha256 here equals the source file's.
+- runs/: small verdict and summary files from /home/gene/p34run run directories (verdict*, *VERDICT*,
+  run-info, topo-*, SHA256SUMS, check*, steps, daemon-state, device-id, exit-code, co-requests,
+  code-order, hid-set-report-heads, f08a summaries and engine/*.out), each at most 40000 bytes.
+  A run directory without a verdict file (for example f04-install1123-20261029-153006 and
+  f10-install1123-20261029-183711) did not finish; the reason is not recorded in this directory.
+
+- Outside this directory, copied from the same branch and commit because PLAN.md cites them by path:
+  artifacts/evidence/test-results/{g2desc1121d,g2desc1121d-v2replay,g2desc1122,g2desc1122c,g2dump1123,
+  g2dump2-1123,g2dump3-1122,g2dump4-1121,g2hubtoken,g2run4,g2run6,g2run7,g2token,g2w1write1123,tpv03b}
+  and artifacts/evidence/c04/build-p34-cabs.sh. Their kernel journals contain the host name
+  gene-NUC8i5BEH; the USB serial number fields read 0.
+
+Not in git (see /home/gene/backups/p34wd40-evidence/)
+- firmware cabinets, flash dumps, bundles, daemon logs, fwupdtool logs, usbmon captures, kernel
+  journals, work/ caches and the throw-away signing key and certificate.
+
+Checks done before copying
+- grep over the copied files found no private key, token, password, e-mail address, private IP,
+  MAC address or USB serial number. /home/gene paths and the host sysfs paths do appear.
+- bash -n passes on every .sh file.
+
+Integrity: SHA256SUMS.workspace lists every file in this directory except itself.
+Everything here is evidence of what was run. It is not proof that the hubs update correctly.

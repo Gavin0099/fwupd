@@ -1,0 +1,10 @@
+post-write dump: exit 0 (expected 0), size 262144 (expected 262144), sha256 8c44d6b1525c027553bb117b962c25d9c315eb2df698130d11d702f1c078afe2
+non-FF bytes: 57222 (expected > 0)   'Flash ID: c8 40 12' lines: 1 (expected >= 1)
+replug wait: 11s; topology vs baseline: 0 diff lines (expected 0)
+HID SET_REPORT: ISP_ENTER 1, reset 1, erase/write 4083xxxx 0 (expected 0)
+kernel usb/xhci error lines (informational): 3
+bank1 head equals the 88.17 image: yes; bank2 equals the C05b dump: yes
+information: differing bytes vs the C05b dump (= expected post-write flash, 8c44d6b1525c027553bb117b962c25d9c315eb2df698130d11d702f1c078afe2): 0  (0 = the whole flash is unchanged)
+information: differing bytes vs the ORIGINAL Dump #1 (e2e48fc73791a41616e6f648ecdb843384319f3820e3b1f70773d69a0cfd127c): 57230
+POST-DUMP HEALTH: PASS
+WRITTEN RANGE (bank1 = image, bank2 = C05b dump): PASS

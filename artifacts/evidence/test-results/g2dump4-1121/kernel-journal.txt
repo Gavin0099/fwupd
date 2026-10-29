@@ -1,0 +1,93 @@
+Oct 28 13:37:57 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:F00F.0192: hiddev1,hidraw1: USB HID v1.01 Device [Lenovo MonitorController] on usb-0000:00:14.0-4.6/input0
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:F00F.0193: hiddev1,hidraw1: USB HID v1.01 Device [Lenovo MonitorController] on usb-0000:00:14.0-4.6/input0
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 1-4: USB disconnect, device number 58
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 1-4.1: USB disconnect, device number 67
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 1-4.1.2: USB disconnect, device number 68
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: USB disconnect, device number 70
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 1-4.1.5: USB disconnect, device number 69
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 1-4.4: USB disconnect, device number 60
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 1-4.6: USB disconnect, device number 62
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 2-4: USB disconnect, device number 88
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 2-4.1: USB disconnect, device number 93
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 2-4.1.2: USB disconnect, device number 94
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: r8152-cfgselector 2-4.3: USB disconnect, device number 90
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: r8152 2-4.3:1.0 enx00e04c680036: Stop submitting intr, status -108
+Oct 28 13:37:59 gene-NUC8i5BEH kernel: usb 1-4: new high-speed USB device number 71 using xhci_hcd
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4: New USB device found, idVendor=17ef, idProduct=1121, bcdDevice=86.24
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4: Product: USB2.1 Hub
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4: Manufacturer: GenesysLogic
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: hub 1-4:1.0: USB hub found
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: hub 1-4:1.0: 7 ports detected
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4: new SuperSpeed USB device number 95 using xhci_hcd
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4: New USB device found, idVendor=17ef, idProduct=1124, bcdDevice=86.24
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4: Product: USB3.2 Hub
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4: Manufacturer: GenesysLogic
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: hub 2-4:1.0: USB hub found
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: hub 2-4:1.0: 3 ports detected
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.1: new high-speed USB device number 72 using xhci_hcd
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.1: New USB device found, idVendor=17ef, idProduct=1122, bcdDevice=87.16
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.1: Product: USB2.1 Hub
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.1: Manufacturer: GenesysLogic
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: hub 1-4.1:1.0: USB hub found
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: hub 1-4.1:1.0: 5 ports detected
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4.1: new SuperSpeed USB device number 96 using xhci_hcd
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4.1: New USB device found, idVendor=17ef, idProduct=1125, bcdDevice=87.16
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4.1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4.1: Product: USB3.2 Hub
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 2-4.1: Manufacturer: GenesysLogic
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: hub 2-4.1:1.0: USB hub found
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: hub 2-4.1:1.0: 4 ports detected
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.4: new full-speed USB device number 73 using xhci_hcd
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.4: not running at top speed; connect to a high speed hub
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.4: New USB device found, idVendor=0bda, idProduct=1299, bcdDevice= 0.16
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.4: Product: HID Device
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.4: Manufacturer: Realtek
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.4: SerialNumber: BCDEFGHI
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: hid-generic 0003:0BDA:1299.0194: hiddev0,hidraw0: USB HID v1.11 Device [Realtek HID Device] on usb-0000:00:14.0-4.4/input0
+Oct 28 13:38:00 gene-NUC8i5BEH kernel: usb 1-4.1.2: new high-speed USB device number 74 using xhci_hcd
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.2: New USB device found, idVendor=17ef, idProduct=1123, bcdDevice=88.17
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.2: Product: USB2.1 Hub
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.2: Manufacturer: GenesysLogic
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: hub 1-4.1.2:1.0: USB hub found
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: hub 1-4.1.2:1.0: 4 ports detected
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.6: new high-speed USB device number 75 using xhci_hcd
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.6: New USB device found, idVendor=17ef, idProduct=f00f, bcdDevice= 1.00
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.6: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.6: Product: MonitorController
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.6: Manufacturer: Lenovo
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.6: SerialNumber: BCDEFGHI
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:F00F.0195: hiddev1,hidraw1: USB HID v1.01 Device [Lenovo MonitorController] on usb-0000:00:14.0-4.6/input0
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.1.2: new SuperSpeed USB device number 97 using xhci_hcd
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.1.2: New USB device found, idVendor=17ef, idProduct=1126, bcdDevice=88.17
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.1.2: Product: USB3.2 Hub
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.1.2: Manufacturer: GenesysLogic
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: hub 2-4.1.2:1.0: USB hub found
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: hub 2-4.1.2:1.0: 3 ports detected
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.5: new high-speed USB device number 76 using xhci_hcd
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.5: New USB device found, idVendor=17ef, idProduct=4c41, bcdDevice= 1.00
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.5: New USB device strings: Mfr=0, Product=1, SerialNumber=2
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.5: Product: USB_HID_DEVICE
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.5: SerialNumber: BCDEFGHI
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C41.0196: hiddev2,hidraw2: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.5/input0
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: new high-speed USB device number 77 using xhci_hcd
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: New USB device found, idVendor=17ef, idProduct=4c42, bcdDevice= 1.00
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: New USB device strings: Mfr=0, Product=1, SerialNumber=2
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: Product: USB_HID_DEVICE
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: SerialNumber: BCDEFGHI
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C42.0197: hiddev3,hidraw3: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.2.4/input0
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.3: new SuperSpeed USB device number 98 using xhci_hcd
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.3: Int endpoint with wBytesPerInterval of 8 in config 2 interface 0 altsetting 0 ep 131: setting to 16
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.3: Int endpoint with wBytesPerInterval of 8 in config 3 interface 0 altsetting 0 ep 131: setting to 16
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.3: New USB device found, idVendor=0bda, idProduct=8156, bcdDevice=31.21
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=7
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.3: Product: USB 10/100 LAN
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.3: Manufacturer: Realtek
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: usb 2-4.3: SerialNumber: 121300E04C680036
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: r8152-cfgselector 2-4.3: reset SuperSpeed USB device number 98 using xhci_hcd
+Oct 28 13:38:01 gene-NUC8i5BEH kernel: r8152 2-4.3:1.0 enx00e04c680036: renamed from eth0

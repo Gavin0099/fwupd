@@ -1,0 +1,22 @@
+exit: exit=0 (expected exit=0)
+dump size: 262144 (expected 262144)
+dump #2 sha256: e2e48fc73791a41616e6f648ecdb843384319f3820e3b1f70773d69a0cfd127c
+dump #1 sha256: e2e48fc73791a41616e6f648ecdb843384319f3820e3b1f70773d69a0cfd127c
+COMPARE: IDENTICAL to Dump #1 (all 262144 bytes)
+topology diff lines: 0
+kernel usb/xhci error lines: 3
+--- HID command payloads (advisory counts, classify by hand) ---
+4083 payloads, erase or write (expect 0): 0
+ISP_ENTER 4081 0100 (>=1): 1   reset 4081 0300 (expect 1): 1   ISP_EXIT 4081 0200 (expect 0): 0
+flash reads c082 ....: 6
+co-requests (count bmRequestType bRequest wValue):
+     16 23 03 0016
+      9 21 09 0300
+      4 23 03 0008
+      4 23 03 0004
+      4 23 01 0014
+      3 23 01 0010
+      3 21 0a 0000
+      2 00 09 0001
+      1 40 81 0001
+      1 01 0b 0001

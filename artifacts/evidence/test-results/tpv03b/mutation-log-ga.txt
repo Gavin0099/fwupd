@@ -1,0 +1,14 @@
+== baseline
+exit=0
+== M5 blank check always false
+not ok /fwupd/genesys/tpv/blank-identity - ERROR:../fwupd-source/plugins/genesys/fu-self-t
+exit=134
+== M6 0xFF counted as non-blank
+not ok /fwupd/genesys/tpv/blank-identity - ERROR:../fwupd-source/plugins/genesys/fu-self-t
+exit=134
+== M7 firmware-side blank check dropped
+exit=0
+== restored
+exit=0
+d153c0d58bf709fb5135a6e2684148fb  fu-genesys-usbhub-device.c
+== M7 note: the firmware-side blank check was an equivalent mutant (a blank firmware identity already fails the device match or the device blank check), so it was removed as unreachable code

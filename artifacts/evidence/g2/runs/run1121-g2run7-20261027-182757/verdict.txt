@@ -1,0 +1,36 @@
+exit: exit=0
+topology diff lines: 0
+kernel usb/xhci error lines: 0
+log: 10:28:18.991 FuPluginGenesys      CFI: GD25Q20C|
+INFO checker g2-usbmon-check v3.0 profile plain
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+NOTE hid SET_REPORT data captured 32 of 64 bytes (usbmon text limit): bytes 8..31 are zero, the rest is not observable
+STOP hid GET_REPORT completion is not status 0 / 64 bytes with data: 0 16 =
+STOP hid SET_REPORT count is 2, expected at most 1
+STOP hid SET_REPORT payload is not 80 06 80 03 00 00 40 00: 4081010000000000
+STOP hid SET_REPORT count is 3, expected at most 1
+STOP hid SET_REPORT payload is not 80 06 80 03 00 00 40 00: c082020500000100
+STOP hid GET_REPORT without the preceding validate_token SET_REPORT: a1_01_0300
+STOP hid SET_REPORT count is 4, expected at most 1
+STOP hid SET_REPORT payload is not 80 06 80 03 00 00 40 00: c082021d00000200
+STOP hid GET_REPORT without the preceding validate_token SET_REPORT: a1_01_0300
+STOP hid SET_REPORT count is 5, expected at most 1
+STOP hid SET_REPORT payload is not 80 06 80 03 00 00 40 00: c082014b00000200
+STOP hid GET_REPORT without the preceding validate_token SET_REPORT: a1_01_0300
+STOP hid SET_REPORT count is 6, expected at most 1
+STOP hid SET_REPORT payload is not 80 06 80 03 00 00 40 00: c082019000000200
+STOP hid GET_REPORT without the preceding validate_token SET_REPORT: a1_01_0300
+STOP hid SET_REPORT count is 7, expected at most 1
+STOP hid SET_REPORT payload is not 80 06 80 03 00 00 40 00: c082029f00000300
+STOP hid GET_REPORT without the preceding validate_token SET_REPORT: a1_01_0300
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+STOP ISP_ENTER count is 0, expected 1
+INFO hid validate_token transaction x0
+INFO other devnums: known 0, unmapped 0, enumeration(devnum 0) 0
+INFO hub setup URBs 20, hid setup URBs 21, warnings 7
+usbmon-check rc=1

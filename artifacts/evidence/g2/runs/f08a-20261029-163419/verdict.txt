@@ -1,0 +1,43 @@
+PASS preflight: no USB/hidraw in the container, sources = P34 tip, binaries = bundle, real CAB checksums
+PASS A: genesys self-test on the P34 tip: 33/33 ok, exit 0 (with the real images)
+PASS item 2 identity (GUID/PROJECT/IC) -> project-compatibility/matrix, project-compatibility/ic-mismatch, project-compatibility/missing-data, identity/cross-model, identity/unknown-identity, identity/check-firmware-not-relaxed, p34/real-images
+PASS item 3 1122/1123 older image not blocked by the plugin -> p34/update-bank, p34/real-images
+PASS item 4 1121 bank rule incl. FORCE/ALLOW_OLDER and banks not read -> p34/bank-runs-target, p34/update-bank, p34/update-bank-flags
+PASS item 5 refusal before ISP_ENTER -> p34/update-bank-flags, hid-proxy/missing
+PASS B: private daemon started and all cases ran in the container
+PASS B: the daemon sees the fake device only: no genesys device, no 17EF device (DEVS 2 fake 1 genesys 0 vid17ef 0)
+PASS B: conf = F04 conf (OnlyTrusted=true) + TestDevices + [test] WriteSupported
+PASS B1: signed CABs carry trusted-payload + trusted-metadata (positive control)
+PASS B1: unsigned and wrong-key CABs carry no trust flag
+PASS B1: payload-tampered CAB lost a trust flag (flags ['trusted-metadata'])
+PASS B1: metadata-tampered CAB lost a trust flag (flags ['trusted-payload'])
+PASS B1: 9 untrusted cases ran (unsigned, payload-tampered, metadata-tampered, wrong key; with and without all flags), got 9
+PASS B1 unsigned                   rc=1 version 1.2.2->1.2.2 install phases 0, 'signature missing or not trusted'
+PASS B1 unsigned-allflags          rc=1 version 1.2.2->1.2.2 install phases 0, 'signature missing or not trusted'
+PASS B1 unsigned-id                rc=1 version 1.2.2->1.2.2 install phases 0, 'signature missing or not trusted'
+PASS B1 tamper-payload             rc=1 version 1.2.2->1.2.2 install phases 0, 'signature missing or not trusted'
+PASS B1 tamper-payload-allflags    rc=1 version 1.2.2->1.2.2 install phases 0, 'signature missing or not trusted'
+PASS B1 tamper-meta                rc=1 version 1.2.2->1.2.2 install phases 0, 'signature missing or not trusted'
+PASS B1 tamper-meta-allflags       rc=1 version 1.2.2->1.2.2 install phases 0, 'signature missing or not trusted'
+PASS B1 wrongkey                   rc=1 version 1.2.2->1.2.2 install phases 0, 'signature missing or not trusted'
+PASS B1 wrongkey-allflags          rc=1 version 1.2.2->1.2.2 install phases 0, 'signature missing or not trusted'
+PASS B2: 12 real-CAB cases ran (6 CABs, with and without device id and all flags), got 12
+PASS B2 real-p34-L1-1121-86.17.cab         rc=3 version 1.2.2->1.2.2 phases 0: Idle? No supported devices found
+PASS B2 real-id-p34-L1-1121-86.17.cab      rc=3 version 1.2.2->1.2.2 phases 0: Decompressing? No supported devices found
+PASS B2 real-p34-L1-1121-86.24.cab         rc=3 version 1.2.2->1.2.2 phases 0: Idle? No supported devices found
+PASS B2 real-id-p34-L1-1121-86.24.cab      rc=3 version 1.2.2->1.2.2 phases 0: Decompressing? No supported devices found
+PASS B2 real-p34-L2-1122-87.10.cab         rc=3 version 1.2.2->1.2.2 phases 0: Idle? No supported devices found
+PASS B2 real-id-p34-L2-1122-87.10.cab      rc=3 version 1.2.2->1.2.2 phases 0: Idle? No supported devices found
+PASS B2 real-p34-L2-1122-87.16.cab         rc=3 version 1.2.2->1.2.2 phases 0: Decompressing? No supported devices found
+PASS B2 real-id-p34-L2-1122-87.16.cab      rc=3 version 1.2.2->1.2.2 phases 0: Idle? No supported devices found
+PASS B2 real-p34-L3-1123-88.10.cab         rc=3 version 1.2.2->1.2.2 phases 0: Idle? No supported devices found
+PASS B2 real-id-p34-L3-1123-88.10.cab      rc=3 version 1.2.2->1.2.2 phases 0: Idle? No supported devices found
+PASS B2 real-p34-L3-1123-88.17.cab         rc=3 version 1.2.2->1.2.2 phases 0: Idle? No supported devices found
+PASS B2 real-id-p34-L3-1123-88.17.cab      rc=3 version 1.2.2->1.2.2 phases 0: Idle? No supported devices found
+PASS B3 control: a signed CAB installs through the same daemon (version 1.2.2->1.2.3, install phases 3), so the zero phases above are a real signal
+PASS B3 older-refused        older CAB refused without ALLOW_OLDER, also with --force: mware is older than installed '1.2.1 < 1.2.3'
+PASS B3 older-refused-force  older CAB refused without ALLOW_OLDER, also with --force: mware is older than installed '1.2.1 < 1.2.3'
+PASS B3 older-allowed: --allow-older lets the older CAB through (version 1.2.3->1.2.2, phases 3)
+PASS C: all 11+11 F06 kernel lines classified against topology, reset time and re-enumeration (xhci-classification.txt)
+PASS D: code order, plugin bank refusal before ISP_ENTER; engine trust/version/requirements while building the release list (code-order.txt)
+RESULT PASS (0 failures)

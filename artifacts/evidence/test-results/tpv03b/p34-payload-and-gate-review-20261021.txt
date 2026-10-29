@@ -1,0 +1,65 @@
+TPV P34WD-40 offline review: payload/version cross-check, hub table, G0/G2 checklist (2026-10-21)
+Method: code reading, the earlier TPV-04 parse, the G1 OS-level inventory and a read-only re-read of the
+local payload files. No fwupd tool was run on hardware, no device node opened, no write, no downgrade.
+
+1. Where each version comes from
+- Payload version: little-endian uint16 at image offset 0x10E (GENESYS_USBHUB_VERSION_OFFSET,
+  plugins/genesys/fu-genesys-common.h), shown as pair-hex "MM.mm" (fu-genesys-usbhub-firmware.c,
+  ensure_version / convert_version, FWUPD_VERSION_FORMAT_PAIR). Re-read from the files on 2026-10-21:
+  0x8617 (L1), 0x8710 (L2), 0x8810 (L3); matches the TPV-04 parse.
+- Version fwupd shows for the device: not read from flash by the plugin. plugins/genesys sets no device
+  version itself, so the generic FuUsbDevice path applies: USB bcdDevice, format BCD
+  (libfwupdplugin/fu-usb-device.c, release != 0 -> set_version_raw). The plugin does read 0x10E from the
+  on-device banks (get_fw_bank_version), but only to choose the bank to write.
+- check_firmware() (plugin) compares PROJECT, mask IC, codesign and addresses; it does not compare versions.
+
+2. Evidence that bcdDevice and the 0x10E field use the same encoding (P40 only)
+- P40 L3 dump (memory/evidence/p40-s3-live-nuc-20260929.md): slots carry 0x8207 at 0x10E and 0x810E,
+  bcdDevice was 82.07.
+- P40 L2 dump: bank1 (0x0) 0x8106, bank2 (0x8000) 0x8107, bcdDevice 81.06. So bcdDevice followed bank1
+  (the bank the hub boots from), not the higher version.
+- NOT verified on P34: that bcdDevice 86.24 / 87.16 / 88.17 equals the flash version field, and which
+  bank each hub runs from. It would need a read-only flash read, which is behind G2.
+
+3. Hub table (USB2 side)
+hub  USB PID  HID below (PID, from G1)  payload IC  payload PROJECT   bcdDevice (G1)  payload ver  if same encoding
+L1   1121     f00f under L1             352510      LNV_P34WD40_L10   86.24           86.17        payload older (-0.07)
+L2   1122     4c41 under L2             352350      LNV_P34WD40_L20   87.16           87.10        payload older (-0.06)
+L3   1123     4c42 under L3             352350      LNV_P34WD40_L30   88.17           88.10        payload older (-0.07)
+payload files (not committed, kept outside the repo):
+  L1 GL3525-OVY1L_LNV_P34WD_L1_FW8617.bin      45056 B  sha256 bea58f416ae7e8b0...  (full hash in TPV-04 evidence)
+  L2 GL3523-OTY50__LNV_P34WD-40_L2_FW8710.bin  31744 B  sha256 7b211cc86fedbb99...
+  L3 GL3523-OTY50__LNV_P34WD-40_L3_FW8810.bin  31744 B  sha256 cf5f204e7da65ba9...
+Not measured on the device (all behind G2): device-side PROJECT, mask IC, bank versions, active bank,
+fwupd GUIDs. L2 and L3 share one mask identity, so only the PROJECT string separates them.
+Conclusion: under the P40-derived reading every payload is a downgrade. Do not write them. A newer or
+same-version payload must be sourced first, or the owner must accept a downgrade explicitly (G3).
+
+4. G0: the 1121 scope conflict (needs an owner answer)
+- 2026-10-12 owner decision (PLAN.md Phase C header, C10): Scaler/PD plugins and "an anchor hub" are out of
+  scope, and "the anchor hub 1121 PID is out of scope".
+- 2026-10-14 owner answers (G0): all three hubs are Genesys Logic, scope is the USB2.0 side, L1 PID 1121.
+- 2026-10-21 owner instruction: first target is all three hubs updatable.
+- Customer PDF v2 names only the hub behind 4c41 (L2).
+- Open question: does "anchor hub" mean the 1121 hub, or something else (for example the Scaler/PD side)?
+  Needed: one written owner answer that names 1121 as in or out of scope.
+- Effect: if 1121 is out, the 1121 stanza in genesys.quirk and the 1121 row in /fwupd/genesys/tpv/p34-quirk
+  are removed; nothing else changes. Until then the quirk keeps 1121 and is not release-ready.
+
+5. G2 entry checklist (proposal; G2 is NOT approved)
+Before any run:
+- G0 answer above recorded; the owner approves the single run in writing.
+- Baseline snapshot of the dock: lsusb -t, lsusb -v of 1121/1122/1123 and the HIDs, bcdDevice values,
+  hidraw nodes, dmesg tail, sha256 of the raw files (the G1 script already does this).
+- The system fwupd daemon 2.0.20 is active on the host; decide how the run avoids two fwupd instances
+  talking to the same hubs (state change to the host, needs owner OK).
+- ISP state transition is expected: setup sends ISP_ENTER and reads flash, and never sends ISP_EXIT
+  (TPV-06A). Recovery for P34 is not verified; P40 recovery may have needed an external programmer.
+  Write down the concrete recovery (dock power cycle / replug sequence, who does it) before the run.
+- Staged scope proposal: the leaf hub 1123 first, then 1122, then 1121; one hub per run so that a failure
+  never takes down the upstream chain.
+Stop conditions (stop, do not retry, do not go to the next hub):
+- any of the three hubs, or any HID, missing from lsusb after the run and not back after the replug window;
+- a PID or bcdDevice differs from the baseline; hidraw node missing; USB disconnect or reset loop in dmesg;
+- fwupd reports the HID gate not bound or any error from setup.
+After the run: re-run the passive inventory, diff against the baseline, record the result as evidence.

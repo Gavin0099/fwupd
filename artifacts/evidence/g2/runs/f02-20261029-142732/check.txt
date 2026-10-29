@@ -1,0 +1,25 @@
+PASS get-devices: 7 device(s) in total, 6 with plugin genesys
+PASS hub 1121: Version '86.24' vs sysfs bcdDevice 8624
+PASS hub 1121: Flags ['updatable', 'can-verify', 'can-verify-image', 'dual-image', 'unsigned-payload', 'can-emulation-tag']
+PASS hub 1121: Problems []
+INFO hub 1121: DeviceId 813b4757e78d708603a80ead0a2b6ef1364b7790 Guid ['acdfc70f-41ef-570f-9aae-6d2ad3179728', '3b1d5ec8-373f-524e-9f5f-3fe75afe84af', '1ab4dbfc-b6b3-5f8b-96a0-9ba8467bd525', '008d820f-ffc9-502d-8f25-f9313d04e8de']
+PASS hub 1122: Version '87.16' vs sysfs bcdDevice 8716
+PASS hub 1122: Flags ['updatable', 'can-verify', 'can-verify-image', 'dual-image', 'unsigned-payload', 'can-emulation-tag']
+PASS hub 1122: Problems []
+INFO hub 1122: DeviceId a6ac74eb9d266e92632936d19976d755b043b55c Guid ['86123aec-72f8-5b77-94ff-d07116d47de3', '349e8ad7-5bfc-5240-81e8-9dde03987dfa', 'f829dbcf-f547-522d-b05e-00f8e800531d', '7ea0761a-9e0c-5879-b808-e8d9b8beafae']
+PASS hub 1123: Version '88.17' vs sysfs bcdDevice 8817
+PASS hub 1123: Flags ['updatable', 'can-verify', 'can-verify-image', 'dual-image', 'unsigned-payload', 'can-emulation-tag']
+PASS hub 1123: Problems []
+INFO hub 1123: DeviceId 5ed6bd98b7284f70c849a63dae6dd2d2bc78b938 Guid ['902a9f13-d633-5b5a-8b97-38f577769599', '9f60fec6-b8f6-5171-bcd3-d2e34452d6cc', 'ec4aa0c3-473f-59f1-96dc-200f12a9c46e', '9a0bece0-69e7-5489-a218-6645fb94f72d']
+PASS p34-L1-1121-86.17.cab: release version(s) ['86.17'], expected 86.17
+PASS p34-L1-1121-86.17.cab: matches hub(s) ['1121'], expected only [1121] (cab guid ['008d820f-ffc9-502d-8f25-f9313d04e8de', '1ab4dbfc-b6b3-5f8b-96a0-9ba8467bd525', '3b1d5ec8-373f-524e-9f5f-3fe75afe84af', 'acdfc70f-41ef-570f-9aae-6d2ad3179728'])
+PASS p34-L1-1121-86.24.cab: release version(s) ['86.24'], expected 86.24
+PASS p34-L1-1121-86.24.cab: matches hub(s) ['1121'], expected only [1121] (cab guid ['008d820f-ffc9-502d-8f25-f9313d04e8de', '1ab4dbfc-b6b3-5f8b-96a0-9ba8467bd525', '3b1d5ec8-373f-524e-9f5f-3fe75afe84af', 'acdfc70f-41ef-570f-9aae-6d2ad3179728'])
+PASS p34-L2-1122-87.10.cab: release version(s) ['87.10'], expected 87.10
+PASS p34-L2-1122-87.10.cab: matches hub(s) ['1122'], expected only [1122] (cab guid ['349e8ad7-5bfc-5240-81e8-9dde03987dfa', '7ea0761a-9e0c-5879-b808-e8d9b8beafae', '86123aec-72f8-5b77-94ff-d07116d47de3', 'f829dbcf-f547-522d-b05e-00f8e800531d'])
+PASS p34-L2-1122-87.16.cab: release version(s) ['87.16'], expected 87.16
+PASS p34-L2-1122-87.16.cab: matches hub(s) ['1122'], expected only [1122] (cab guid ['349e8ad7-5bfc-5240-81e8-9dde03987dfa', '7ea0761a-9e0c-5879-b808-e8d9b8beafae', '86123aec-72f8-5b77-94ff-d07116d47de3', 'f829dbcf-f547-522d-b05e-00f8e800531d'])
+PASS p34-L3-1123-88.10.cab: release version(s) ['88.10'], expected 88.10
+PASS p34-L3-1123-88.10.cab: matches hub(s) ['1123'], expected only [1123] (cab guid ['902a9f13-d633-5b5a-8b97-38f577769599', '9a0bece0-69e7-5489-a218-6645fb94f72d', '9f60fec6-b8f6-5171-bcd3-d2e34452d6cc', 'ec4aa0c3-473f-59f1-96dc-200f12a9c46e'])
+PASS p34-L3-1123-88.17.cab: release version(s) ['88.17'], expected 88.17
+PASS p34-L3-1123-88.17.cab: matches hub(s) ['1123'], expected only [1123] (cab guid ['902a9f13-d633-5b5a-8b97-38f577769599', '9a0bece0-69e7-5489-a218-6645fb94f72d', '9f60fec6-b8f6-5171-bcd3-d2e34452d6cc', 'ec4aa0c3-473f-59f1-96dc-200f12a9c46e'])

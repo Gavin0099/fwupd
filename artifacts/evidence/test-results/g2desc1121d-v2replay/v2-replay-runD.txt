@@ -1,0 +1,5 @@
+verifier v2 (frozen tool sha256 a200426f7b58525729c2ca09432ba5bfcaa4a7768cf2a800c404ba24a794e048)
+capture sha256 204b609556f8e0cb0694165c1703be98f457126edf95e74487529a79c1d5bcda
+background pairs removed: 85 (selectors 02=green x43, 03=off x42); interval ms: min 700.7 median 704.0 max 706.8; max submit-to-completion 547 us (reported only)
+usbmon check v2: PASS
+exit=0

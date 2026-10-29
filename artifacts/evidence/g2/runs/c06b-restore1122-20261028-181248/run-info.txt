@@ -1,0 +1,1 @@
+tool=3cbaede6c2b39e8625e63d7eefea71422a0cdb0ec636360f352c3cce9e0b9b07 image=46db77ac78228fcf3a06177f48132e3d4e695bf7ade35a560a234c9249c588cd hub_devnum=78 hid_devnum=80 bus=1

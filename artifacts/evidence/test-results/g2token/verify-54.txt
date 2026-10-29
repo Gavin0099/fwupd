@@ -1,0 +1,4 @@
+verifier v2 (frozen tool sha256 a200426f7b58525729c2ca09432ba5bfcaa4a7768cf2a800c404ba24a794e048)
+capture sha256 5bfe28639e2eb1e414b2afe2102675e3780e55e28c12810fef8aae6d4b352c6f
+background pairs removed: 0
+usbmon check v2: PASS

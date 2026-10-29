@@ -1,0 +1,10 @@
+post-write dump: exit 0 (expected 0), size 262144 (expected 262144), sha256 2df1ac03ad8ba7cf6149427fa11d847d0849afd9bb59be090cba1154cc5276ba
+non-FF bytes: 56736 (expected > 0)   'Flash ID: c8 40 12' lines: 1 (expected >= 1)
+replug wait: 11s; topology vs baseline: 0 diff lines (expected 0)
+HID SET_REPORT: ISP_ENTER 1, reset 1, erase/write 4083xxxx 0 (expected 0)
+kernel usb/xhci error lines (informational): 6
+bank1 head equals the 87.10 image: yes
+compare of 0x0-0xffff with the expected flash (baseline 0b8ff597d24fe31cf45c38018b488cf37937062c0fd51a438bfd5240e8f37a9a with bank1 replaced by the 87.10 image): differing bytes 0 (expected 0) 
+information: whole flash vs the expected image: 57374 differing bytes (the baseline above 0xffff was read with the old 64 KB wrap); baseline pages 2-3 vs this dump pages 1-2 (shift model): 0 differing bytes (0 expected)
+POST-DUMP HEALTH: PASS
+FIRST 64 KiB == EXPECTED: PASS

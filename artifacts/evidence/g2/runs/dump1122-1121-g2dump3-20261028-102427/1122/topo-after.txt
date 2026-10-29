@@ -1,0 +1,11 @@
+1-10 8087:0aaa bcdDevice=0002
+1-4 17ef:1121 bcdDevice=8624
+1-4.1 17ef:1122 bcdDevice=8716
+1-4.1.2 17ef:1123 bcdDevice=8817
+1-4.1.5 17ef:4c41 bcdDevice=0100
+1-4.4 0bda:1299 bcdDevice=0016
+1-4.6 17ef:f00f bcdDevice=0100
+2-4 17ef:1124 bcdDevice=8624
+2-4.1 17ef:1125 bcdDevice=8716
+2-4.1.2 17ef:1126 bcdDevice=8817
+2-4.3 0bda:8156 bcdDevice=3121

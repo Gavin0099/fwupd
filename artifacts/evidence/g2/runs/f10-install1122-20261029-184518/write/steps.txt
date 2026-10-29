@@ -1,0 +1,6 @@
+daemon-start 2026-10-29T18:45:32+08:00
+daemon-ready=1 2026-10-29T18:45:33+08:00
+pre-check-rc=0 2026-10-29T18:45:33+08:00
+install-start 2026-10-29T18:45:34+08:00
+install-exited 0 2026-10-29T18:45:41+08:00
+daemon-stopped 2026-10-29T18:45:53+08:00

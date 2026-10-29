@@ -1,0 +1,8 @@
+post-write dump: exit 0 (expected 0), size 262144 (expected 262144), sha256 ccbdb27f95d74910457abea6b24dddf1c8e20e193088111e59503008c828a2cc
+non-FF bytes: 89132 (expected > 0)   'Flash ID: c8 40 12' lines: 1 (expected >= 1)
+replug wait: 11s; topology vs baseline: 0 diff lines (expected 0)
+HID SET_REPORT: ISP_ENTER 2, reset 1, erase/write 4083xxxx 0 (expected 0)
+kernel usb/xhci error lines (informational): 11
+compare with the expected image: differing bytes 0 (expected 0); vs pre-write dump: 65 bytes changed, first (1-based) 271, last 45056 (expect last <= 45056)
+POST-DUMP HEALTH: PASS
+POST-DUMP == EXPECTED (pre-write dump with bank1 = the 86.24 image): PASS

@@ -1,0 +1,12 @@
+G-C single-hid-proxy mutation check (offline, container build /tmp/fwupd-s5-build, no hardware)
+Each mutant changed one condition in fu-genesys-usbhub-device.c, rebuilt, ran genesys-self-test, then the source was restored.
+The test binary aborts on the first failing assertion, so only the first failing test is shown, not every test that would fail.
+
+M1 stale-proxy test dropped (live and stale alike treated as ambiguous) -> KILLED  tpv/single-hid-replug (new HID not bound)
+M2 ambiguity branch disabled (second live HID replaces silently)       -> KILLED  tpv/single-hid-ambiguous (second candidate accepted)
+M3 sticky ambiguous state not checked in set_proxy                      -> KILLED  tpv/single-hid-ambiguous (candidate accepted after first HID removed)
+M4 stale proxy accepted by ensure_hid_proxy                             -> KILLED  tpv/single-hid-replug (entry refused with a different error)
+M5 same-object re-add treated as a second candidate                     -> KILLED  tpv/single-hid-replug (re-add refused)
+
+5/5 killed. Restored source md5 4c892b1851f0335afa0677615f67b25a equals the host file; full run after restore: 23 TAP lines ok (22 pass, 1 skip), meson genesys-self-test and fu-engine-test OK.
+Not covered: the real engine event order (device list remove/replace signals) is not executed by these tests; the stale marker is set by hand.

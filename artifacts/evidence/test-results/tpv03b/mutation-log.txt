@@ -1,0 +1,25 @@
+== M1 neutral flag ignored in check_firmware
+		   FALSE;
+ERROR:../fwupd-source/plugins/genesys/fu-self-test.c:1027:fu_genesys_usbhub_device_tpv_p34_quirk_func: assertion failed (error == (FwupdError, 7)): device not supported firmware type (null) (FwupdError, 10)
+not ok /fwupd/genesys/tpv/p34-quirk - ERROR:../fwupd-source/plugins/genesys/fu-self-test.c:1027:fu_genesys_usbhub_device_tpv_p34_quirk_func: assertion failed (error == (FwupdError, 7)): device not supported firmware type (null) (FwupdError, 10)
+Bail out!
+exit=134
+== M2 1122 proxy pid swapped
+ERROR:../fwupd-source/plugins/genesys/fu-self-test.c:1050:fu_genesys_usbhub_device_tpv_p34_quirk_func: assertion failed (error == NULL): HID proxy rejected: HID proxy 17ef:4c41 does not belong to this hub, expected 17ef:4c42 (FwupdError, 18)
+not ok /fwupd/genesys/tpv/p34-quirk - ERROR:../fwupd-source/plugins/genesys/fu-self-test.c:1050:fu_genesys_usbhub_device_tpv_p34_quirk_func: assertion failed (error == NULL): HID proxy rejected: HID proxy 17ef:4c41 does not belong to this hub, expected 17ef:4c42 (FwupdError, 18)
+Bail out!
+exit=134
+== M3 1121 gains hid-transport
+ERROR:../fwupd-source/plugins/genesys/fu-self-test.c:1018:fu_genesys_usbhub_device_tpv_p34_quirk_func: 'fu_device_has_private_flag(hub, FU_GENESYS_USBHUB_FLAG_HID_TRANSPORT)' should be FALSE
+not ok /fwupd/genesys/tpv/p34-quirk - ERROR:../fwupd-source/plugins/genesys/fu-self-test.c:1018:fu_genesys_usbhub_device_tpv_p34_quirk_func: 'fu_device_has_private_flag(hub, FU_GENESYS_USBHUB_FLAG_HID_TRANSPORT)' should be FALSE
+Bail out!
+exit=134
+== M4 1121 loses require-hid-proxy
+ERROR:../fwupd-source/plugins/genesys/fu-self-test.c:1011:fu_genesys_usbhub_device_tpv_p34_quirk_func: 'fu_device_has_private_flag(hub, FU_GENESYS_USBHUB_FLAG_REQUIRE_HID_PROXY)' should be TRUE
+not ok /fwupd/genesys/tpv/p34-quirk - ERROR:../fwupd-source/plugins/genesys/fu-self-test.c:1011:fu_genesys_usbhub_device_tpv_p34_quirk_func: 'fu_device_has_private_flag(hub, FU_GENESYS_USBHUB_FLAG_REQUIRE_HID_PROXY)' should be TRUE
+Bail out!
+exit=134
+== restored
+exit=0
+7d3914be23d878c76e8f987184efdeb0  fu-genesys-usbhub-device.c
+94502b0e6944042e45ff8b9a773c50d3  genesys.quirk

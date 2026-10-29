@@ -1,0 +1,21 @@
+exit: 0 (expected 0)
+replug wait: 11s; topology vs baseline: 0 diff lines (expected 0; includes 1121 bcdDevice 8624)
+bcdDevice after: 1-4 17ef:1121 bcdDevice=8624 (before: 8624)
+kernel usb/xhci error lines (informational, the reset disconnects are expected): 11
+log error/fail lines: 17
+--- bank decision in the log ---
+      3       Bank1Ver:         0x8623
+      6       Bank2Addr:        0x23000
+      6       Bank2Addr:        0x38000
+      6       Bank2Addr:        0xb000
+      3       Bank2Ver:         0x8624
+      2   RunningBank:          bank1
+      4   RunningBank:          bank2
+--- HID command payloads ---
+erase 4083 0120 s0 01 0000, s = 0..a (expect 11): 11
+write command 4083 0000 0000 ... (expect 1): 1
+other 4083 payloads (expect 0): 0
+ISP_ENTER 4081 0100 (>=1): 5   reset 4081 0300 (expect 1): 1   ISP_EXIT 4081 0200 (expect 0): 0
+flash reads c082 ....: 49
+WRITE HEALTH (exit 0, topology = baseline): PASS
+WRITE EVIDENCE (informational; 11 erase + 1 write command, no other 4083, 1 reset): PASS

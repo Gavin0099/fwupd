@@ -1,0 +1,7 @@
+INFO write_firmware: ensure_hid_proxy L3587, check_update_bank L3591, enter_isp_mode L3604, first erase/write L3645
+PASS plugin write_firmware order: ensure_hid_proxy < check_update_bank < enter_isp_mode < first erase/write call (non-comment lines)
+PASS write_firmware: no use of the install-flags parameter before ISP_ENTER (refusal cannot be bypassed by FORCE/ALLOW_OLDER)
+INFO fu-engine-installer.c: version L156 requirements L133 trust L215
+PASS engine installer checks version, requirements and trust while building the release list
+PASS fu_engine_check_trust (src/fu-engine.c L1908) needs trusted payload AND metadata and takes no install flags
+RESULT PASS (0 failures)

@@ -1,0 +1,36 @@
+Oct 27 15:44:48 gene-NUC8i5BEH kernel: usb 1-4: USB disconnect, device number 67
+Oct 27 15:44:48 gene-NUC8i5BEH kernel: usb 1-4.1: USB disconnect, device number 68
+Oct 27 15:44:48 gene-NUC8i5BEH kernel: usb 2-4: USB disconnect, device number 22
+Oct 27 15:44:51 gene-NUC8i5BEH kernel: usb 1-4: New USB device found, idVendor=17ef, idProduct=1121, bcdDevice=86.24
+Oct 27 15:44:51 gene-NUC8i5BEH kernel: usb 2-4: New USB device found, idVendor=17ef, idProduct=1124, bcdDevice=86.24
+Oct 27 15:44:51 gene-NUC8i5BEH kernel: usb 1-4.1: New USB device found, idVendor=17ef, idProduct=1122, bcdDevice=87.16
+Oct 27 15:44:53 gene-NUC8i5BEH kernel: usb 1-4: USB disconnect, device number 74
+Oct 27 15:44:53 gene-NUC8i5BEH kernel: usb 1-4.1: USB disconnect, device number 75
+Oct 27 15:44:53 gene-NUC8i5BEH kernel: usb 2-4: USB disconnect, device number 26
+Oct 27 15:44:54 gene-NUC8i5BEH kernel: usb 1-4: New USB device found, idVendor=17ef, idProduct=1121, bcdDevice=86.24
+Oct 27 15:44:54 gene-NUC8i5BEH kernel: usb 2-4: New USB device found, idVendor=17ef, idProduct=1124, bcdDevice=86.24
+Oct 27 15:44:54 gene-NUC8i5BEH kernel: usb 1-4.1: New USB device found, idVendor=17ef, idProduct=1122, bcdDevice=87.16
+Oct 27 15:46:31 gene-NUC8i5BEH kernel: usb 1-4: USB disconnect, device number 81
+Oct 27 15:46:31 gene-NUC8i5BEH kernel: usb 1-4.1: USB disconnect, device number 82
+Oct 27 15:46:31 gene-NUC8i5BEH kernel: usb 2-4: USB disconnect, device number 30
+Oct 27 15:46:33 gene-NUC8i5BEH kernel: usb 1-4: New USB device found, idVendor=17ef, idProduct=1121, bcdDevice=86.24
+Oct 27 15:46:33 gene-NUC8i5BEH kernel: usb 2-4: New USB device found, idVendor=17ef, idProduct=1124, bcdDevice=86.24
+Oct 27 15:46:33 gene-NUC8i5BEH kernel: usb 1-4.1: New USB device found, idVendor=17ef, idProduct=1122, bcdDevice=87.16
+Oct 27 15:46:34 gene-NUC8i5BEH kernel: usb 1-4: USB disconnect, device number 88
+Oct 27 15:46:34 gene-NUC8i5BEH kernel: usb 1-4.1: USB disconnect, device number 89
+Oct 27 15:46:34 gene-NUC8i5BEH kernel: usb 2-4: USB disconnect, device number 34
+Oct 27 15:46:36 gene-NUC8i5BEH kernel: usb 1-4: New USB device found, idVendor=17ef, idProduct=1121, bcdDevice=86.24
+Oct 27 15:46:36 gene-NUC8i5BEH kernel: usb 2-4: New USB device found, idVendor=17ef, idProduct=1124, bcdDevice=86.24
+Oct 27 15:46:36 gene-NUC8i5BEH kernel: usb 1-4.1: New USB device found, idVendor=17ef, idProduct=1122, bcdDevice=87.16
+Oct 27 15:47:51 gene-NUC8i5BEH kernel: usb 1-4: USB disconnect, device number 95
+Oct 27 15:47:51 gene-NUC8i5BEH kernel: usb 1-4.1: USB disconnect, device number 96
+Oct 27 15:47:51 gene-NUC8i5BEH kernel: usb 2-4: USB disconnect, device number 38
+Oct 27 15:51:10 gene-NUC8i5BEH kernel: usb 1-4: New USB device found, idVendor=17ef, idProduct=1121, bcdDevice=86.24
+Oct 27 15:51:10 gene-NUC8i5BEH kernel: usb 2-4: New USB device found, idVendor=17ef, idProduct=1124, bcdDevice=86.24
+Oct 27 15:51:10 gene-NUC8i5BEH kernel: usb 1-4.1: New USB device found, idVendor=17ef, idProduct=1122, bcdDevice=87.16
+Oct 27 15:51:12 gene-NUC8i5BEH kernel: usb 1-4: USB disconnect, device number 102
+Oct 27 15:51:12 gene-NUC8i5BEH kernel: usb 1-4.1: USB disconnect, device number 103
+Oct 27 15:51:12 gene-NUC8i5BEH kernel: usb 2-4: USB disconnect, device number 42
+Oct 27 15:51:13 gene-NUC8i5BEH kernel: usb 1-4: New USB device found, idVendor=17ef, idProduct=1121, bcdDevice=86.24
+Oct 27 15:51:13 gene-NUC8i5BEH kernel: usb 2-4: New USB device found, idVendor=17ef, idProduct=1124, bcdDevice=86.24
+Oct 27 15:51:13 gene-NUC8i5BEH kernel: usb 1-4.1: New USB device found, idVendor=17ef, idProduct=1122, bcdDevice=87.16

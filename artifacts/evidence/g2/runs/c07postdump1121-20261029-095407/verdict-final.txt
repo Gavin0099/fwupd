@@ -1,0 +1,2 @@
+VERDICT 1121 C07 post-write dump (whole-flash criterion): PASS
+claim boundary: one read-only dump of 1121 after the C07 cabinet install (the install itself ended with fwupdtool exit 1: the hub kept reporting 8624). Shows what the two banks hold; not claimed: which bank the hub boots, the upgrade direction, bank1-newer-than-bank2 branch, daemon/fwupdmgr path and RemoveDelay there, ISP_EXIT / exit-isp-before-reset, interrupted-write recovery, LVFS flow.

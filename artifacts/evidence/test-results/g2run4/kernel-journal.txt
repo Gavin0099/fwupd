@@ -1,0 +1,1 @@
+Oct 27 15:44:37 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C41.013B: hiddev2,hidraw2: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.5/input0

@@ -1,0 +1,1 @@
+Oct 27 18:28:18 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:F00F.0167: hiddev1,hidraw1: USB HID v1.01 Device [Lenovo MonitorController] on usb-0000:00:14.0-4.6/input0

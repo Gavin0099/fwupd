@@ -1,0 +1,14 @@
+1-4 busnum=1 devnum=53 idVendor=17ef idProduct=1121 bcdDevice=8624 bConfigurationValue=1 authorized=1 speed=480 driver=usb
+1-4.1 busnum=1 devnum=54 idVendor=17ef idProduct=1122 bcdDevice=8716 bConfigurationValue=1 authorized=1 speed=480 driver=usb
+1-4.1.2 busnum=1 devnum=56 idVendor=17ef idProduct=1123 bcdDevice=8817 bConfigurationValue=1 authorized=1 speed=480 driver=usb
+1-4.1.2.4 busnum=1 devnum=59 idVendor=17ef idProduct=4c42 bcdDevice=0100 bConfigurationValue=1 authorized=1 speed=480 driver=usb
+1-4.1.2.4:1.0 busnum=None devnum=None idVendor=None idProduct=None bcdDevice=None bConfigurationValue=None authorized=1 speed=None driver=usbhid
+1-4.1.2:1.0 busnum=None devnum=None idVendor=None idProduct=None bcdDevice=None bConfigurationValue=None authorized=1 speed=None driver=hub
+1-4.1.5 busnum=1 devnum=58 idVendor=17ef idProduct=4c41 bcdDevice=0100 bConfigurationValue=1 authorized=1 speed=480 driver=usb
+1-4.1.5:1.0 busnum=None devnum=None idVendor=None idProduct=None bcdDevice=None bConfigurationValue=None authorized=1 speed=None driver=usbhid
+1-4.1:1.0 busnum=None devnum=None idVendor=None idProduct=None bcdDevice=None bConfigurationValue=None authorized=1 speed=None driver=hub
+1-4.4 busnum=1 devnum=55 idVendor=0bda idProduct=1299 bcdDevice=0016 bConfigurationValue=1 authorized=1 speed=12 driver=usb
+1-4.4:1.0 busnum=None devnum=None idVendor=None idProduct=None bcdDevice=None bConfigurationValue=None authorized=1 speed=None driver=usbhid
+1-4.6 busnum=1 devnum=57 idVendor=17ef idProduct=f00f bcdDevice=0100 bConfigurationValue=1 authorized=1 speed=480 driver=usb
+1-4.6:1.0 busnum=None devnum=None idVendor=None idProduct=None bcdDevice=None bConfigurationValue=None authorized=1 speed=None driver=usbhid
+1-4:1.0 busnum=None devnum=None idVendor=None idProduct=None bcdDevice=None bConfigurationValue=None authorized=1 speed=None driver=hub

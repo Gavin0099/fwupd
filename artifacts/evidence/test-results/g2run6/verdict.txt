@@ -1,0 +1,16 @@
+exit: exit=0
+topology diff lines: 0
+kernel usb/xhci error lines: 0
+log: 10:09:32.038 FuPluginGenesys      CFI: GD25Q20C|
+INFO checker g2-usbmon-check v3.0 profile plain
+NOTE hid SET_REPORT data captured 32 of 64 bytes (usbmon text limit): bytes 8..31 are zero, the rest is not observable
+INFO hub vendor c0_82_9001 x1
+INFO hub vendor c0_82_0502 x1
+INFO hub vendor c0_82_4b01 x1
+INFO hub vendor 40_81_0001 x1
+INFO hub vendor c0_82_1d02 x1
+INFO hub vendor c0_82_9f02 x1
+INFO hid validate_token transaction x1
+INFO other devnums: known 7, unmapped 0, enumeration(devnum 0) 0
+INFO hub setup URBs 18, hid setup URBs 10, warnings 0
+usbmon-check rc=0

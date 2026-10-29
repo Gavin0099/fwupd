@@ -1,0 +1,1 @@
+hub_devnum=71 hid_devnum=75 bus=1 tool=3cbaede6c2b39e8625e63d7eefea71422a0cdb0ec636360f352c3cce9e0b9b07

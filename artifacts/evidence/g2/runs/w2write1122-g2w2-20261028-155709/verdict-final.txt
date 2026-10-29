@@ -1,0 +1,2 @@
+VERDICT 1122 W2 (same-version write + cold cycle + post-write dump): PASS
+claim boundary: the same-version image cannot tell 'written' from 'unchanged' by the dump alone; the erase/program proof is the 8 erase + 1 write HID commands plus the plugin's own blank check and read-back verify (exit 0). Not claimed: cross-version update, interrupted-write recovery, which bank booted, LVFS CAB flow.

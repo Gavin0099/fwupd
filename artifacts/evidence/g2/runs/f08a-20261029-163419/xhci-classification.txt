@@ -1,0 +1,21 @@
+INFO baseline nodes under 1-4*/2-4*: 11
+PASS write: the F06 counter pattern matches 11 lines (F06 verdict said 11)
+PASS write: disconnect set == baseline dock tree (11 nodes): equal
+PASS write: all disconnects within one second (['16:11:05']) = one reset event
+PASS write: re-enumerated node set == baseline (11 nodes)
+PASS write: every node re-enumerated with its baseline VID:PID
+PASS write: no enumeration/xHCI failure lines (error -71, descriptor read, unable to enumerate, HC died ...)
+PASS write: every kernel line is classified (disconnect, enumeration, hub, HID bind, benign)
+PASS write: re-enumeration starts at or after the disconnect second
+PASS write: disconnect second 16:11:05 coincides with the daemon/tool log's reset/replug records (local time = UTC+8)
+PASS post: the F06 counter pattern matches 11 lines (F06 verdict said 11)
+PASS post: disconnect set == baseline dock tree (11 nodes): equal
+PASS post: all disconnects within one second (['16:11:48']) = one reset event
+PASS post: re-enumerated node set == baseline (11 nodes)
+PASS post: every node re-enumerated with its baseline VID:PID
+PASS post: no enumeration/xHCI failure lines (error -71, descriptor read, unable to enumerate, HC died ...)
+PASS post: every kernel line is classified (disconnect, enumeration, hub, HID bind, benign)
+PASS post: re-enumeration starts at or after the disconnect second
+PASS post: disconnect second 16:11:48 coincides with the daemon/tool log's reset/replug records (local time = UTC+8)
+INFO hid-set-report heads present for both phases: True
+RESULT PASS (0 failures)

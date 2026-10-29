@@ -1,0 +1,21 @@
+exit: exit=2
+topology diff lines: 0
+kernel usb/xhci error lines: 0
+log: 
+INFO checker g2-usbmon-check v3.0 profile plain
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+STOP hub enter completion status -32 (expected 0)
+NOTE hid SET_REPORT data captured 32 of 64 bytes (usbmon text limit): bytes 8..31 are zero, the rest is not observable
+STOP hid GET_REPORT completion is not status 0 / 64 bytes with data: 0 16 =
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+WARN hub non-vendor OUT request: 23_03_0016
+INFO hub vendor 40_81_0001 x1
+INCONCLUSIVE hub chain incomplete: no flash status read after ISP_ENTER
+INFO hid validate_token transaction x0
+INFO other devnums: known 0, unmapped 0, enumeration(devnum 0) 0
+INFO hub setup URBs 18, hid setup URBs 10, warnings 7
+usbmon-check rc=1

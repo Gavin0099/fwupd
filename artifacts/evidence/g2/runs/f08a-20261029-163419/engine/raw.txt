@@ -1,0 +1,35 @@
+DEVS 2 fake 1 genesys 0 vid17ef 0
+FAKE_ID 08d460be0f1f9f128413f816022a6439e0078018
+FAKE_VER0 1.2.2
+DETAILS signed-dn 1.2.1 is-downgrade,trusted-metadata,trusted-payload
+DETAILS signed-up 1.2.3 trusted-metadata,trusted-payload
+DETAILS tamper-meta 1.2.3 trusted-payload
+DETAILS tamper-payload 1.2.3 trusted-metadata
+DETAILS unsigned-up 1.2.3 -
+DETAILS wrongkey-up 1.2.3 -
+CASE unsigned rc=1 before=1.2.2 after=1.2.2 phases=0
+CASE unsigned-allflags rc=1 before=1.2.2 after=1.2.2 phases=0
+CASE unsigned-id rc=1 before=1.2.2 after=1.2.2 phases=0
+CASE tamper-payload rc=1 before=1.2.2 after=1.2.2 phases=0
+CASE tamper-payload-allflags rc=1 before=1.2.2 after=1.2.2 phases=0
+CASE tamper-meta rc=1 before=1.2.2 after=1.2.2 phases=0
+CASE tamper-meta-allflags rc=1 before=1.2.2 after=1.2.2 phases=0
+CASE wrongkey rc=1 before=1.2.2 after=1.2.2 phases=0
+CASE wrongkey-allflags rc=1 before=1.2.2 after=1.2.2 phases=0
+CASE real-p34-L1-1121-86.17.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-id-p34-L1-1121-86.17.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-p34-L1-1121-86.24.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-id-p34-L1-1121-86.24.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-p34-L2-1122-87.10.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-id-p34-L2-1122-87.10.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-p34-L2-1122-87.16.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-id-p34-L2-1122-87.16.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-p34-L3-1123-88.10.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-id-p34-L3-1123-88.10.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-p34-L3-1123-88.17.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE real-id-p34-L3-1123-88.17.cab rc=3 before=1.2.2 after=1.2.2 phases=0
+CASE control-signed-up rc=0 before=1.2.2 after=1.2.3 phases=3
+CASE older-refused rc=1 before=1.2.3 after=1.2.3 phases=0
+CASE older-refused-force rc=1 before=1.2.3 after=1.2.3 phases=0
+CASE older-allowed rc=0 before=1.2.3 after=1.2.2 phases=3
+DONE

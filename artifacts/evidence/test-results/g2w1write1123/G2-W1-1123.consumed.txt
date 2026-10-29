@@ -1,0 +1,7 @@
+consumed 2026-10-28T09:54:15+08:00
+script_sha256=f6f0974199f1fbf70fda5e1abe31b44640c40e8037fab26d0c801dd461e75f81
+image_sha256=42ba39a96f7b1899f6b2f91b360fd3a34efd4dcfd1964f1a514c404c1e18c271
+out=/home/gene/p34run/w1write1123-g2w1-20261028-095348
+hub_devnum=31 hid_devnum=34
+tool-exited exit=0 2026-10-28T09:54:21+08:00
+verdict-written 2026-10-28T09:54:23+08:00

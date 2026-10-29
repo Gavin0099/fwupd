@@ -1,0 +1,26 @@
+exit: 0 (expected 0)
+replug wait: 11s; topology vs expected: 0 diff lines (expected 0)
+bcdDevice after: USB2 half 8624, USB3 half 8624 (before: 8624; both banks hold 86.24 after the restore, so 8624 on both halves is expected)
+hub_fw_status in the write log (0x31 = bank1, 0x32 = bank2):       1   hub_fw_status: 0x31 [bank1];      1   hub_fw_status: 0x32 [bank2];
+--- engine path in the log (cabinet, reinstall, version) ---
+      1 02:06:00.661 FuStruct             FuStructCabFolder:
+      1   nr_folders: 0x1
+      1 Successfully installed firmware
+kernel usb/xhci error lines (informational, the reset disconnects are expected): 11
+log error/fail lines: 24
+--- bank decision in the log ---
+      3       Bank1Ver:         0x8617
+      6       Bank2Addr:        0x23000
+      6       Bank2Addr:        0x38000
+      6       Bank2Addr:        0xb000
+      3       Bank2Ver:         0x8624
+      2   RunningBank:          bank1
+      4   RunningBank:          bank2
+--- HID command payloads ---
+erase 4083 0120 s0 01 0000, s = 0..a (expect 11): 11
+write command 4083 0000 0000 ... (expect 1): 1
+other 4083 payloads (expect 0): 0
+ISP_ENTER 4081 0100 (>=1): 5   reset 4081 0300 (expect >=1, normally 1): 1   ISP_EXIT 4081 0200 (expect 0): 0
+flash reads c082 ....: 49
+WRITE HEALTH (exit 0, topology = expected, equal bcd on both halves): PASS
+WRITE EVIDENCE (11 erase + 1 write command, no other 4083, >=1 reset): PASS

@@ -1,0 +1,3 @@
+is-active: active
+is-enabled: static
+processes: 859304 /usr/libexec/fwupd/fwupd|

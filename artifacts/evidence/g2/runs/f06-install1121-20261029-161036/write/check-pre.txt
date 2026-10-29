@@ -1,0 +1,14 @@
+PASS plugin uefi_capsule is disabled
+PASS plugin uefi_recovery is disabled
+PASS plugin genesys is enabled
+PASS no uefi_capsule / uefi_recovery device in the list
+INFO device genesys MonitorController 785d925fcf27ca766c44f02b5cbfda817896c4e5 1.0
+INFO device genesys USB2.1 Hub 813b4757e78d708603a80ead0a2b6ef1364b7790 86.24
+PASS exactly one device carries the 1121 GUID acdfc70f-41ef-570f-9aae-6d2ad3179728 (found 1)
+PASS device plugin 'genesys'
+PASS device version '86.24' (expected 86.24)
+PASS flags ['updatable', 'can-verify', 'can-verify-image', 'dual-image', 'unsigned-payload', 'can-emulation-tag'] contain updatable
+PASS flags contain dual-image (activates the bank rule)
+PASS problems []
+PASS DeviceId 813b4757e78d708603a80ead0a2b6ef1364b7790 is a 40-hex id
+INFO DeviceId 813b4757e78d708603a80ead0a2b6ef1364b7790 (F02: 813b4757e78d708603a80ead0a2b6ef1364b7790, same)

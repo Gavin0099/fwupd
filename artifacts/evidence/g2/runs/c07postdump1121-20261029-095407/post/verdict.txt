@@ -1,0 +1,10 @@
+post-write dump: exit 0 (expected 0), size 262144 (expected 262144), sha256 115c72884307dea822725131dc444dc56388b4dd55618cd4967b1f851c50954f
+non-FF bytes: 89149 (expected > 0)   'Flash ID: c8 40 12' lines: 1 (expected >= 1)
+replug wait: 11s; topology vs baseline (bcd of 1121/1124 masked): 0 diff lines (expected 0)
+HID SET_REPORT: ISP_ENTER 2, reset 1, erase/write 4083xxxx 0 (expected 0)
+kernel usb/xhci error lines (informational): 11
+bank1 (0x0) equals the 86.17 image: yes   bank2 (0xb000) equals the pre-write bank2 (86.24): yes
+bcdDevice before the dump: USB2 half 8624, USB3 half 8624; after: USB2 half 8624, USB3 half 8624 (information)
+compare of the whole flash with the expected flash (pre-write dump ccbdb27f95d74910457abea6b24dddf1c8e20e193088111e59503008c828a2cc with bank1 replaced by the 86.17 image): differing bytes 0 (expected 0) 
+POST-DUMP HEALTH: PASS
+WHOLE FLASH == EXPECTED: PASS

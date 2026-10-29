@@ -1,0 +1,9 @@
+hub: 1121  exit: 0 (expected 0)
+dump size: 262144 (expected 262144)
+dump sha256: 29313471c3e7dd7327aac38a2e329f3cc1619195c9721cfac8970b9dc9d963fa
+non-FF bytes: 153736 (expected > 0)
+'Flash ID: c8 40 12' lines: 1 (expected >= 1)
+replug wait: 11s; topology vs baseline: 0 diff lines (expected 0)
+HID SET_REPORT: ISP_ENTER 2, reset 1, erase/write 4083xxxx 0 (expected 0)
+kernel usb/xhci error lines (informational, the reset disconnects are expected): 11
+VERDICT 1121: PASS

@@ -1,0 +1,6 @@
+consumed 2026-10-28T10:11:47+08:00
+script_sha256=ed6e95610b9137b63e2dd41705523df3f2e8d989e7825a836f0f4d4bdcdc713d
+out=/home/gene/p34run/dump1123-g2dump2-20261028-101125
+hub_devnum=61 hid_devnum=64
+tool-exited exit=0 2026-10-28T10:11:51+08:00
+verdict-written 2026-10-28T10:11:54+08:00

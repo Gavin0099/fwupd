@@ -1,0 +1,9 @@
+post-write dump: exit 0 (expected 0), size 262144 (expected 262144), sha256 ccbdb27f95d74910457abea6b24dddf1c8e20e193088111e59503008c828a2cc
+non-FF bytes: 89132 (expected > 0)   'Flash ID: c8 40 12' lines: 1 (expected >= 1)
+replug wait: 11s; topology vs baseline: 0 diff lines (expected 0)
+HID SET_REPORT: ISP_ENTER 2, reset 1, erase/write 4083xxxx 0 (expected 0)
+kernel usb/xhci error lines (informational): 11
+bank1 head equals the 86.24 image: yes; bank2 equals the C07b dump: yes
+information: differing bytes vs the C07b dump (= expected post-write flash, ccbdb27f95d74910457abea6b24dddf1c8e20e193088111e59503008c828a2cc): 0  (0 = the whole flash is unchanged)
+POST-DUMP HEALTH: PASS
+WRITTEN RANGE (whole flash = C07b dump): PASS

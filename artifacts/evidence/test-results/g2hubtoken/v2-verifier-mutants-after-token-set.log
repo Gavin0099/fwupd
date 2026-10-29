@@ -1,0 +1,16 @@
+M01 selector set widened to amber          KILLED FAIL: test_amber_selector_fails (__main__.Synthetic.test_amber_selector_fails)
+M02 port not compared                      KILLED FAIL: test_exit_codes (__main__.Cli.test_exit_codes)
+M03 completion status ignored              KILLED FAIL: test_failed_completion_fails (__main__.Synthetic.test_failed_completion_fails)
+M04 completion length ignored              KILLED FAIL: test_completion_with_data_length_fails (__main__.Synthetic.test_completion_with_data_length_fails)
+M05 wLength ignored                        KILLED FAIL: test_wlength_field_nonzero_with_zero_length_fails (__main__.Synthetic.test_wlength_field_nonzero_with_zero_length_fails)
+M06 feature value ignored                  KILLED FAIL: test_other_feature_value_fails (__main__.Synthetic.test_other_feature_value_fails)
+M07 matched lines not removed              KILLED FAIL: test_exit_codes (__main__.Cli.test_exit_codes)
+M08 cadence result discarded               KILLED FAIL: test_interval_edges (__main__.Synthetic.test_interval_edges)
+M09 alternation not checked                KILLED FAIL: test_repeated_selector_fails (__main__.Synthetic.test_repeated_selector_fails)
+M10 lower interval bound dropped           KILLED FAIL: test_interval_edges (__main__.Synthetic.test_interval_edges)
+M11 upper interval bound dropped           KILLED FAIL: test_interval_edges (__main__.Synthetic.test_interval_edges)
+M12 monotonic check dropped                KILLED FAIL: test_timestamps_going_backwards_fail (__main__.Synthetic.test_timestamps_going_backwards_fail)
+M13 frozen hash not checked                KILLED FAIL: test_modified_frozen_tool_is_refused (__main__.Cli.test_modified_frozen_tool_is_refused)
+M14 completion matched without submit      KILLED ERROR: test_run_d_wrong_port_argument_fails (__main__.RealCaptures.test_run_d_wrong_port_argument_fails)
+14 of 14 killed
+exit=0

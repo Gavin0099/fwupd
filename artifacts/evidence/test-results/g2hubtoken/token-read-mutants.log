@@ -1,0 +1,14 @@
+M01 0x81 added to the set              KILLED FAIL: test_dry_run_plans_three_reads_and_opens_nothing (__main__.TokenTest.test_dry_run_plans_three_reads_and_opens_nothing)
+M02 0x83 dropped                       KILLED FAIL: test_dry_run_plans_three_reads_and_opens_nothing (__main__.TokenTest.test_dry_run_plans_three_reads_and_opens_nothing)
+M03 0x84 instead of 0x83               KILLED ERROR: test_unplanned_index_cannot_be_sent (__main__.TokenTest.test_unplanned_index_cannot_be_sent)
+M04 1122 bcd wrong                     KILLED FAIL: test_execute_1122 (__main__.TokenTest.test_execute_1122)
+M05 1121 bcd wrong                     KILLED FAIL: test_dry_run_plans_three_reads_and_opens_nothing (__main__.TokenTest.test_dry_run_plans_three_reads_and_opens_nothing)
+M06 frozen hash not checked            KILLED FAIL: test_modified_frozen_tool_is_refused (__main__.TokenTest.test_modified_frozen_tool_is_refused)
+M07 expected identity not applied      KILLED FAIL: test_execute_1122 (__main__.TokenTest.test_execute_1122)
+M08 strict decode kept                 KILLED ERROR: test_undecodable_text_does_not_crash (__main__.TokenTest.test_undecodable_text_does_not_crash)
+M09 execute forced off                 KILLED FAIL: test_execute_1121_sends_exactly_the_three_reads (__main__.TokenTest.test_execute_1121_sends_exactly_the_three_reads)
+M10 execute forced on                  KILLED ERROR: test_dry_run_plans_three_reads_and_opens_nothing (__main__.TokenTest.test_dry_run_plans_three_reads_and_opens_nothing)
+M11 timeout lower bound dropped        KILLED FAIL: test_execute_needs_out_and_timeout_range (__main__.TokenTest.test_execute_needs_out_and_timeout_range)
+M12 out not required                   KILLED ERROR: test_execute_needs_out_and_timeout_range (__main__.TokenTest.test_execute_needs_out_and_timeout_range)
+12 of 12 killed
+exit=0

@@ -1,0 +1,888 @@
+TAP version 13
+# random seed: R02S4189b8edac63646ebdddcc7427697a55
+1..26
+# Start of fwupd tests
+# Start of genesys tests
+# Start of project-compatibility tests
+ok 1 /fwupd/genesys/project-compatibility/matrix
+ok 2 /fwupd/genesys/project-compatibility/ic-mismatch
+ok 3 /fwupd/genesys/project-compatibility/missing-data
+ok 4 /fwupd/genesys/project-compatibility/non-p40
+# End of project-compatibility tests
+# Start of quirk tests
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# GLib-GIO-DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ?gio-vfs?
+# XbSilo-DEBUG: attempting to load /tmp/.R4P8W3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 5 /fwupd/genesys/quirk/p40-strict-project-check
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.O3Q8W3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 6 /fwupd/genesys/quirk/p40-hid
+# End of quirk tests
+# Start of hid-proxy tests
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.XLL8W3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 7 /fwupd/genesys/hid-proxy/missing
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.3NF8W3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 8 /fwupd/genesys/hid-proxy/correct
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.HI97W3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 9 /fwupd/genesys/hid-proxy/wrong-hub
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.GY6BX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 10 /fwupd/genesys/hid-proxy/replug
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.R79BX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 11 /fwupd/genesys/hid-proxy/no-regression
+# End of hid-proxy tests
+# Start of tpv tests
+ok 12 /fwupd/genesys/tpv/cross-model
+ok 13 /fwupd/genesys/tpv/unknown-identity
+ok 14 /fwupd/genesys/tpv/check-firmware-not-relaxed
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.VJZBX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 15 /fwupd/genesys/tpv/shared-hid-own-dock
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.742BX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.A2XBX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 16 /fwupd/genesys/tpv/shared-hid-refused
+ok 17 /fwupd/genesys/tpv/non-strict-gap # SKIP non-strict path skips PROJECT/IC; expected behaviour not yet defined
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.FTNBX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 18 /fwupd/genesys/tpv/p34-quirk
+ok 19 /fwupd/genesys/tpv/blank-identity
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.0FXCX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 20 /fwupd/genesys/tpv/hid-candidates
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.2OZCX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 21 /fwupd/genesys/tpv/single-hid-replug
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.VKQCX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 22 /fwupd/genesys/tpv/single-hid-ambiguous
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.GKTCX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 23 /fwupd/genesys/tpv/single-hid-p40-unchanged
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.J0JCX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 24 /fwupd/genesys/tpv/parent-hub
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.11NCX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 25 /fwupd/genesys/tpv/parent-hub-quirk
+# FuQuirks-INFO: loading quirks from /tmp/fwupd-source/plugins/genesys
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.h
+# FuQuirks-DEBUG: skipping invalid file meson.build
+# FuQuirks-DEBUG: skipping invalid file tests
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-common.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-pd-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-self-test.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-codesign-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-scaler-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub.rs
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-hubhid-device.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.h
+# FuQuirks-DEBUG: skipping invalid file README.md
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-device.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-firmware.h
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-usbhub-dev-firmware.c
+# FuQuirks-DEBUG: skipping invalid file fu-genesys-plugin.c
+# XbSilo-DEBUG: attempting to load /tmp/.JYECX3
+# XbSilo-DEBUG: failed to load silo: blob too small
+# XbSilo-DEBUG: detected content type of genesys-usbhub-fwbank.quirk to be text/plain
+# XbSilo-DEBUG: detected content type of genesys.quirk to be text/plain
+# FuConfig-DEBUG: ::configuration loaded
+# FuHwids-DEBUG: HardwareID-00 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-01 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-02 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-03 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-04 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-05 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-06 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-07 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-08 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-09 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-10 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-11 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-12 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-13 is not available, not available as 'Manufacturer' unknown
+# FuHwids-DEBUG: HardwareID-14 is not available, not available as 'Manufacturer' unknown
+# FuContext-DEBUG: SMBIOS not supported
+# FuContext-INFO: Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+ok 26 /fwupd/genesys/tpv/parent-hub-entries
+# End of tpv tests
+# End of genesys tests
+# End of fwupd tests

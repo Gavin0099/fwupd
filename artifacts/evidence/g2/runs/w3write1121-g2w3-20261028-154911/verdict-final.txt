@@ -1,0 +1,2 @@
+VERDICT 1121 W3 (bank1 write 86.23 -> 86.24 + cold cycle + post-write dump vs expected): PASS
+claim boundary: PASS = the plugin wrote bank1 with the 86.24 image, its own blank check and read-back verify passed, and the cold-cycle dump equals the pre-write dump with bank1 replaced (bank2 untouched, PD/dev regions untouched). Not claimed: cross-version update through the official LVFS CAB flow, interrupted-write recovery, which bank booted after the write, behaviour of 1122/1123, release readiness.
