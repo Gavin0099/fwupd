@@ -1,0 +1,4 @@
+Idle…
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+The connection is closed
+g2-f09-host-mapping.sh: line 177: 1475442 Segmentation fault      sudo sh -c 'echo $$ >"$0"; exec "$@"' "$DAEMON_PIDFILE" env FWUPD_DBUS_SOCKET="$SOCK" FWUPD_POLKIT_NOCHECK=1 FWUPD_SYSCONFDIR="$WORK/etc" FWUPD_LOCALSTATEDIR="$WORK/local" FWUPD_DATADIR_QUIRKS="$QUIRKS" CACHE_DIRECTORY="$WORK/cache" STATE_DIRECTORY="$WORK/state" LD_LIBRARY_PATH="$BUNDLE/lib" "$BUNDLE/fwupd" -vv > "$OUT/daemon.log" 2>&1

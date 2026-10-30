@@ -39,5 +39,10 @@ Added 2026-10-30 (F03/F07/F09 milestone)
   the signed local metadata; daemon-compiled silos as XML only). No private key (scan done), no host name or
   private IP (scan done); /home/gene paths appear. Test cert and key are throw-away and are not in this directory.
 
+- runs/f09-host-mapping-20261030-100829 (PASS) and runs/f09-host-mapping-20261030-100452-FAILED: owner-run read-only
+  host mapping runs (summaries, checker, get-devices/get-releases/get-upgrades JSON, last 30 daemon log lines). The
+  first one failed on a script error (file:// remote); kept because it shows the reason. get-devices.json carries the
+  hubs' generic USB serial string BCDEFGHI. usbmon capture, work/ cache and the daemon's generated client key are not copied.
+
 Integrity: SHA256SUMS.workspace lists every file in this directory except itself.
 Everything here is evidence of what was run. It is not proof that the hubs update correctly.

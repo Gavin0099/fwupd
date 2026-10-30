@@ -1,0 +1,15 @@
+FAIL H0 the signed local metadata was accepted by the daemon (['refresh-rc=1'])
+FAIL H0b remote p34-test is enabled after the refresh ([])
+FAIL H1 exactly three genesys devices (6)
+PASS H2 hub 1121: exactly one genesys device with its instance id
+PASS H3 hub 1121: Version '86.24' == sysfs bcdDevice 8624
+FAIL H4 hub 1121: get-releases offers exactly ['86.17', '86.24'] (got [])
+PASS H9 hub 1121: no upgrade offered, it already runs the newest release ([])
+PASS H2 hub 1122: exactly one genesys device with its instance id
+PASS H3 hub 1122: Version '87.16' == sysfs bcdDevice 8716
+FAIL H4 hub 1122: get-releases offers exactly ['87.10', '87.16'] (got [])
+PASS H9 hub 1122: no upgrade offered, it already runs the newest release ([])
+PASS H2 hub 1123: exactly one genesys device with its instance id
+PASS H3 hub 1123: Version '88.17' == sysfs bcdDevice 8817
+FAIL H4 hub 1123: get-releases offers exactly ['88.10', '88.17'] (got [])
+PASS H9 hub 1123: no upgrade offered, it already runs the newest release ([])

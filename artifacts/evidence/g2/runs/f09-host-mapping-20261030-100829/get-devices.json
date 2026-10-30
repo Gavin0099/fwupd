@@ -1,0 +1,190 @@
+{
+  "Devices": [
+    {
+      "Name": "MonitorController",
+      "DeviceId": "785d925fcf27ca766c44f02b5cbfda817896c4e5",
+      "ParentDeviceId": "813b4757e78d708603a80ead0a2b6ef1364b7790",
+      "CompositeId": "813b4757e78d708603a80ead0a2b6ef1364b7790",
+      "InstanceIds": [
+        "USB\\VID_17EF&PID_F00F"
+      ],
+      "Guid": [
+        "5d1cbb51-4276-5272-98de-fb9d17931bdb"
+      ],
+      "Serial": "BCDEFGHI",
+      "Plugin": "genesys",
+      "Flags": [
+        "can-emulation-tag"
+      ],
+      "Vendor": "Lenovo",
+      "VendorIds": [
+        "USB:0x17EF"
+      ],
+      "Version": "1.0",
+      "VersionFormat": "bcd",
+      "VersionRaw": 256,
+      "Created": 1793326117
+    },
+    {
+      "Name": "USB HID DEVICE",
+      "DeviceId": "6634f2ec38e397f1aa3f31e95ba1bc0a69dec2b1",
+      "ParentDeviceId": "5ed6bd98b7284f70c849a63dae6dd2d2bc78b938",
+      "CompositeId": "5ed6bd98b7284f70c849a63dae6dd2d2bc78b938",
+      "InstanceIds": [
+        "USB\\VID_17EF&PID_4C42"
+      ],
+      "Guid": [
+        "ed47cd1b-2e2d-54c5-9d23-25a0922dfb63"
+      ],
+      "Serial": "BCDEFGHI",
+      "Plugin": "genesys",
+      "Flags": [
+        "can-emulation-tag"
+      ],
+      "Vendor": "Lenovo",
+      "VendorIds": [
+        "USB:0x17EF"
+      ],
+      "Version": "1.0",
+      "VersionFormat": "bcd",
+      "VersionRaw": 256,
+      "Created": 1793326117
+    },
+    {
+      "Name": "USB HID DEVICE",
+      "DeviceId": "3e3a7b6582a010da5b343fcb34c655b3394be4a9",
+      "ParentDeviceId": "a6ac74eb9d266e92632936d19976d755b043b55c",
+      "CompositeId": "a6ac74eb9d266e92632936d19976d755b043b55c",
+      "InstanceIds": [
+        "USB\\VID_17EF&PID_4C41"
+      ],
+      "Guid": [
+        "e57444e2-7b97-51ec-b8f8-3b1a64aadcf2"
+      ],
+      "Serial": "BCDEFGHI",
+      "Plugin": "genesys",
+      "Flags": [
+        "can-emulation-tag"
+      ],
+      "Vendor": "Lenovo",
+      "VendorIds": [
+        "USB:0x17EF"
+      ],
+      "Version": "1.0",
+      "VersionFormat": "bcd",
+      "VersionRaw": 256,
+      "Created": 1793326117
+    },
+    {
+      "Name": "USB2.1 Hub",
+      "DeviceId": "813b4757e78d708603a80ead0a2b6ef1364b7790",
+      "InstanceIds": [
+        "USB\\VID_17EF&PID_1121&IC_352510&BONDING_F8",
+        "USB\\VID_17EF&PID_1121&IC_352510&BONDING_F8&RUNMODE_C",
+        "USB\\VID_17EF&PID_1121&VENDOR_GENESYSLOGIC&IC_352510&BONDING_F8&PORTNUM_37&VENDORSUP_DF9896E4-DF97-5A54-941D-D01CCBBA4892",
+        "USB\\VID_17EF&PID_1121&PROJECT_1DD3EB71-4D71-5AFB-9384-C674A60F7797"
+      ],
+      "Guid": [
+        "acdfc70f-41ef-570f-9aae-6d2ad3179728",
+        "3b1d5ec8-373f-524e-9f5f-3fe75afe84af",
+        "1ab4dbfc-b6b3-5f8b-96a0-9ba8467bd525",
+        "008d820f-ffc9-502d-8f25-f9313d04e8de"
+      ],
+      "Plugin": "genesys",
+      "Protocols": [
+        "com.genesys.usbhub"
+      ],
+      "Flags": [
+        "updatable",
+        "can-verify",
+        "can-verify-image",
+        "dual-image",
+        "unsigned-payload",
+        "can-emulation-tag"
+      ],
+      "Vendor": "Lenovo",
+      "VendorIds": [
+        "USB:0x17EF"
+      ],
+      "Version": "86.24",
+      "VersionFormat": "bcd",
+      "VersionRaw": 34340,
+      "InstallDuration": 9,
+      "Created": 1793326117
+    },
+    {
+      "Name": "USB2.1 Hub",
+      "DeviceId": "a6ac74eb9d266e92632936d19976d755b043b55c",
+      "InstanceIds": [
+        "USB\\VID_17EF&PID_1122&IC_352350&BONDING_0F",
+        "USB\\VID_17EF&PID_1122&IC_352350&BONDING_0F&RUNMODE_C",
+        "USB\\VID_17EF&PID_1122&VENDOR_GENESYSLOGIC&IC_352350&BONDING_0F&PORTNUM_45&VENDORSUP_511AE622-2BB9-54AC-9237-8B5023FEB5EB",
+        "USB\\VID_17EF&PID_1122&PROJECT_090056A7-1283-59A6-BBE1-BD6981863B04"
+      ],
+      "Guid": [
+        "86123aec-72f8-5b77-94ff-d07116d47de3",
+        "349e8ad7-5bfc-5240-81e8-9dde03987dfa",
+        "f829dbcf-f547-522d-b05e-00f8e800531d",
+        "7ea0761a-9e0c-5879-b808-e8d9b8beafae"
+      ],
+      "Plugin": "genesys",
+      "Protocols": [
+        "com.genesys.usbhub"
+      ],
+      "Flags": [
+        "updatable",
+        "can-verify",
+        "can-verify-image",
+        "dual-image",
+        "unsigned-payload",
+        "can-emulation-tag"
+      ],
+      "Vendor": "Lenovo",
+      "VendorIds": [
+        "USB:0x17EF"
+      ],
+      "Version": "87.16",
+      "VersionFormat": "bcd",
+      "VersionRaw": 34582,
+      "InstallDuration": 9,
+      "Created": 1793326117
+    },
+    {
+      "Name": "USB2.1 Hub",
+      "DeviceId": "5ed6bd98b7284f70c849a63dae6dd2d2bc78b938",
+      "InstanceIds": [
+        "USB\\VID_17EF&PID_1123&IC_352350&BONDING_0F",
+        "USB\\VID_17EF&PID_1123&IC_352350&BONDING_0F&RUNMODE_C",
+        "USB\\VID_17EF&PID_1123&VENDOR_GENESYSLOGIC&IC_352350&BONDING_0F&PORTNUM_34&VENDORSUP_511AE622-2BB9-54AC-9237-8B5023FEB5EB",
+        "USB\\VID_17EF&PID_1123&PROJECT_26F82A09-DCA6-5026-88E1-CEF9ABA32F67"
+      ],
+      "Guid": [
+        "902a9f13-d633-5b5a-8b97-38f577769599",
+        "9f60fec6-b8f6-5171-bcd3-d2e34452d6cc",
+        "ec4aa0c3-473f-59f1-96dc-200f12a9c46e",
+        "9a0bece0-69e7-5489-a218-6645fb94f72d"
+      ],
+      "Plugin": "genesys",
+      "Protocols": [
+        "com.genesys.usbhub"
+      ],
+      "Flags": [
+        "updatable",
+        "can-verify",
+        "can-verify-image",
+        "dual-image",
+        "unsigned-payload",
+        "can-emulation-tag"
+      ],
+      "Vendor": "Lenovo",
+      "VendorIds": [
+        "USB:0x17EF"
+      ],
+      "Version": "88.17",
+      "VersionFormat": "bcd",
+      "VersionRaw": 34839,
+      "InstallDuration": 9,
+      "Created": 1793326117
+    }
+  ]
+}

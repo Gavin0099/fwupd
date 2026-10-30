@@ -1,0 +1,1 @@
+bundle=/home/gene/p34run/bundle-f10-20261029 fwupd=43c17546583d2c4ed76393d297b7e76b96a0de550d4d2ae02665c619543ce760 meta=/home/gene/p34run/f09-20261030-093432/hw-metadata script=c4ad7d1cff6aefdf59997203f4c3e34c98859518fd84e2f0a5a637b5598e3a07 bus=1

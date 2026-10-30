@@ -1,0 +1,14 @@
+daemon-start 2026-10-30T10:05:01+08:00
+daemon-ready=1 2026-10-30T10:05:02+08:00
+get-devices-rc=0
+refresh-rc=1
+device-id-1121=813b4757e78d708603a80ead0a2b6ef1364b7790
+get-releases-1121-rc=1
+get-upgrades-1121-rc=1
+device-id-1122=a6ac74eb9d266e92632936d19976d755b043b55c
+get-releases-1122-rc=1
+get-upgrades-1122-rc=1
+device-id-1123=5ed6bd98b7284f70c849a63dae6dd2d2bc78b938
+get-releases-1123-rc=1
+get-upgrades-1123-rc=1
+daemon-stopped 2026-10-30T10:05:02+08:00

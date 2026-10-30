@@ -1,0 +1,30 @@
+02:08:38.530 FuEngine             902a9f13-d633-5b5a-8b97-38f577769599 was not found: indexed string '902a9f13-d633-5b5a-8b97-38f577769599' was unfound
+02:08:38.530 FuEngine             9f60fec6-b8f6-5171-bcd3-d2e34452d6cc was not found: indexed string '9f60fec6-b8f6-5171-bcd3-d2e34452d6cc' was unfound
+02:08:38.530 FuEngine             ec4aa0c3-473f-59f1-96dc-200f12a9c46e was not found: indexed string 'ec4aa0c3-473f-59f1-96dc-200f12a9c46e' was unfound
+02:08:38.530 FuEngine             9a0bece0-69e7-5489-a218-6645fb94f72d matched 1 components
+02:08:38.530 FuRelease            remote p34-test has kind=download and so marking as trusted
+02:08:38.530 FuEngine             requirement 2.0.0 ge 2.2.1 -> org.freedesktop.fwupd passed
+02:08:38.530 FuRelease            remote p34-test has kind=download and so marking as trusted
+02:08:38.531 FuEngine             requirement 2.0.0 ge 2.2.1 -> org.freedesktop.fwupd passed
+02:08:38.531 FuEngine             9a0bece0-69e7-5489-a218-6645fb94f72d matched 2 releases
+02:08:38.532 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+02:08:38.558 FuMain               called SetHints({'locale': 'en_US.UTF-8'},)
+02:08:38.558 FuClientList         client (null) added
+02:08:38.558 FuMain               connected clients: 1
+02:08:38.558 FuMain               got hint locale=en_US.UTF-8
+02:08:38.558 FuMain               called SetFeatureFlags(uint64 233,)
+02:08:38.558 FuMain               called GetDevices()
+02:08:38.559 FuMain               called GetUpgrades('5ed6bd98b7284f70c849a63dae6dd2d2bc78b938',)
+02:08:38.559 FuEngine             902a9f13-d633-5b5a-8b97-38f577769599 was not found: indexed string '902a9f13-d633-5b5a-8b97-38f577769599' was unfound
+02:08:38.559 FuEngine             9f60fec6-b8f6-5171-bcd3-d2e34452d6cc was not found: indexed string '9f60fec6-b8f6-5171-bcd3-d2e34452d6cc' was unfound
+02:08:38.559 FuEngine             ec4aa0c3-473f-59f1-96dc-200f12a9c46e was not found: indexed string 'ec4aa0c3-473f-59f1-96dc-200f12a9c46e' was unfound
+02:08:38.559 FuEngine             9a0bece0-69e7-5489-a218-6645fb94f72d matched 1 components
+02:08:38.559 FuRelease            remote p34-test has kind=download and so marking as trusted
+02:08:38.560 FuEngine             requirement 2.0.0 ge 2.2.1 -> org.freedesktop.fwupd passed
+02:08:38.560 FuRelease            remote p34-test has kind=download and so marking as trusted
+02:08:38.560 FuEngine             requirement 2.0.0 ge 2.2.1 -> org.freedesktop.fwupd passed
+02:08:38.560 FuEngine             9a0bece0-69e7-5489-a218-6645fb94f72d matched 2 releases
+02:08:38.560 FuEngine             ignoring 88.10 < 88.17
+02:08:38.560 FuEngine             ignoring 88.17 == 88.17
+02:08:38.560 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+02:08:38.571 FuMain               Received SIGTERM

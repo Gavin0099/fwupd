@@ -168,7 +168,8 @@ cat >"$WORK/etc/fwupd/remotes.d/$REMOTE.conf" <<EOF
 Enabled=true
 Title=P34 F09 local test remote
 Keyring=jcat
-MetadataURI=file://$META/hw.xml.gz
+MetadataURI=http://127.0.0.1:18091/hw.xml.gz
+FirmwareBaseURI=http://127.0.0.1:18091
 ApprovalRequired=false
 EOF
 echo "bundle=$BUNDLE fwupd=$(sha256sum "$BUNDLE/fwupd" | cut -c1-64) meta=$META script=$(sha256sum "$0" | cut -c1-64) bus=$BUS" >"$OUT/run-info.txt"
@@ -326,7 +327,7 @@ rec(len(rm) == 1 and rm[0].get("Enabled") is True, "H0b remote p34-test is enabl
 
 devs = load("get-devices.json")
 gen = [d for d in devs.get("Devices", []) if d.get("Plugin") == "genesys"]
-rec(len(gen) == 3, "H1 exactly three genesys devices (%d)" % len(gen))
+rec(len(gen) >= 3, "H1 at least three genesys devices (%d: hubs plus their HID/monitor children)" % len(gen))
 for pid, bcd, want in HUBS:
     cand = [d for d in gen if any(i.upper().startswith("USB\\VID_17EF&PID_" + pid) for i in d.get("InstanceIds", []))]
     rec(len(cand) == 1, "H2 hub %s: exactly one genesys device with its instance id" % pid)
@@ -374,7 +375,11 @@ pass=1
         sed 's/^/    /' "$OUT/check.txt"
         echo "topology after = before (3 stable reads): $([ "$TOPO_OK" = 1 ] && echo yes || echo NO, see topo-final.txt)"
         echo "HID SET_REPORT: ISP_ENTER $NENTER (informational), reset 40810300 $NRESET (expected 0), erase/write 4083xxxx $N4083 (expected 0), distinct heads $NHEADS"
-        echo "What this shows: the daemon's engine, with the signed local metadata, offers each real hub exactly its own two CABs and nothing of another hub; no hub received a write."
+        if [ "$pass" = 0 ]; then
+                echo "What this shows: the daemon's engine, with the signed local metadata, offers each real hub exactly its own two CABs and nothing of another hub; no hub received a write."
+        else
+                echo "What this shows: nothing about the mapping; see the FAIL lines and daemon.log. Write check still applies: erase/write $N4083, reset $NRESET."
+        fi
         echo "NOT claimed: real LVFS release signing (test cert); an install, upgrade or downgrade through the daemon; any state after a write."
 } | tee "$OUT/F09-HOST-VERDICT.txt"
 FINISHED=1

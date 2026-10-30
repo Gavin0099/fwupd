@@ -1,0 +1,8 @@
+Idle…
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+compile   info.libusb                   1.0.27
+compile   org.freedesktop.fwupd         2.2.1
+compile   com.hughsie.libxmlb           0.3.24
+runtime   com.hughsie.libxmlb           0.3.24
+runtime   org.kernel                    7.0.0-31-generic
+runtime   org.freedesktop.fwupd         2.2.1

@@ -1,0 +1,63 @@
+{
+  "Releases": [
+    {
+      "AppstreamId": "com.lenovo.P34WD40.L1.firmware",
+      "RemoteId": "p34-test",
+      "Name": "P34WD-40 L1 USB hub 1121",
+      "Summary": "Hub firmware for the Lenovo P34WD-40 (L1, 17EF:1121)",
+      "Description": "<p>Hub firmware 86.24.</p>",
+      "Version": "86.24",
+      "Filename": "p34-L1-1121-86.24.cab",
+      "Protocol": "com.genesys.usbhub",
+      "Categories": [
+        "X-Device"
+      ],
+      "Checksum": [
+        "fbf908e4926c92f3c41c04aa16a76e54599421f6",
+        "165a3e45d28bf46b676586df1db553870cb914a6c91b2de97ad57ad3542189e4"
+      ],
+      "License": "LicenseRef-proprietary",
+      "Size": 45056,
+      "Locations": [
+        "http://127.0.0.1:18091/p34-L1-1121-86.24.cab"
+      ],
+      "Homepage": "https://www.lenovo.com/",
+      "Urgency": "medium",
+      "Vendor": "Lenovo",
+      "Flags": [
+        "trusted-metadata"
+      ],
+      "InstallDuration": 9
+    },
+    {
+      "AppstreamId": "com.lenovo.P34WD40.L1.firmware",
+      "RemoteId": "p34-test",
+      "Name": "P34WD-40 L1 USB hub 1121",
+      "Summary": "Hub firmware for the Lenovo P34WD-40 (L1, 17EF:1121)",
+      "Description": "<p>Hub firmware 86.17.</p>",
+      "Version": "86.17",
+      "Filename": "p34-L1-1121-86.17.cab",
+      "Protocol": "com.genesys.usbhub",
+      "Categories": [
+        "X-Device"
+      ],
+      "Checksum": [
+        "2350d6431ed3ca92a0665be4091904c099582545",
+        "58279fdec3a730d7c1a1fde357d83d7deaa1e0aaba950e04e1e4b860dca74764"
+      ],
+      "License": "LicenseRef-proprietary",
+      "Size": 45056,
+      "Locations": [
+        "http://127.0.0.1:18091/p34-L1-1121-86.17.cab"
+      ],
+      "Homepage": "https://www.lenovo.com/",
+      "Urgency": "medium",
+      "Vendor": "Lenovo",
+      "Flags": [
+        "trusted-metadata",
+        "is-downgrade"
+      ],
+      "InstallDuration": 9
+    }
+  ]
+}

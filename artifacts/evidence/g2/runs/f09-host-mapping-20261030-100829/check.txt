@@ -1,0 +1,36 @@
+PASS H0 the signed local metadata was accepted by the daemon (['refresh-rc=0'])
+PASS H0b remote p34-test is enabled after the refresh ([('p34-test', True)])
+PASS H1 at least three genesys devices (6: hubs plus their HID/monitor children)
+PASS H2 hub 1121: exactly one genesys device with its instance id
+PASS H3 hub 1121: Version '86.24' == sysfs bcdDevice 8624
+PASS H4 hub 1121: get-releases offers exactly ['86.17', '86.24'] (got ['86.17', '86.24'])
+PASS H5 hub 1121 86.24: RemoteId p34-test
+PASS H6 hub 1121 86.24: CAB ['p34-L1-1121-86.24.cab'] (expected p34-L1-1121-86.24.cab)
+PASS H7 hub 1121 86.24: no CAB of another hub
+PASS H5 hub 1121 86.17: RemoteId p34-test
+PASS H6 hub 1121 86.17: CAB ['p34-L1-1121-86.17.cab'] (expected p34-L1-1121-86.17.cab)
+PASS H7 hub 1121 86.17: no CAB of another hub
+PASS H8 hub 1121 86.17: relative to 86.24 it is a downgrade (flags ['trusted-metadata', 'is-downgrade'])
+PASS H9 hub 1121: no upgrade offered, it already runs the newest release ([])
+PASS H2 hub 1122: exactly one genesys device with its instance id
+PASS H3 hub 1122: Version '87.16' == sysfs bcdDevice 8716
+PASS H4 hub 1122: get-releases offers exactly ['87.10', '87.16'] (got ['87.10', '87.16'])
+PASS H5 hub 1122 87.16: RemoteId p34-test
+PASS H6 hub 1122 87.16: CAB ['p34-L2-1122-87.16.cab'] (expected p34-L2-1122-87.16.cab)
+PASS H7 hub 1122 87.16: no CAB of another hub
+PASS H5 hub 1122 87.10: RemoteId p34-test
+PASS H6 hub 1122 87.10: CAB ['p34-L2-1122-87.10.cab'] (expected p34-L2-1122-87.10.cab)
+PASS H7 hub 1122 87.10: no CAB of another hub
+PASS H8 hub 1122 87.10: relative to 87.16 it is a downgrade (flags ['trusted-metadata', 'is-downgrade'])
+PASS H9 hub 1122: no upgrade offered, it already runs the newest release ([])
+PASS H2 hub 1123: exactly one genesys device with its instance id
+PASS H3 hub 1123: Version '88.17' == sysfs bcdDevice 8817
+PASS H4 hub 1123: get-releases offers exactly ['88.10', '88.17'] (got ['88.10', '88.17'])
+PASS H5 hub 1123 88.17: RemoteId p34-test
+PASS H6 hub 1123 88.17: CAB ['p34-L3-1123-88.17.cab'] (expected p34-L3-1123-88.17.cab)
+PASS H7 hub 1123 88.17: no CAB of another hub
+PASS H5 hub 1123 88.10: RemoteId p34-test
+PASS H6 hub 1123 88.10: CAB ['p34-L3-1123-88.10.cab'] (expected p34-L3-1123-88.10.cab)
+PASS H7 hub 1123 88.10: no CAB of another hub
+PASS H8 hub 1123 88.10: relative to 88.17 it is a downgrade (flags ['trusted-metadata', 'is-downgrade'])
+PASS H9 hub 1123: no upgrade offered, it already runs the newest release ([])

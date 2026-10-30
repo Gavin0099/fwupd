@@ -1,0 +1,30 @@
+02:05:02.390 FuEngine             requirement 2.0.0 ge 2.2.1 -> org.freedesktop.fwupd passed
+02:05:02.390 FuEngine             9a0bece0-69e7-5489-a218-6645fb94f72d matched 2 releases
+02:05:02.391 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+02:05:02.435 FuMain               called SetHints({'locale': 'en_US.UTF-8'},)
+02:05:02.435 FuClientList         client (null) added
+02:05:02.435 FuMain               connected clients: 1
+02:05:02.435 FuMain               got hint locale=en_US.UTF-8
+02:05:02.435 FuMain               called SetFeatureFlags(uint64 233,)
+02:05:02.436 FuMain               called GetRemotes()
+02:05:02.437 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+02:05:02.475 FuMain               called SetHints({'locale': 'en_US.UTF-8'},)
+02:05:02.475 FuClientList         client (null) added
+02:05:02.475 FuMain               connected clients: 1
+02:05:02.475 FuMain               got hint locale=en_US.UTF-8
+02:05:02.476 FuMain               called SetFeatureFlags(uint64 233,)
+02:05:02.476 FuMain               called GetPlugins()
+02:05:02.479 FuMain               called UpdateMetadata('p34-test', handle 10, handle 11)
+02:05:02.480 FuJcat               got 1 PKCS7 signatures
+02:05:02.480 FuJcat               GnuTLS: There was a non-CA certificate in the trusted list: O=P34WD-40 test only,CN=P34 F04 test signing key.
+02:05:02.480 FuJcat               GnuTLS: There was a non-CA certificate in the trusted list: O=P34WD-40 test only,CN=P34 F04 test signing key.
+02:05:02.480 FuJcat               loaded 2 certificates
+02:05:02.481 FuJcat               verified: FuJcatResult:
+    Timestamp:          2026-10-30T01:34:42Z
+    Authority:          CN=P34 F04 test signing key,O=P34WD-40 test only
+    FuJcatGnutlsPkcs7Engine:
+        Kind:           pkcs7
+        VerifyKind:     signature
+
+02:05:02.481 FuCommon             mapped file /home/gene/p34run/f09-20261030-093432/hw-metadata/hw.xml.gz of size 0x6c6
+02:05:02.481 Fwupd                fwupd_file_input_stream_new: assertion 'path != NULL' failed
