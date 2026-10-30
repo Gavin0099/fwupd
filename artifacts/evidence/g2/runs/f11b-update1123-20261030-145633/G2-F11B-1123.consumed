@@ -1,0 +1,13 @@
+consumed 2026-10-30T14:56:52+08:00
+script_sha256=ccb1711485268709f5e7b8e55ab1a2c03aee7ae7acc5bde64b494b6b788fc9ff
+image_sha256=42ba39a96f7b1899f6b2f91b360fd3a34efd4dcfd1964f1a514c404c1e18c271
+cab_sha256=f20785c7721ac6b8b4e9c592f5b5809cb210d6b8eb94f9289125032d62bdaf0d
+out=/home/gene/p34run/f11a-update1123-20261030-145633
+hub_devnum=76 hid_devnum=77
+device_id=5ed6bd98b7284f70c849a63dae6dd2d2bc78b938
+update-exited 0 2026-10-30T14:56:59+08:00
+write-phase health=PASS evidence=PASS daemon-view=PASS 2026-10-30T14:57:11+08:00
+post-dump-start 2026-10-30T14:57:32+08:00
+post-dump-tool-exited 0 2026-10-30T14:57:37+08:00
+final-verdict PASS 2026-10-30T14:57:48+08:00
+verdict-written 2026-10-30T14:57:48+08:00

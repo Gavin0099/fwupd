@@ -76,5 +76,12 @@ Added 2026-10-30 (F03/F07/F09 milestone)
   Start state = the post-F11a dump; expected end state = the post-F10 dump (sha256 8c44d6b1...afe2). Preflight only (bash -n, --preflight-only,
   preflight mutations); not run, not started by the agent. The owner authorised handing over the command on 2026-10-30; the run itself is the owner's.
 
+- runs/f11b-update1123-20261030-145633 (PASS): owner-run real F11b (1123 88.10 -> 88.17 via fwupdmgr update, private daemon, signed local remote,
+  cold cycle, read-only post-write dump; g2-f11b-daemon-upgrade-1123.sh, script sha256 ccb17114...c9ff). The original output dir is
+  /home/gene/p34run/f11a-update1123-20261030-145633 (the script kept an "f11a-" prefix in its output directory name; no other effect).
+  Post-write dump = flash-1123-postF11b-full-262144.bin, sha256 8c44d6b1525c027553bb117b962c25d9c315eb2df698130d11d702f1c078afe2,
+  byte-identical to flash-1123-postF10-full-262144.bin (agent cmp). Copied: summaries, topology files, expected flash, marker, last 300 daemon
+  log lines, last 200 dump-tool log lines. Not copied: write/work, post/work, usbmon captures, full daemon log, cabinets, the dump itself.
+
 Integrity: SHA256SUMS.workspace lists every file in this directory except itself.
 Everything here is evidence of what was run. It is not proof that the hubs update correctly.

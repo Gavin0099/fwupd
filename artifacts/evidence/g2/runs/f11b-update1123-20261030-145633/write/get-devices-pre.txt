@@ -1,0 +1,27 @@
+Idle…
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+Intel(R) Client Systems NUC8i5BEH
+│
+└─USB2.1 Hub:
+  │   Device ID:          5ed6bd98b7284f70c849a63dae6dd2d2bc78b938
+  │   Current version:    88.10
+  │   Vendor:             Lenovo (USB:0x17EF)
+  │   Install Duration:   9 seconds
+  │   GUIDs:              902a9f13-d633-5b5a-8b97-38f577769599 ← USB\VID_17EF&PID_1123&IC_352350&BONDING_0F
+  │                       9f60fec6-b8f6-5171-bcd3-d2e34452d6cc ← USB\VID_17EF&PID_1123&IC_352350&BONDING_0F&RUNMODE_C
+  │                       ec4aa0c3-473f-59f1-96dc-200f12a9c46e ← USB\VID_17EF&PID_1123&VENDOR_GENESYSLOGIC&IC_352350&BONDING_0F&PORTNUM_34&VENDORSUP_511AE622-2BB9-54AC-9237-8B5023FEB5EB
+  │                       9a0bece0-69e7-5489-a218-6645fb94f72d ← USB\VID_17EF&PID_1123&PROJECT_26F82A09-DCA6-5026-88E1-CEF9ABA32F67
+  │   Device Flags:       • Updatable
+  │                       • Cryptographic hash verification is available
+  │                       • Device stages updates
+  │                       • Unsigned Payload
+  │                       • Can tag for emulation
+  │ 
+  └─USB HID DEVICE:
+        Device ID:        6634f2ec38e397f1aa3f31e95ba1bc0a69dec2b1
+        Current version:  1.0
+        Vendor:           Lenovo (USB:0x17EF)
+        Serial Number:    BCDEFGHI
+        GUID:             ed47cd1b-2e2d-54c5-9d23-25a0922dfb63 ← USB\VID_17EF&PID_4C42
+        Device Flags:     • Can tag for emulation
+      

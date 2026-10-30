@@ -1,0 +1,1 @@
+CMD fwupdmgr -v update --assume-yes --no-reboot-check --no-unreported-check --no-metadata-check --no-remote-check --no-device-prompt 5ed6bd98b7284f70c849a63dae6dd2d2bc78b938

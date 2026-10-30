@@ -1,0 +1,23 @@
+{
+  "Remotes": [
+    {
+      "Id": "p34-test",
+      "Kind": "download",
+      "MetadataUri": "http://127.0.0.1:18091/hw.xml.gz",
+      "MetadataUriSig": "http://127.0.0.1:18091/hw.xml.gz.jcat",
+      "FirmwareBaseUri": "http://127.0.0.1:18091",
+      "Title": "P34 F11b local signed test remote",
+      "FilenameCache": "/home/gene/p34run/f11a-update1123-20261030-145633/write/work/local/lib/fwupd/metadata/p34-test/firmware.xml.gz",
+      "FilenameCacheSig": "/home/gene/p34run/f11a-update1123-20261030-145633/write/work/local/lib/fwupd/metadata/p34-test/firmware.xml.gz.jcat",
+      "FilenameSource": "/home/gene/p34run/f11a-update1123-20261030-145633/write/work/etc/fwupd/remotes.d/p34-test.conf",
+      "Flags": 17,
+      "Enabled": true,
+      "ApprovalRequired": false,
+      "AutomaticReports": false,
+      "AutomaticSecurityReports": false,
+      "Priority": 0,
+      "Mtime": 1793343412,
+      "RefreshInterval": 86400
+    }
+  ]
+}

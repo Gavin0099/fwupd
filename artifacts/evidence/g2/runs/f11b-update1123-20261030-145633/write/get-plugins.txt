@@ -1,0 +1,489 @@
+Idle…
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+acpi_dmar:
+  Flags:                • [33m[1mDisabled[0m
+
+acpi_facp:
+  Flags:                • [33m[1mDisabled[0m
+
+acpi_ivrs:
+  Flags:                • [33m[1mDisabled[0m
+
+acpi_phat:
+  Flags:                • [33m[1mDisabled[0m
+
+acpi_sbom:
+  Flags:                • [33m[1mDisabled[0m
+
+algoltek_usb:
+  Flags:                • [33m[1mDisabled[0m
+
+algoltek_usbcr:
+  Flags:                • [33m[1mDisabled[0m
+
+amd_afc:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mRequired hardware was not found[0m
+
+amd_gpu:
+  Flags:                • [33m[1mDisabled[0m
+
+amd_kria:
+  Flags:                • [33m[1mDisabled[0m
+
+amd_pmc:
+  Flags:                • [33m[1mDisabled[0m
+
+analogix:
+  Flags:                • [33m[1mDisabled[0m
+
+android_boot:
+  Flags:                • [33m[1mDisabled[0m
+
+asus_hid:
+  Flags:                • [33m[1mDisabled[0m
+
+ata:
+  Flags:                • [33m[1mDisabled[0m
+
+aver_hid:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+bcm57xx:
+  Flags:                • [33m[1mDisabled[0m
+
+bios:
+  Flags:                • [33m[1mDisabled[0m
+
+blestech_tp:
+  Flags:                • [33m[1mDisabled[0m
+
+bnr_dp:
+  Flags:                • [33m[1mDisabled[0m
+
+ccgx:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+ccgx_dmc:
+  Flags:                • [33m[1mDisabled[0m
+
+cfu:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+corsair:
+  Flags:                • [33m[1mDisabled[0m
+
+cpu:
+  Flags:                • [33m[1mDisabled[0m
+
+cros_ec:
+  Flags:                • [33m[1mDisabled[0m
+
+dell:
+  Flags:                • [33m[1mDisabled[0m
+
+dell_dock:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+dell_kestrel:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+devlink:
+  Flags:                • [33m[1mDisabled[0m
+
+dfu:
+  Flags:                • [33m[1mDisabled[0m
+
+ebitdo:
+  Flags:                • [33m[1mDisabled[0m
+
+egis_moc:
+  Flags:                • [33m[1mDisabled[0m
+
+elan_kbd:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+elan_ts:
+  Flags:                • [33m[1mDisabled[0m
+
+elanfp:
+  Flags:                • [33m[1mDisabled[0m
+
+elantp:
+  Flags:                • [33m[1mDisabled[0m
+
+emmc:
+  Flags:                • [33m[1mDisabled[0m
+
+ep963x:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+fastboot:
+  Flags:                • [33m[1mDisabled[0m
+
+focal_fp:
+  Flags:                • [33m[1mDisabled[0m
+
+focal_moc:
+  Flags:                • [33m[1mDisabled[0m
+
+focal_touch:
+  Flags:                • [33m[1mDisabled[0m
+
+fpc:
+  Flags:                • [33m[1mDisabled[0m
+
+framework_qmk:
+  Flags:                • [33m[1mDisabled[0m
+
+fresco_pd:
+  Flags:                • [33m[1mDisabled[0m
+
+genesys:
+  Flags:                • [32m[1mReady[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+genesys_gl32xx:
+  Flags:                • [33m[1mDisabled[0m
+
+goodix_moc:
+  Flags:                • [33m[1mDisabled[0m
+
+goodixtp:
+  Flags:                • [33m[1mDisabled[0m
+
+gpio:
+  Flags:                • [33m[1mDisabled[0m
+
+himax_tp:
+  Flags:                • [33m[1mDisabled[0m
+
+hp_bios_cfg:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mRequired hardware was not found[0m
+
+hpi_cfu:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+huddly_usb:
+  Flags:                • [33m[1mDisabled[0m
+
+hughski_colorhug:
+  Flags:                • [33m[1mDisabled[0m
+
+igsc:
+  Flags:                • [33m[1mDisabled[0m
+
+ilitek_its:
+  Flags:                • [33m[1mDisabled[0m
+
+intel_amt:
+  Flags:                • [33m[1mDisabled[0m
+
+intel_cvs:
+  Flags:                • [33m[1mDisabled[0m
+
+intel_mchi:
+  Flags:                • [33m[1mDisabled[0m
+
+intel_me_pci:
+  Flags:                • [33m[1mDisabled[0m
+
+intel_me_smbios:
+  Flags:                • [33m[1mDisabled[0m
+
+intel_mkhi:
+  Flags:                • [33m[1mDisabled[0m
+
+intel_usb4:
+  Flags:                • [33m[1mDisabled[0m
+
+iommu:
+  Flags:                • [33m[1mDisabled[0m
+
+jabra:
+  Flags:                • [33m[1mDisabled[0m
+
+jabra_file:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+jabra_gnp:
+  Flags:                • [33m[1mDisabled[0m
+
+kinetic_dp:
+  Flags:                • [33m[1mDisabled[0m
+
+legion_hid:
+  Flags:                • [33m[1mDisabled[0m
+
+legion_hid2:
+  Flags:                • [33m[1mDisabled[0m
+
+lenovo_accessory:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+lenovo_dock:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+lenovo_thinklmi:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mRequired hardware was not found[0m
+
+linux_display:
+  Flags:                • [33m[1mDisabled[0m
+
+linux_fwattr:
+  Flags:                • [33m[1mDisabled[0m
+
+linux_lockdown:
+  Flags:                • [32m[1mReady[0m
+
+linux_sleep:
+  Flags:                • [33m[1mDisabled[0m
+
+linux_swap:
+  Flags:                • [33m[1mDisabled[0m
+
+linux_tainted:
+  Flags:                • [33m[1mDisabled[0m
+
+logind:
+  Flags:                • [32m[1mReady[0m
+
+logitech_bulkcontroller:
+  Flags:                • [33m[1mDisabled[0m
+
+logitech_hidpp:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+logitech_rallysystem:
+  Flags:                • [33m[1mDisabled[0m
+
+logitech_scribe:
+  Flags:                • [33m[1mDisabled[0m
+
+logitech_tap:
+  Flags:                • [33m[1mDisabled[0m
+
+lxs_touch:
+  Flags:                • [33m[1mDisabled[0m
+
+mediatek_scaler:
+  Flags:                • [33m[1mDisabled[0m
+
+msr:
+  Flags:                • [32m[1mReady[0m
+
+mtd:
+  Flags:                • [33m[1mDisabled[0m
+
+nordic_hid:
+  Flags:                • [33m[1mDisabled[0m
+
+novatek_ts:
+  Flags:                • [33m[1mDisabled[0m
+
+nvme:
+  Flags:                • [33m[1mDisabled[0m
+
+parade_lspcon:
+  Flags:                • [33m[1mDisabled[0m
+
+parade_usbhub:
+  Flags:                • [33m[1mDisabled[0m
+
+pci_bcr:
+  Flags:                • [33m[1mDisabled[0m
+
+pci_psp:
+  Flags:                • [33m[1mDisabled[0m
+
+pixart_rf:
+  Flags:                • [33m[1mDisabled[0m
+
+pixart_tp:
+  Flags:                • [33m[1mDisabled[0m
+
+powerd:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mRequired hardware was not found[0m
+
+qc_firehose:
+  Flags:                • [33m[1mDisabled[0m
+
+qc_s5gen2:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+qsi_dock:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+raydium_tp:
+  Flags:                • [33m[1mDisabled[0m
+
+realtek_alc408x:
+  Flags:                • [33m[1mDisabled[0m
+
+realtek_mst:
+  Flags:                • [33m[1mDisabled[0m
+
+redfish:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mRequired hardware was not found[0m
+                        • [32m[1mConfiguration is only readable by the system administrator[0m
+
+rp_pico:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+rts54hub:
+  Flags:                • [33m[1mDisabled[0m
+
+scsi:
+  Flags:                • [33m[1mDisabled[0m
+
+snap:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mRequired hardware was not found[0m
+
+starlabs_coreboot:
+  Flags:                • [33m[1mDisabled[0m
+                        • [32m[1mEnabled if hardware matches[0m
+
+steelseries:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+sunplus_camera:
+  Flags:                • [33m[1mDisabled[0m
+
+sunwinon_hid:
+  Flags:                • [33m[1mDisabled[0m
+
+synaptics_cape:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+synaptics_cxaudio:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+synaptics_mst:
+  Flags:                • [33m[1mDisabled[0m
+
+synaptics_prometheus:
+  Flags:                • [33m[1mDisabled[0m
+
+synaptics_rmi:
+  Flags:                • [33m[1mDisabled[0m
+
+synaptics_vmm9:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+system76_launch:
+  Flags:                • [33m[1mDisabled[0m
+
+telink_dfu:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+test:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin is only for testing[0m
+
+test_ble:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin is only for testing[0m
+
+thelio_io:
+  Flags:                • [33m[1mDisabled[0m
+
+thunderbolt:
+  Flags:                • [33m[1mDisabled[0m
+
+ti_tps6598x:
+  Flags:                • [33m[1mDisabled[0m
+
+tpm:
+  Flags:                • [33m[1mDisabled[0m
+
+uefi_capsule:
+  Flags:                • [33m[1mDisabled[0m
+                        • [32m[1mWill measure elements of system integrity around an update[0m
+
+uefi_db:
+  Flags:                • [33m[1mDisabled[0m
+
+uefi_dbx:
+  Flags:                • [33m[1mDisabled[0m
+
+uefi_esrt:
+  Flags:                • [33m[1mDisabled[0m
+
+uefi_kek:
+  Flags:                • [33m[1mDisabled[0m
+
+uefi_mok:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mRequired hardware was not found[0m
+
+uefi_pk:
+  Flags:                • [33m[1mDisabled[0m
+
+uefi_recovery:
+  Flags:                • [33m[1mDisabled[0m
+
+uefi_sbat:
+  Flags:                • [33m[1mDisabled[0m
+
+uf2:
+  Flags:                • [33m[1mDisabled[0m
+
+upower:
+  Flags:                • [32m[1mReady[0m
+
+usi_dock:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+vbe:
+  Flags:                • [33m[1mDisabled[0m
+
+vli:
+  Flags:                • [33m[1mDisabled[0m
+
+wacom_raw:
+  Flags:                • [33m[1mDisabled[0m
+
+wacom_usb:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+wch_ch341a:
+  Flags:                • [33m[1mDisabled[0m
+
+wch_ch347:
+  Flags:                • [33m[1mDisabled[0m
+
+wistron_dock:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+
+xy_kbms:
+  Flags:                • [33m[1mDisabled[0m
+                        • [33m[1mPlugin enumeration may change device state[0m
+

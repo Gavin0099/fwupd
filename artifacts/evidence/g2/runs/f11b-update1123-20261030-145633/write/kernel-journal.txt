@@ -1,0 +1,30 @@
+Oct 30 14:56:51 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C42.02F7: hiddev3,hidraw3: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.2.4/input0
+Oct 30 14:56:53 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C42.02F8: hiddev3,hidraw3: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.2.4/input0
+Oct 30 14:56:53 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C42.02F9: hiddev3,hidraw3: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.2.4/input0
+Oct 30 14:56:55 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C42.02FA: hiddev3,hidraw3: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.2.4/input0
+Oct 30 14:56:55 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C42.02FB: hiddev3,hidraw3: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.2.4/input0
+Oct 30 14:56:55 gene-NUC8i5BEH kernel: usb 1-4.1.2: USB disconnect, device number 76
+Oct 30 14:56:55 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: USB disconnect, device number 77
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 2-4.1.2: USB disconnect, device number 56
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 2-4.1.2: new SuperSpeed USB device number 57 using xhci_hcd
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 2-4.1.2: New USB device found, idVendor=17ef, idProduct=1126, bcdDevice=88.17
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 2-4.1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 2-4.1.2: Product: USB3.2 Hub
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 2-4.1.2: Manufacturer: GenesysLogic
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: hub 2-4.1.2:1.0: USB hub found
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: hub 2-4.1.2:1.0: 3 ports detected
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 1-4.1.2: new high-speed USB device number 78 using xhci_hcd
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 1-4.1.2: New USB device found, idVendor=17ef, idProduct=1123, bcdDevice=88.17
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 1-4.1.2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 1-4.1.2: Product: USB2.1 Hub
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: usb 1-4.1.2: Manufacturer: GenesysLogic
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: hub 1-4.1.2:1.0: USB hub found
+Oct 30 14:56:56 gene-NUC8i5BEH kernel: hub 1-4.1.2:1.0: 4 ports detected
+Oct 30 14:56:57 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: new high-speed USB device number 79 using xhci_hcd
+Oct 30 14:56:57 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: New USB device found, idVendor=17ef, idProduct=4c42, bcdDevice= 1.00
+Oct 30 14:56:57 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: New USB device strings: Mfr=0, Product=1, SerialNumber=2
+Oct 30 14:56:57 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: Product: USB_HID_DEVICE
+Oct 30 14:56:57 gene-NUC8i5BEH kernel: usb 1-4.1.2.4: SerialNumber: BCDEFGHI
+Oct 30 14:56:57 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C42.02FC: hiddev3,hidraw3: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.2.4/input0
+Oct 30 14:56:57 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C42.02FD: hiddev3,hidraw3: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.2.4/input0
+Oct 30 14:56:57 gene-NUC8i5BEH kernel: hid-generic 0003:17EF:4C42.02FE: hiddev3,hidraw3: USB HID v1.01 Device [USB_HID_DEVICE] on usb-0000:00:14.0-4.1.2.4/input0
