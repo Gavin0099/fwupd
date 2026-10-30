@@ -44,5 +44,8 @@ Added 2026-10-30 (F03/F07/F09 milestone)
   first one failed on a script error (file:// remote); kept because it shows the reason. get-devices.json carries the
   hubs' generic USB serial string BCDEFGHI. usbmon capture, work/ cache and the daemon's generated client key are not copied.
 
+- F01-F09-ACCEPTANCE-SUMMARY.md, F11-1123-DAEMON-VERSION-CHANGE-PLAN.md and the added stop conditions in
+  F07-SEQUENTIAL-UPDATE-SPEC.md: offline write-ups from recorded evidence; the F11 plan was not run and is not authorised.
+
 Integrity: SHA256SUMS.workspace lists every file in this directory except itself.
 Everything here is evidence of what was run. It is not proof that the hubs update correctly.

@@ -3,6 +3,10 @@
 Status: specification only. Nothing in this file was run. No hardware was touched to write it.
 It is not an update tool and it does not authorise any hardware run; each hub step needs the owner's explicit go.
 
+Scope of the order: it is an OPERATING PROCEDURE for the owner, not a product feature. fwupd and the genesys plugin
+have no dependency or ordering logic between the three hubs and do not enforce this order; the update of one hub is an
+independent single-device update. Nothing here claims otherwise.
+
 Hubs (sysfs path, topology position): 1123 = L3 (1-4.1.2, leaf), 1122 = L2 (1-4.1, middle), 1121 = L1 (1-4, root, GL3525 dual image).
 Reset footprint of one write (nodes that disappear and return): 1123 = 3, 1122 = 6, 1121 = 11.
 
@@ -40,6 +44,22 @@ Reset footprint of one write (nodes that disappear and return): 1123 = 3, 1122 =
 | R5 post dump | post-write flash dump equals the CAB payload at the written region (the existing `c0Xpostdump` pattern) | stop |
 
 Only after R1 to R5 pass and the owner says go does the next hub start. There is no automatic continuation.
+
+### 3a. Stop conditions (a hub failure stops every later hub)
+
+The sequence stops at the first of these. After a stop there is no retry, no re-send and no next hub; the owner decides.
+
+1. Any gate R1 to R5 not met, or a gate that cannot be evaluated (missing output, unreadable sysfs).
+2. The install command exits non-zero or times out, including the 40 s `RemoveDelay` plus the script's replug limit.
+3. The usbmon check shows a HID erase/write head for any hub other than the target, a second write for the target,
+   or an erase/write when the step was a refusal test.
+4. The post-step version of the target is neither the expected new version nor the documented unchanged value for a
+   refused write.
+5. The topology differs from the start topology after the footprint returned (a node missing or an extra node).
+6. A pre-step check fails: topology, `bcdDevice`, bundle or CAB sha256, start-state dump, restore CAB.
+7. The owner answers anything other than the typed token at a prompt, or interrupts the script.
+
+A stop on hub N leaves hubs already updated as they are (no automatic rollback to the old version).
 
 ## 4. Per-hub notes
 
