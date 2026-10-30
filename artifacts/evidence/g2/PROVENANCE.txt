@@ -71,5 +71,10 @@ Added 2026-10-30 (F03/F07/F09 milestone)
   Copied: verdict, topology files, expected flash, marker, last 200 lines of the dump tool log. Not copied: usbmon capture and the dump itself
   (/home/gene/p34-payloads/dump1123/flash-1123-postF11a-full-262144.bin, sha256 c809253f8392b790fef5a44f78938421a75ae17ff85acf9444eaa8a04caa8e0e).
 
+- g2-f11b-daemon-upgrade-1123.sh: F11b script (derived from g2-f11a-daemon-downgrade-1123.sh): ONE fwupdmgr update 88.10 -> 88.17 of
+  1123 through the private daemon and the signed local test remote, then cold cycle and read-only post-write dump in the same script.
+  Start state = the post-F11a dump; expected end state = the post-F10 dump (sha256 8c44d6b1...afe2). Preflight only (bash -n, --preflight-only,
+  preflight mutations); not run, not started by the agent. The owner authorised handing over the command on 2026-10-30; the run itself is the owner's.
+
 Integrity: SHA256SUMS.workspace lists every file in this directory except itself.
 Everything here is evidence of what was run. It is not proof that the hubs update correctly.
