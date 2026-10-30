@@ -1,0 +1,63 @@
+command: CMD fwupdmgr -v downgrade --assume-yes --no-reboot-check --no-unreported-check --no-metadata-check --no-remote-check --no-device-prompt 5ed6bd98b7284f70c849a63dae6dd2d2bc78b938
+fwupdmgr downgrade exit: 0 (expected 0)
+replug wait: 100s; topology vs the expected post-downgrade topology (baseline with 1123 at bcdDevice 8810): 2 differing lines (expected 0)
+version in the daemon after the downgrade: 88.10 (expected 88.10); bcdDevice after: 1-4.1.2 17ef:1123 bcdDevice=8810 (expected bcdDevice=8810)
+--- fwupdmgr output (last lines) ---
+Verifying…: 82.3%
+Verifying…: 82.0%
+Verifying…: 82.3%
+Verifying…: 82.0%
+Verifying…: 82.3%
+Verifying…: 82.0%
+Verifying…: 82.3%
+Restarting device…: 82.3%
+Waiting…: 82.3%
+Waiting…: 99.0%
+Waiting…: 100.0%
+Idle…: 100.0%
+--- remote download (local http server log: cabinet GETs; expect 88.10 once, 88.17 never, no other request) ---
+GET p34-L3-1123-88.10.cab: 1   GET p34-L3-1123-88.17.cab: 0   all GETs: 1
+--- engine path in the daemon log (trust, downgrade, version) ---
+      1 05:45:37.237 FuQuirks             open database /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/cache/quirks.db
+      1 05:45:37.683 FuQuirks             loading quirks from /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/local/lib/fwupd/quirks.d
+      1 05:45:37.684 XbSilo               attempting to load /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/cache/quirks.xmlb
+      1 05:45:37.684 XbSilo               failed to load silo: Failed to open file "/home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/cache/quirks.xmlb": open() failed: No such file or d
+      1 05:45:37.689 FuCommon             mapped file /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/etc/fwupd/fwupd.conf of size 0x55c
+      1 05:45:37.689 FuConfig             default config, ignoring [fwupd] OnlyTrusted=true
+      1 05:45:37.689 FuConfig             Failed to open file "/home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/local/etc/fwupd/fwupd.conf": No such file or directory
+      1 05:45:37.689 FuConfig             fixing /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/etc/fwupd/fwupd.conf from mode 0444 to 0640
+      1 05:45:37.689 FuConfig             loading config /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/etc/fwupd/fwupd.conf
+      1 05:45:37.689 FuConfig             not loading config /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/local/etc/fwupd/fwupd.conf
+      1 05:45:37.689 FuConfig             skipping mode check for /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/local/etc/fwupd/fwupd.conf as not writable
+      1 05:45:37.689 FuConfig             trying to load config values from /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/etc/fwupd/fwupd.conf
+      1 05:45:37.689 FuConfig             trying to load config values from /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/local/etc/fwupd/fwupd.conf
+      1 05:45:37.691 FuContext            failed to load fdt: cannot find /sys/firmware/fdt or override /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/state/system.dtb
+      1 05:45:37.802 FuRemoteList         loading remote from /home/gene/p34run/f11a-downgrade1123-20261030-134518/write/work/etc/fwupd/remotes.d/p34-test.conf
+--- history (UpdateState / version / remote lines) ---
+  │   Previous version:   88.17
+  │   Update State:       Success
+  │                       • Supported on remote server
+        New version:      88.10
+        Remote ID:        p34-test
+--- daemon view after the replug (same daemon run, before the cold cycle) ---
+INFO release 88.17 remote=p34-test flags=['trusted-metadata', 'is-upgrade']
+PASS every release comes from remote p34-test
+PASS the daemon offers exactly 88.17 as the upgrade: ['88.17']
+PASS the 88.17 release carries is-upgrade
+kernel usb/xhci error lines (informational, the reset disconnects are expected): 3
+daemon log error/fail lines: 50
+--- bank decision in the daemon log ---
+      6       BackupHubFwBank1: false
+      3       Bank1Ver:         0x8817
+      6       Bank2Addr:        0x8000
+      3       Bank2Ver:         0x8817
+      6   RunningBank:          bank1
+--- HID command payloads ---
+erase 4083 0120 s0 01 0000, s = 0..7 (expect 8): 8
+write command 4083 0000 0000 ... (expect 1): 1
+other 4083 payloads (expect 0): 0   4083 sent to a device other than the 1123 HID (devnum 59) (expect 0): 0
+ISP_ENTER 4081 0100 (>=1, enumeration counts too): 5   reset 4081 0300 (expect >=1, normally 1): 1   ISP_EXIT 4081 0200 (expect 0): 0
+flash reads c082 ....: 38
+WRITE HEALTH (fwupdmgr exit 0, topology = expected post-downgrade, daemon reads 88.10): FAIL
+WRITE EVIDENCE (8 erase + 1 write command on the 1123 HID only, no other 4083, >=1 reset, no ISP_EXIT, 88.10 cabinet downloaded once, nothing else): PASS
+DAEMON VIEW (88.17 offered as the only upgrade from p34-test): PASS

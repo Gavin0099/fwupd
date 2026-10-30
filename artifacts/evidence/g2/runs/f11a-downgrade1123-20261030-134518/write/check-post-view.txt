@@ -1,0 +1,4 @@
+INFO release 88.17 remote=p34-test flags=['trusted-metadata', 'is-upgrade']
+PASS every release comes from remote p34-test
+PASS the daemon offers exactly 88.17 as the upgrade: ['88.17']
+PASS the 88.17 release carries is-upgrade

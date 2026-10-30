@@ -58,5 +58,14 @@ Added 2026-10-30 (F03/F07/F09 milestone)
 - F11-C05-UPPER-PAGE-ANALYSIS.md: offline analysis of the 0x10000-0x3ffff change seen at C05 (numbers re-measured from the dumps in
   /home/gene/p34-payloads, which are not copied here). Cause not proven.
 
+- runs/f11a-downgrade1123-20261030-134518: owner-run real F11a (1123 88.17 -> 88.10 via fwupdmgr downgrade, private daemon, signed
+  local remote). Write evidence and daemon view PASS; the write health gate FAILed on a script defect (expected topology missed the
+  1126 half, which also reads 8810); the script stopped before the cold cycle and dump. Copied: summaries, topology files, expected
+  post flash, marker, last 300 daemon log lines. Not copied: write/work (contains a generated daemon client key), usbmon capture,
+  full daemon log, cabinets.
+
+- g2-f11a-postdump-1123.sh: read-only post-write dump after a cold cycle for the run above (expects 1123 and 1126 at 8810). Preflight
+  only; not run, not authorised.
+
 Integrity: SHA256SUMS.workspace lists every file in this directory except itself.
 Everything here is evidence of what was run. It is not proof that the hubs update correctly.

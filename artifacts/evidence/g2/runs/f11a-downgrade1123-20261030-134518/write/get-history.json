@@ -1,0 +1,92 @@
+{
+  "Devices": [
+    {
+      "Name": "USB2.1 Hub",
+      "DeviceId": "5ed6bd98b7284f70c849a63dae6dd2d2bc78b938",
+      "Guid": [
+        "902a9f13-d633-5b5a-8b97-38f577769599"
+      ],
+      "Plugin": "genesys",
+      "Flags": [
+        "updatable",
+        "supported",
+        "historical",
+        "can-verify",
+        "can-verify-image",
+        "dual-image",
+        "unsigned-payload",
+        "can-emulation-tag"
+      ],
+      "Version": "88.17",
+      "VersionFormat": "bcd",
+      "InstallDuration": 9,
+      "Created": 1793339138,
+      "UpdateState": 2,
+      "Releases": [
+        {
+          "AppstreamId": "com.lenovo.P34WD40.L3.firmware",
+          "RemoteId": "p34-test",
+          "Name": "P34WD-40 L3 USB hub 1123",
+          "Summary": "Hub firmware for the Lenovo P34WD-40 (L3, 17EF:1123)",
+          "Description": "<p>Hub firmware 88.10.</p>",
+          "Version": "88.10",
+          "Filename": "p34-L3-1123-88.10.cab",
+          "Protocol": "com.genesys.usbhub",
+          "Categories": [
+            "X-Device"
+          ],
+          "Checksum": [
+            "d0c74cac9569627f74f54b41997ae16575481fcf"
+          ],
+          "License": "LicenseRef-proprietary",
+          "Size": 31744,
+          "Locations": [
+            "http://127.0.0.1:18091/p34-L3-1123-88.10.cab"
+          ],
+          "Homepage": "https://www.lenovo.com/",
+          "Urgency": "medium",
+          "Vendor": "Lenovo",
+          "Flags": [
+            "trusted-payload",
+            "trusted-metadata",
+            "is-downgrade"
+          ],
+          "BatteryThreshold": "10",
+          "BootTime": "1790661573",
+          "CompileVersion(com.hughsie.libxmlb)": "0.3.24",
+          "CompileVersion(info.libusb)": "1.0.27",
+          "CompileVersion(org.freedesktop.fwupd)": "2.2.1",
+          "CpuArchitecture": "x86_64",
+          "DistroId": "ubuntu",
+          "DistroName": "Ubuntu",
+          "DistroPrettyName": "Ubuntu 24.04.4 LTS",
+          "DistroVersion": "24.04",
+          "EfivarsNvramFree": "121494",
+          "EfivarsNvramUsed": "56335",
+          "FwupdSupported": "False",
+          "HostBaseboardManufacturer": "Intel Corporation",
+          "HostBaseboardProduct": "NUC8BEB",
+          "HostBiosMajorRelease": "05",
+          "HostBiosMinorRelease": "06",
+          "HostBiosReleaseDate": "3/30/2021",
+          "HostBiosVendor": "Intel Corp.",
+          "HostBiosVersion": "BECFL357.86A.0088.2021.0330.1431",
+          "HostEnclosureKind": "23",
+          "HostFamily": "Intel NUC",
+          "HostFirmwareMajorRelease": "03",
+          "HostFirmwareMinorRelease": "14",
+          "HostProduct": "NUC8i5BEH",
+          "HostSku": "BOXNUC8i5BEH",
+          "HostVendor": "Intel(R) Client Systems",
+          "KernelName": "Linux",
+          "KernelVersion": "7.0.0-31-generic",
+          "PlatformArchitecture": "x86_64",
+          "PowerState": "ac",
+          "RuntimeVersion(com.hughsie.libxmlb)": "0.3.24",
+          "RuntimeVersion(org.freedesktop.fwupd)": "2.2.1",
+          "RuntimeVersion(org.kernel)": "7.0.0-31-generic"
+        }
+      ]
+    }
+  ]
+}

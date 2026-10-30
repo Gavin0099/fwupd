@@ -1,0 +1,15 @@
+--- refresh (rc and output) ---
+Idle…
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+Successfully refreshed metadata manually
+--- remote gate ---
+INFO release 88.17 remote=p34-test flags=['trusted-metadata']
+INFO release 88.10 remote=p34-test flags=['trusted-metadata', 'is-downgrade']
+PASS every release comes from remote p34-test
+PASS exactly one downgrade release, 88.10: ['88.10']
+PASS the downgrade release carries trusted-metadata
+PASS no upgrade release is offered at 88.17: []
+PASS only the two 1123 releases are listed: ['88.10', '88.17']
+PASS every release comes from remote p34-test
+PASS get-upgrades offers nothing at 88.17: []
+PASS remote p34-test is configured

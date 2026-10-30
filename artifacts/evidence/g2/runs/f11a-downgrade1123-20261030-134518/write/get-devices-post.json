@@ -1,0 +1,130 @@
+{
+  "Devices": [
+    {
+      "Name": "USB HID DEVICE",
+      "DeviceId": "6634f2ec38e397f1aa3f31e95ba1bc0a69dec2b1",
+      "ParentDeviceId": "5ed6bd98b7284f70c849a63dae6dd2d2bc78b938",
+      "CompositeId": "5ed6bd98b7284f70c849a63dae6dd2d2bc78b938",
+      "InstanceIds": [
+        "USB\\VID_17EF&PID_4C42"
+      ],
+      "Guid": [
+        "ed47cd1b-2e2d-54c5-9d23-25a0922dfb63"
+      ],
+      "Serial": "BCDEFGHI",
+      "Plugin": "genesys",
+      "Flags": [
+        "can-emulation-tag"
+      ],
+      "Vendor": "Lenovo",
+      "VendorIds": [
+        "USB:0x17EF"
+      ],
+      "Version": "1.0",
+      "VersionFormat": "bcd",
+      "VersionRaw": 256,
+      "Created": 1793339144
+    },
+    {
+      "Name": "USB2.1 Hub",
+      "DeviceId": "5ed6bd98b7284f70c849a63dae6dd2d2bc78b938",
+      "InstanceIds": [
+        "USB\\VID_17EF&PID_1123&IC_352350&BONDING_0F",
+        "USB\\VID_17EF&PID_1123&IC_352350&BONDING_0F&RUNMODE_C",
+        "USB\\VID_17EF&PID_1123&VENDOR_GENESYSLOGIC&IC_352350&BONDING_0F&PORTNUM_34&VENDORSUP_511AE622-2BB9-54AC-9237-8B5023FEB5EB",
+        "USB\\VID_17EF&PID_1123&PROJECT_26F82A09-DCA6-5026-88E1-CEF9ABA32F67"
+      ],
+      "Guid": [
+        "902a9f13-d633-5b5a-8b97-38f577769599",
+        "9f60fec6-b8f6-5171-bcd3-d2e34452d6cc",
+        "ec4aa0c3-473f-59f1-96dc-200f12a9c46e",
+        "9a0bece0-69e7-5489-a218-6645fb94f72d"
+      ],
+      "DetailsUrl": "https://www.lenovo.com/",
+      "Plugin": "genesys",
+      "Protocols": [
+        "com.genesys.usbhub"
+      ],
+      "Flags": [
+        "updatable",
+        "supported",
+        "can-verify",
+        "can-verify-image",
+        "dual-image",
+        "unsigned-payload",
+        "can-emulation-tag"
+      ],
+      "Vendor": "Lenovo",
+      "VendorIds": [
+        "USB:0x17EF"
+      ],
+      "Version": "88.10",
+      "VersionFormat": "bcd",
+      "VersionRaw": 34832,
+      "InstallDuration": 9,
+      "Created": 1793339144,
+      "UpdateState": 2,
+      "Releases": [
+        {
+          "AppstreamId": "com.lenovo.P34WD40.L3.firmware",
+          "RemoteId": "p34-test",
+          "Name": "P34WD-40 L3 USB hub 1123",
+          "Summary": "Hub firmware for the Lenovo P34WD-40 (L3, 17EF:1123)",
+          "Description": "<p>Hub firmware 88.17.</p>",
+          "Version": "88.17",
+          "Filename": "p34-L3-1123-88.17.cab",
+          "Protocol": "com.genesys.usbhub",
+          "Categories": [
+            "X-Device"
+          ],
+          "Checksum": [
+            "bddd365ab7b577557fdadb70badff45d8ed19f25",
+            "f20785c7721ac6b8b4e9c592f5b5809cb210d6b8eb94f9289125032d62bdaf0d"
+          ],
+          "License": "LicenseRef-proprietary",
+          "Size": 31744,
+          "Locations": [
+            "http://127.0.0.1:18091/p34-L3-1123-88.17.cab"
+          ],
+          "Homepage": "https://www.lenovo.com/",
+          "Urgency": "medium",
+          "Vendor": "Lenovo",
+          "Flags": [
+            "trusted-metadata",
+            "is-upgrade"
+          ],
+          "InstallDuration": 9
+        },
+        {
+          "AppstreamId": "com.lenovo.P34WD40.L3.firmware",
+          "RemoteId": "p34-test",
+          "Name": "P34WD-40 L3 USB hub 1123",
+          "Summary": "Hub firmware for the Lenovo P34WD-40 (L3, 17EF:1123)",
+          "Description": "<p>Hub firmware 88.10.</p>",
+          "Version": "88.10",
+          "Filename": "p34-L3-1123-88.10.cab",
+          "Protocol": "com.genesys.usbhub",
+          "Categories": [
+            "X-Device"
+          ],
+          "Checksum": [
+            "d0c74cac9569627f74f54b41997ae16575481fcf",
+            "2a34eb23ef5d7a568614bf9de8849713c13bb035230fadfe6a06314ff2dfec7b"
+          ],
+          "License": "LicenseRef-proprietary",
+          "Size": 31744,
+          "Locations": [
+            "http://127.0.0.1:18091/p34-L3-1123-88.10.cab"
+          ],
+          "Homepage": "https://www.lenovo.com/",
+          "Urgency": "medium",
+          "Vendor": "Lenovo",
+          "Flags": [
+            "trusted-metadata"
+          ],
+          "InstallDuration": 9
+        }
+      ]
+    }
+  ]
+}

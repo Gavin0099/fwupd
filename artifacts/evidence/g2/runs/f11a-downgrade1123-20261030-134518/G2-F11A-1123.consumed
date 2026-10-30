@@ -1,0 +1,10 @@
+consumed 2026-10-30T13:45:39+08:00
+script_sha256=f514360c288e62dd707661818c91652827bb5888982b061207b42b85d09e450d
+image_sha256=cf5f204e7da65ba9045d0ff58f0ebad86feaaeefe3becb85cc6eafebe6599b85
+cab_sha256=2a34eb23ef5d7a568614bf9de8849713c13bb035230fadfe6a06314ff2dfec7b
+out=/home/gene/p34run/f11a-downgrade1123-20261030-134518
+hub_devnum=57 hid_devnum=59
+device_id=5ed6bd98b7284f70c849a63dae6dd2d2bc78b938
+downgrade-exited 0 2026-10-30T13:45:47+08:00
+write-phase health=FAIL evidence=PASS daemon-view=PASS 2026-10-30T13:47:38+08:00
+verdict-written 2026-10-30T13:47:38+08:00

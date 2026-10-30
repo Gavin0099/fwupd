@@ -1,0 +1,31 @@
+Idle…
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+Intel(R) Client Systems NUC8i5BEH
+│
+└─USB2.1 Hub:
+  │   Device ID:          5ed6bd98b7284f70c849a63dae6dd2d2bc78b938
+  │   Previous version:   88.17
+  │   Install Duration:   9 seconds
+  │   Update State:       Success
+  │   GUID:               902a9f13-d633-5b5a-8b97-38f577769599
+  │   Device Flags:       • Updatable
+  │                       • Supported on remote server
+  │                       • Cryptographic hash verification is available
+  │                       • Device stages updates
+  │                       • Unsigned Payload
+  │                       • Can tag for emulation
+  │ 
+  └─P34WD-40 L3 USB hub 1123 Device Update:
+        New version:      88.10
+        Remote ID:        p34-test
+        Summary:          Hub firmware for the Lenovo P34WD-40 (L3, 17EF:1123)
+        License:          Proprietary
+        Size:             31.7 kB
+        Urgency:          Medium
+        Vendor:           Lenovo
+        Release Flags:    • Trusted payload
+                          • Trusted metadata
+                          • Is downgrade
+        Description:      
+        Hub firmware 88.10.
+      
