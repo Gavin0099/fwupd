@@ -67,5 +67,9 @@ Added 2026-10-30 (F03/F07/F09 milestone)
 - g2-f11a-postdump-1123.sh: read-only post-write dump after a cold cycle for the run above (expects 1123 and 1126 at 8810). Preflight
   only; not run, not authorised.
 
+- runs/f11a-postdump1123-20261030-135835 (PASS): owner-run read-only post-write dump of 1123 after a cold cycle (g2-f11a-postdump-1123.sh).
+  Copied: verdict, topology files, expected flash, marker, last 200 lines of the dump tool log. Not copied: usbmon capture and the dump itself
+  (/home/gene/p34-payloads/dump1123/flash-1123-postF11a-full-262144.bin, sha256 c809253f8392b790fef5a44f78938421a75ae17ff85acf9444eaa8a04caa8e0e).
+
 Integrity: SHA256SUMS.workspace lists every file in this directory except itself.
 Everything here is evidence of what was run. It is not proof that the hubs update correctly.

@@ -1,0 +1,11 @@
+post-write dump: exit 0 (expected 0), size 262144 (expected 262144), sha256 c809253f8392b790fef5a44f78938421a75ae17ff85acf9444eaa8a04caa8e0e
+non-FF bytes: 56588 (expected > 0)   'Flash ID: c8 40 12' lines: 1 (expected >= 1)
+replug wait: 11s; topology vs the expected post-downgrade topology (1123 and 1126 at 8810): 0 differing lines (expected 0)
+HID SET_REPORT: ISP_ENTER 1, reset 1, erase/write 4083xxxx 0 (expected 0)
+kernel usb/xhci error lines (informational): 3
+bank1 head equals the 88.10 image: yes; everything after it (0x7c00-0x3ffff) equals the start dump: yes
+differing bytes vs the start dump, per region (0 expected except bank1): bank1-0x0-0x7bff: 23338 (expected 23338), gap-0x7c00-0x7fff: 0, bank2-0x8000-0xffff: 0, upper-0x10000-0x3ffff: 0
+information: differing bytes vs the expected post-write flash: 0 (0 = exactly as preset)
+information: differing bytes vs the ORIGINAL Dump #1 (e2e48fc73791a41616e6f648ecdb843384319f3820e3b1f70773d69a0cfd127c): 80568 (the known post-C05 state already differs above 0x10000, see F11-C05-UPPER-PAGE-ANALYSIS.md)
+POST-DUMP HEALTH: PASS
+WRITTEN RANGE (bank1 = 88.10 image, nothing else changed, incl. bank2 and the upper slots): PASS
