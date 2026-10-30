@@ -1,0 +1,39 @@
+FAKE_ID 08d460be0f1f9f128413f816022a6439e0078018
+FAKE_VER0 1.2.2
+REMOTES_RC 0
+CACHE0 
+REFRESH wrongkey rc=3 rel=NONE
+CACHE_AFTER_WRONGKEY 
+REFRESH tamper rc=1 rel=NONE
+REFRESH checksum-only rc=3 rel=NONE
+REFRESH signature-only rc=3 rel=NONE
+REFRESH sig-is-metadata rc=1 rel=NONE
+CACHE_AFTER_REFUSED 
+REFRESH good-m1 rc=0 rel=1.2.1[is-downgrade,trusted-metadata]_1.2.3[is-upgrade,trusted-metadata]
+CACHE_AFTER_GOOD /tmp/f09/local/lib/fwupd/metadata/p34-test/firmware.xml.gz /tmp/f09/local/lib/fwupd/metadata/p34-test/firmware.xml.gz.jcat 
+RELS_M1 1.2.1[is-downgrade,trusted-metadata] 1.2.3[is-upgrade,trusted-metadata]
+UPGS_M1 1.2.3[is-upgrade,trusted-metadata]
+UPDATE via-remote-m1 rc=0 before=1.2.2 after=1.2.3 phases=3
+RELS_M1_AFTER 1.2.1[is-downgrade,trusted-metadata] 1.2.3[trusted-metadata]
+UPGS_M1_AFTER NONE
+UPDATE noop-m1 rc=0 before=1.2.3 after=1.2.3 phases=0
+REFRESH good-m2 rc=0 rel=1.2.1[is-downgrade,trusted-metadata]_1.2.3[trusted-metadata]_1.2.4[is-upgrade,trusted-metadata]
+UPGS_M2 1.2.4[is-upgrade,trusted-metadata]
+UPDATE tampered-download-m2 rc=1 before=1.2.3 after=1.2.3 phases=0
+REFRESH good-m3 rc=0 rel=1.2.1[is-downgrade,trusted-metadata]_1.2.3[trusted-metadata]_1.2.4[is-upgrade,trusted-metadata]_1.2.5[is-upgrade,trusted-metadata]
+UPGS_M3 1.2.4[is-upgrade,trusted-metadata] 1.2.5[is-upgrade,trusted-metadata]
+UPDATE wrongkey-cab-m3 rc=1 before=1.2.3 after=1.2.3 phases=0
+REFRESH rollback-m1 rc=1 rel=1.2.1[is-downgrade,trusted-metadata]_1.2.3[trusted-metadata]_1.2.4[is-upgrade,trusted-metadata]_1.2.5[is-upgrade,trusted-metadata]
+UPGS_AFTER_ROLLBACK 1.2.4[is-upgrade,trusted-metadata] 1.2.5[is-upgrade,trusted-metadata]
+REALGUID_AS_DEVICE 008d820f-ffc9-502d-8f25-f9313d04e8de rc=3
+REALGUID_AS_DEVICE 7ea0761a-9e0c-5879-b808-e8d9b8beafae rc=3
+REALGUID_AS_DEVICE 9a0bece0-69e7-5489-a218-6645fb94f72d rc=3
+SILO silo-1 /var/local/cache/fwupd/quirks.xmlb rc=0
+SILO silo-2 /var/local/cache/fwupd/metadata.xmlb rc=0
+REFRESH good-hw rc=0 rel=NONE
+RELS_HW NONE
+SILO silo-hw-1 /var/local/cache/fwupd/quirks.xmlb rc=0
+SILO silo-hw-2 /var/local/cache/fwupd/metadata.xmlb rc=0
+SILO silo-hw-3 /tmp/f09/silo-1.xmlb rc=0
+SILO silo-hw-4 /tmp/f09/silo-2.xmlb rc=0
+DONE

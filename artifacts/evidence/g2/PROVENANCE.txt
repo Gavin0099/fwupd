@@ -33,5 +33,11 @@ Checks done before copying
   MAC address or USB serial number. /home/gene paths and the host sysfs paths do appear.
 - bash -n passes on every .sh file.
 
+Added 2026-10-30 (F03/F07/F09 milestone)
+- g2-f09-offline.sh, g2-f09-host-mapping.sh and F07-SEQUENTIAL-UPDATE-SPEC.md: written in this branch.
+- runs/f09-20261030-093432: F09 offline run (verdict, checker, metadata XML, engine case outputs, hw-metadata with
+  the signed local metadata; daemon-compiled silos as XML only). No private key (scan done), no host name or
+  private IP (scan done); /home/gene paths appear. Test cert and key are throw-away and are not in this directory.
+
 Integrity: SHA256SUMS.workspace lists every file in this directory except itself.
 Everything here is evidence of what was run. It is not proof that the hubs update correctly.

@@ -1,0 +1,3 @@
+Idle?
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+Failed to update metadata for p34-test: checksum failure: expected 45487e7fe5adeb072bad7655ea9e44f22331b922558ea3264d94a21db1b67087 and got 997ed05a0779489a4dd3f4f41e6681264d90935ee93a490c44c541fb3086c36e: got 0x39, expected 0x34 @ 0x0000

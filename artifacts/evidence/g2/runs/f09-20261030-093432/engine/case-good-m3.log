@@ -1,0 +1,6 @@
+01:34:48.563 FuEngine             timestamp increased, so no rollback
+01:34:48.631 FuEngine             ignoring: Error opening directory "/tmp/f09/local/lib/fwupd/local.d": No such file or directory
+01:34:48.632 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+01:34:48.636 FuEngine             4 components now in silo
+01:34:48.638 FuEngine             resetting update motd timeout
+01:34:48.643 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read

@@ -1,0 +1,126 @@
+== m1.good
+FwupdJcatFile:
+  Version:              0.1
+  FwupdJcatItem:
+    ID:                 m1.xml.gz
+    FwupdJcatBlob:
+      Kind:             sha256
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:36Z
+      Size:             0x40
+      Data:             45487e7fe5adeb072bad7655ea9e44f22331b922558ea3264d94a21db1b67087
+    FwupdJcatBlob:
+      Kind:             pkcs7
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:36Z
+      Size:             0x9c4
+      Data:             -----BEGIN PKCS7-----
+      -----END PKCS7-----
+      
+
+== m1.wrong
+FwupdJcatFile:
+  Version:              0.1
+  FwupdJcatItem:
+    ID:                 m1.xml.gz
+    FwupdJcatBlob:
+      Kind:             sha256
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:36Z
+      Size:             0x40
+      Data:             45487e7fe5adeb072bad7655ea9e44f22331b922558ea3264d94a21db1b67087
+    FwupdJcatBlob:
+      Kind:             pkcs7
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:36Z
+      Size:             0x987
+      Data:             -----BEGIN PKCS7-----
+      -----END PKCS7-----
+      
+
+== m1.sum
+FwupdJcatFile:
+  Version:              0.1
+  FwupdJcatItem:
+    ID:                 m1.xml.gz
+    FwupdJcatBlob:
+      Kind:             sha256
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:36Z
+      Size:             0x40
+      Data:             45487e7fe5adeb072bad7655ea9e44f22331b922558ea3264d94a21db1b67087
+
+== m1.sigonly
+FwupdJcatFile:
+  Version:              0.1
+  FwupdJcatItem:
+    ID:                 m1.xml.gz
+    FwupdJcatBlob:
+      Kind:             pkcs7
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:36Z
+      Size:             0x9c4
+      Data:             -----BEGIN PKCS7-----
+      -----END PKCS7-----
+      
+
+== m2.good
+FwupdJcatFile:
+  Version:              0.1
+  FwupdJcatItem:
+    ID:                 m2.xml.gz
+    FwupdJcatBlob:
+      Kind:             sha256
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:38Z
+      Size:             0x40
+      Data:             da08628fb7ff0a12705216f840158715a27d39a092783fa38faa3a4fcf12a4d3
+    FwupdJcatBlob:
+      Kind:             pkcs7
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:38Z
+      Size:             0x9c4
+      Data:             -----BEGIN PKCS7-----
+      -----END PKCS7-----
+      
+
+== m3.good
+FwupdJcatFile:
+  Version:              0.1
+  FwupdJcatItem:
+    ID:                 m3.xml.gz
+    FwupdJcatBlob:
+      Kind:             sha256
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:40Z
+      Size:             0x40
+      Data:             a071850a13aa058d9c9617394a137a0a9fcfadcdec20d4d8193ac4960048cb4a
+    FwupdJcatBlob:
+      Kind:             pkcs7
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:40Z
+      Size:             0x9c4
+      Data:             -----BEGIN PKCS7-----
+      -----END PKCS7-----
+      
+
+== hw.good
+FwupdJcatFile:
+  Version:              0.1
+  FwupdJcatItem:
+    ID:                 hw.xml.gz
+    FwupdJcatBlob:
+      Kind:             sha256
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:42Z
+      Size:             0x40
+      Data:             9172ad6ba45646ac275138bb6240627e3921da8cdeee6e663ab8fd143813d92b
+    FwupdJcatBlob:
+      Kind:             pkcs7
+      Flags:            is-utf8
+      Timestamp:        2026-10-30T01:34:42Z
+      Size:             0x9c4
+      Data:             -----BEGIN PKCS7-----
+      -----END PKCS7-----
+      
+

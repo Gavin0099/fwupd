@@ -122,17 +122,17 @@ Phase C execution track F01-F09 (2026-10-29; the owner goal is that all three P3
 | --- | --- | --- |
 | F01 | Evidence and device-state freeze (W1/W2/W3, C05-C07b, flash backups, versions, bank state, quirk config) | DONE; records in `artifacts/evidence/g2/` and the Decision Log; backup copies outside git |
 | F02 | Daemon identification of the three hubs and CAB matching, read-only | DONE: run `f02-20261029-142732`, verdict PASS |
-| F03 | Bank selection and wrong-firmware protection (1121) | DONE offline: the six install-flag combinations cannot bypass the 1121 bank refusal; refusal when the bank versions were not read (self-test 32 ok / 0 not ok, mutation-checked; that test is NOT committed yet, worktree `fwupd-up-p34`). NOT verified on hardware: the bank1-newer-than-bank2 branch, which bank boots |
+| F03 | Bank selection and wrong-firmware protection (1121) | DONE offline: the six install-flag combinations cannot bypass the 1121 bank refusal; refusal when the bank versions were not read (self-test 32 ok / 0 not ok, mutation-checked; committed locally as `15c5a0016` on `up/p34wd40`, not pushed; closed, no new hardware test). NOT verified on hardware: the bank1-newer-than-bank2 branch, which bank boots |
 | F04 | Daemon update of 1123 (L3) | DONE: same-version test-signed cabinet through the private daemon, run `f04-install1123-20261029-154101`, PASS |
 | F05 | Daemon update of 1122 (L2) | DONE: run `f05-install1122-20261029-154838`, PASS |
 | F06 | Daemon update of 1121 (L1) | DONE: run `f06-install1121-20261029-161036`, PASS (not re-run with the `82d1e2b1f` quirks) |
-| F07 | Whole-dock sequential update | OPEN: spec only (order L3 -> L2 -> L1 = 1123 -> 1122 -> 1121, replug wait and topology re-read after each hub, no one-click update); not run |
+| F07 | Whole-dock sequential update | SPEC DONE (offline only, not run): `artifacts/evidence/g2/F07-SEQUENTIAL-UPDATE-SPEC.md` (order 1123 -> 1122 -> 1121, one hub per run, gates R1-R5 after each hub, no one-click update, unverified items listed) |
 | F08 | Error handling and recovery | F08-A DONE offline: run `f08a-20261029-163419`, PASS 0 failures (unsigned, tampered and wrong-key CABs refused, GUID isolation, older-version refusal also under `--force`, refusal before `ISP_ENTER`). Interrupted-write recovery NOT verified |
-| F09 | LVFS-type metadata/remote flow | OPEN: offline test remote and metadata with the test key and a fake GUID first, then a read-only mapping with the real P34 GUIDs |
+| F09 | LVFS-type metadata/remote flow | Offline part DONE: run `f09-20261030-093432` (`artifacts/evidence/g2/runs/`), PASS 0 failures, 134 checks: signed local test remote, refused wrong-key/tampered/unsigned metadata, tampered download, wrong-key CAB, metadata rollback refused, GUID -> component -> release -> CAB sha256 mapping on the daemon-compiled silo (mutation-checked). Owner-run read-only part OPEN: `g2-f09-host-mapping.sh` (real hubs, private daemon, no write); not run. NOT covered: real LVFS release signing, real-hub engine matching until that script runs |
 
 Re-run after commit `82d1e2b1f` (`hid-transport` on 1122 and 1123; quirk and self-test only, binaries unchanged from F04): identification run `f10-get-devices-20261029-183541` PASS, same-version daemon installs on 1123 (`f10-install1123-20261029-183721`) and 1122 (`f10-install1122-20261029-184518`) PASS, written range as preset. The `f10` in these file names is a label of the re-run of F02/F04/F05, not a plan item. 1121 was not re-run.
 
-Final F01-F09 acceptance report: OPEN, after F07 and F09.
+Final F01-F09 acceptance report: OPEN, after the owner-run F09 host mapping and any F07 hardware run.
 
 ## Backlog
 

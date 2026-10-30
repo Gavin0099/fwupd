@@ -1,0 +1,143 @@
+PASS A0 private daemon ran all cases to DONE
+PASS A1 the fake test-plugin device is visible (08d460be0f1f9f128413f816022a6439e0078018)
+PASS A2 fake device starts at 1.2.2 (1.2.2)
+PASS A3 remote p34-test is loaded, enabled, kind download (download)
+PASS A4 remote uses the jcat keyring
+PASS B wrongkey metadata refresh refused (wrongkey rc=3 rel=NONE)
+PASS B wrongkey: refused for the expected reason 'signatures were required'
+INFO   wrongkey: Idle? | [31m[1mWARNING[0m: This package has not been validated, it may not work properly. | Failed to update metadata for p34-test: signatures were required, but none verified
+PASS B tamper metadata refresh refused (tamper rc=1 rel=NONE)
+PASS B tamper: refused for the expected reason 'checksum failure'
+INFO   tamper: : checksum failure: expected 45487e7fe5adeb072bad7655ea9e44f22331b922558ea3264d94a21db1b67087 and got 997ed05a0779489a4dd3f4f41e6681264d90935ee93a490c44c541fb3086c36e: got 0x39, expected 0x34 @ 0x0000
+PASS B checksum-only metadata refresh refused (checksum-only rc=3 rel=NONE)
+PASS B checksum-only: refused for the expected reason 'signatures were required'
+INFO   checksum-only: Idle? | [31m[1mWARNING[0m: This package has not been validated, it may not work properly. | Failed to update metadata for p34-test: signatures were required, but none verified
+PASS B signature-only metadata refresh refused (signature-only rc=3 rel=NONE)
+PASS B signature-only: refused for the expected reason 'checksums were required'
+INFO   signature-only: Idle? | [31m[1mWARNING[0m: This package has not been validated, it may not work properly. | Failed to update metadata for p34-test: checksums were required, but none supplied
+PASS B sig-is-metadata metadata refresh refused (sig-is-metadata rc=1 rel=NONE)
+PASS B sig-is-metadata: refused for the expected reason 'Failed to update metadata'
+INFO   sig-is-metadata: Idle? | [31m[1mWARNING[0m: This package has not been validated, it may not work properly. | Failed to update metadata for p34-test: json_node kind was raw, not object
+PASS B5 after the five refused refreshes the remote cache is unchanged ('')
+PASS B6 after the refused wrongkey refresh the fake device has no release (NONE)
+PASS B6 after the refused tamper refresh the fake device has no release (NONE)
+PASS B6 after the refused checksum-only refresh the fake device has no release (NONE)
+PASS B6 after the refused signature-only refresh the fake device has no release (NONE)
+PASS B6 after the refused sig-is-metadata refresh the fake device has no release (NONE)
+PASS C1 good metadata m1 accepted (good-m1 rc=0 rel=1.2.1[is-downgrade,trusted-metadata]_1.2.3[is-upgrade,trusted-metadata])
+PASS C2 the fake device's releases are exactly 1.2.1 and 1.2.3: 1.2.1[is-downgrade,trusted-metadata] 1.2.3[is-upgrade,trusted-metadata]
+PASS C2b the releases carry trusted-metadata: 1.2.1[is-downgrade,trusted-metadata] 1.2.3[is-upgrade,trusted-metadata]
+PASS C3 the only upgrade offered is 1.2.3 (older 1.2.1 is not): 1.2.3[is-upgrade,trusted-metadata]
+PASS C4 P34 version 86.17 is not offered to the fake device
+PASS C4 P34 version 86.24 is not offered to the fake device
+PASS C4 P34 version 87.10 is not offered to the fake device
+PASS C4 P34 version 87.16 is not offered to the fake device
+PASS C4 P34 version 88.10 is not offered to the fake device
+PASS C4 P34 version 88.17 is not offered to the fake device
+PASS C5 update through the remote (http download, signed CAB): 1.2.2 -> 1.2.3 (via-remote-m1 rc=0 before=1.2.2 after=1.2.3 phases=3)
+PASS C6 at 1.2.3 under m1 nothing is offered (older 1.2.1 not an update): NONE
+PASS C7 a second update changes nothing (noop-m1 rc=0 before=1.2.3 after=1.2.3 phases=0)
+PASS C8 tampered-download-m2: the engine offers 1.2.4 (1.2.4[is-upgrade,trusted-metadata])
+PASS C9 tampered-download-m2: refused before any install phase, device stays 1.2.3 (tampered-download-m2 rc=1 before=1.2.3 after=1.2.3 phases=0)
+PASS C9b tampered-download-m2: refused for the expected reason 'checksum invalid'
+INFO   tampered-download-m2: wnloading?: 100.0% Downloading?: 100.0% checksum invalid, expected a77ab758ecc98c2f12b1ae6edda96384a2d7f61e46b13e8975f8437de9240ddf got 7072334d898bad5a26af7b00dd9c54709413900fbe4d1eeba7ba0cad12bfdc53
+PASS C8 wrongkey-cab-m3: the engine offers 1.2.5 (1.2.4[is-upgrade,trusted-metadata] 1.2.5[is-upgrade,trusted-metadata])
+PASS C9 wrongkey-cab-m3: refused before any install phase, device stays 1.2.3 (wrongkey-cab-m3 rc=1 before=1.2.3 after=1.2.3 phases=0)
+PASS C9b wrongkey-cab-m3: refused for the expected reason 'signature missing or not trusted'
+INFO   wrongkey-cab-m3: loading?: 100.0% Decompressing?: 100.0% Idle?: 100.0% firmware or metadata signature missing or not trusted; set OnlyTrusted=false in /tmp/f09/etc/fwupd/fwupd.conf ONLY if you are a firmware developer
+PASS C10 rollback to older signed metadata m1 attempted (rollback-m1 rc=1 rel=1.2.1[is-downgrade,trusted-metadata]_1.2.3[trusted-metadata]_1.2.4[is-upgrade,trusted-metadata]_1.2.5[is-upgrade,trusted-metadata])
+INFO   rollback result rc=1 upgrades after: 1.2.4[is-upgrade,trusted-metadata] 1.2.5[is-upgrade,trusted-metadata] (rc!=0 or still 1.2.5 = refused; 1.2.3-only = accepted)
+PASS C10b an older signature does not replace newer metadata (rc!=0 and 1.2.5 still offered)
+PASS C10c rollback refused because the signing timestamp is older (ailed to update metadata for p34-test: new signing timestamp was 4 seconds older)
+PASS C10d the hardware-mapping metadata (real releases only) is accepted by the engine (good-hw rc=0 rel=NONE)
+PASS C10e the fake device gets no release from the real-only metadata (NONE)
+PASS C11 no daemon device owns real GUID 008d820f-ffc9-502d-8f25-f9313d04e8de (no hub attached in the container)
+PASS C11 no daemon device owns real GUID 7ea0761a-9e0c-5879-b808-e8d9b8beafae (no hub attached in the container)
+PASS C11 no daemon device owns real GUID 9a0bece0-69e7-5489-a218-6645fb94f72d (no hub attached in the container)
+PASS D0 daemon-compiled silo(s) with the P34 components were exported (['silo-2.xml', 'silo-hw-2.xml', 'silo-hw-4.xml'] of ['silo-1.xml', 'silo-2.xml', 'silo-hw-1.xml', 'silo-hw-2.xml', 'silo-hw-3.xml', 'silo-hw-4.xml'])
+PASS D0b exactly one real-only (hw) silo ['silo-hw-2.xml'] and at least one fake-bearing silo were exported
+PASS D1 GUID 008d820f-ffc9-502d-8f25-f9313d04e8de (17EF:1121) -> exactly one component com.lenovo.P34WD40.L1.firmware
+PASS D2 com.lenovo.P34WD40.L1.firmware has exactly the releases ['86.17', '86.24'] (found ['86.17', '86.24'])
+PASS D3 com.lenovo.P34WD40.L1.firmware 86.17 -> location http://127.0.0.1:18091/p34-L1-1121-86.17.cab
+PASS D4 com.lenovo.P34WD40.L1.firmware 86.17 container sha256 equals the F04 signed CAB (58279fdec3a730d7)
+PASS D3 com.lenovo.P34WD40.L1.firmware 86.24 -> location http://127.0.0.1:18091/p34-L1-1121-86.24.cab
+PASS D4 com.lenovo.P34WD40.L1.firmware 86.24 container sha256 equals the F04 signed CAB (165a3e45d28bf46b)
+PASS D1 GUID 7ea0761a-9e0c-5879-b808-e8d9b8beafae (17EF:1122) -> exactly one component com.lenovo.P34WD40.L2.firmware
+PASS D2 com.lenovo.P34WD40.L2.firmware has exactly the releases ['87.10', '87.16'] (found ['87.10', '87.16'])
+PASS D3 com.lenovo.P34WD40.L2.firmware 87.10 -> location http://127.0.0.1:18091/p34-L2-1122-87.10.cab
+PASS D4 com.lenovo.P34WD40.L2.firmware 87.10 container sha256 equals the F04 signed CAB (566ee918c87e840b)
+PASS D3 com.lenovo.P34WD40.L2.firmware 87.16 -> location http://127.0.0.1:18091/p34-L2-1122-87.16.cab
+PASS D4 com.lenovo.P34WD40.L2.firmware 87.16 container sha256 equals the F04 signed CAB (3e67381b72ab21ea)
+PASS D1 GUID 9a0bece0-69e7-5489-a218-6645fb94f72d (17EF:1123) -> exactly one component com.lenovo.P34WD40.L3.firmware
+PASS D2 com.lenovo.P34WD40.L3.firmware has exactly the releases ['88.10', '88.17'] (found ['88.10', '88.17'])
+PASS D3 com.lenovo.P34WD40.L3.firmware 88.10 -> location http://127.0.0.1:18091/p34-L3-1123-88.10.cab
+PASS D4 com.lenovo.P34WD40.L3.firmware 88.10 container sha256 equals the F04 signed CAB (2a34eb23ef5d7a56)
+PASS D3 com.lenovo.P34WD40.L3.firmware 88.17 -> location http://127.0.0.1:18091/p34-L3-1123-88.17.cab
+PASS D4 com.lenovo.P34WD40.L3.firmware 88.17 container sha256 equals the F04 signed CAB (f20785c7721ac6b8)
+PASS D5 no GUID is shared by two components (4 GUIDs)
+PASS D6 exactly three P34 components (3)
+PASS D7 com.lenovo.P34WD40.L1.firmware has exactly one GUID, one of the three known
+PASS D7 com.lenovo.P34WD40.L2.firmware has exactly one GUID, one of the three known
+PASS D7 com.lenovo.P34WD40.L3.firmware has exactly one GUID, one of the three known
+PASS D8 [silo-2.xml] a fake component, if present, carries only the fake GUID (1 fake component(s))
+PASS D9 every release of com.lenovo.P34WD40.L1.firmware points to a 17EF:1121 CAB
+PASS D9 every release of com.lenovo.P34WD40.L2.firmware points to a 17EF:1122 CAB
+PASS D9 every release of com.lenovo.P34WD40.L3.firmware points to a 17EF:1123 CAB
+PASS D10 no hub CAB sits in another hub's component
+PASS D1 GUID 008d820f-ffc9-502d-8f25-f9313d04e8de (17EF:1121) -> exactly one component com.lenovo.P34WD40.L1.firmware
+PASS D2 com.lenovo.P34WD40.L1.firmware has exactly the releases ['86.17', '86.24'] (found ['86.17', '86.24'])
+PASS D3 com.lenovo.P34WD40.L1.firmware 86.17 -> location http://127.0.0.1:18091/p34-L1-1121-86.17.cab
+PASS D4 com.lenovo.P34WD40.L1.firmware 86.17 container sha256 equals the F04 signed CAB (58279fdec3a730d7)
+PASS D3 com.lenovo.P34WD40.L1.firmware 86.24 -> location http://127.0.0.1:18091/p34-L1-1121-86.24.cab
+PASS D4 com.lenovo.P34WD40.L1.firmware 86.24 container sha256 equals the F04 signed CAB (165a3e45d28bf46b)
+PASS D1 GUID 7ea0761a-9e0c-5879-b808-e8d9b8beafae (17EF:1122) -> exactly one component com.lenovo.P34WD40.L2.firmware
+PASS D2 com.lenovo.P34WD40.L2.firmware has exactly the releases ['87.10', '87.16'] (found ['87.10', '87.16'])
+PASS D3 com.lenovo.P34WD40.L2.firmware 87.10 -> location http://127.0.0.1:18091/p34-L2-1122-87.10.cab
+PASS D4 com.lenovo.P34WD40.L2.firmware 87.10 container sha256 equals the F04 signed CAB (566ee918c87e840b)
+PASS D3 com.lenovo.P34WD40.L2.firmware 87.16 -> location http://127.0.0.1:18091/p34-L2-1122-87.16.cab
+PASS D4 com.lenovo.P34WD40.L2.firmware 87.16 container sha256 equals the F04 signed CAB (3e67381b72ab21ea)
+PASS D1 GUID 9a0bece0-69e7-5489-a218-6645fb94f72d (17EF:1123) -> exactly one component com.lenovo.P34WD40.L3.firmware
+PASS D2 com.lenovo.P34WD40.L3.firmware has exactly the releases ['88.10', '88.17'] (found ['88.10', '88.17'])
+PASS D3 com.lenovo.P34WD40.L3.firmware 88.10 -> location http://127.0.0.1:18091/p34-L3-1123-88.10.cab
+PASS D4 com.lenovo.P34WD40.L3.firmware 88.10 container sha256 equals the F04 signed CAB (2a34eb23ef5d7a56)
+PASS D3 com.lenovo.P34WD40.L3.firmware 88.17 -> location http://127.0.0.1:18091/p34-L3-1123-88.17.cab
+PASS D4 com.lenovo.P34WD40.L3.firmware 88.17 container sha256 equals the F04 signed CAB (f20785c7721ac6b8)
+PASS D5 no GUID is shared by two components (3 GUIDs)
+PASS D6 exactly three P34 components (3)
+PASS D7 com.lenovo.P34WD40.L1.firmware has exactly one GUID, one of the three known
+PASS D7 com.lenovo.P34WD40.L2.firmware has exactly one GUID, one of the three known
+PASS D7 com.lenovo.P34WD40.L3.firmware has exactly one GUID, one of the three known
+PASS D8 [silo-hw-2.xml] a fake component, if present, carries only the fake GUID (0 fake component(s))
+PASS D9 every release of com.lenovo.P34WD40.L1.firmware points to a 17EF:1121 CAB
+PASS D9 every release of com.lenovo.P34WD40.L2.firmware points to a 17EF:1122 CAB
+PASS D9 every release of com.lenovo.P34WD40.L3.firmware points to a 17EF:1123 CAB
+PASS D10 no hub CAB sits in another hub's component
+PASS D1 GUID 008d820f-ffc9-502d-8f25-f9313d04e8de (17EF:1121) -> exactly one component com.lenovo.P34WD40.L1.firmware
+PASS D2 com.lenovo.P34WD40.L1.firmware has exactly the releases ['86.17', '86.24'] (found ['86.17', '86.24'])
+PASS D3 com.lenovo.P34WD40.L1.firmware 86.17 -> location http://127.0.0.1:18091/p34-L1-1121-86.17.cab
+PASS D4 com.lenovo.P34WD40.L1.firmware 86.17 container sha256 equals the F04 signed CAB (58279fdec3a730d7)
+PASS D3 com.lenovo.P34WD40.L1.firmware 86.24 -> location http://127.0.0.1:18091/p34-L1-1121-86.24.cab
+PASS D4 com.lenovo.P34WD40.L1.firmware 86.24 container sha256 equals the F04 signed CAB (165a3e45d28bf46b)
+PASS D1 GUID 7ea0761a-9e0c-5879-b808-e8d9b8beafae (17EF:1122) -> exactly one component com.lenovo.P34WD40.L2.firmware
+PASS D2 com.lenovo.P34WD40.L2.firmware has exactly the releases ['87.10', '87.16'] (found ['87.10', '87.16'])
+PASS D3 com.lenovo.P34WD40.L2.firmware 87.10 -> location http://127.0.0.1:18091/p34-L2-1122-87.10.cab
+PASS D4 com.lenovo.P34WD40.L2.firmware 87.10 container sha256 equals the F04 signed CAB (566ee918c87e840b)
+PASS D3 com.lenovo.P34WD40.L2.firmware 87.16 -> location http://127.0.0.1:18091/p34-L2-1122-87.16.cab
+PASS D4 com.lenovo.P34WD40.L2.firmware 87.16 container sha256 equals the F04 signed CAB (3e67381b72ab21ea)
+PASS D1 GUID 9a0bece0-69e7-5489-a218-6645fb94f72d (17EF:1123) -> exactly one component com.lenovo.P34WD40.L3.firmware
+PASS D2 com.lenovo.P34WD40.L3.firmware has exactly the releases ['88.10', '88.17'] (found ['88.10', '88.17'])
+PASS D3 com.lenovo.P34WD40.L3.firmware 88.10 -> location http://127.0.0.1:18091/p34-L3-1123-88.10.cab
+PASS D4 com.lenovo.P34WD40.L3.firmware 88.10 container sha256 equals the F04 signed CAB (2a34eb23ef5d7a56)
+PASS D3 com.lenovo.P34WD40.L3.firmware 88.17 -> location http://127.0.0.1:18091/p34-L3-1123-88.17.cab
+PASS D4 com.lenovo.P34WD40.L3.firmware 88.17 container sha256 equals the F04 signed CAB (f20785c7721ac6b8)
+PASS D5 no GUID is shared by two components (4 GUIDs)
+PASS D6 exactly three P34 components (3)
+PASS D7 com.lenovo.P34WD40.L1.firmware has exactly one GUID, one of the three known
+PASS D7 com.lenovo.P34WD40.L2.firmware has exactly one GUID, one of the three known
+PASS D7 com.lenovo.P34WD40.L3.firmware has exactly one GUID, one of the three known
+PASS D8 [silo-hw-4.xml] a fake component, if present, carries only the fake GUID (1 fake component(s))
+PASS D9 every release of com.lenovo.P34WD40.L1.firmware points to a 17EF:1121 CAB
+PASS D9 every release of com.lenovo.P34WD40.L2.firmware points to a 17EF:1122 CAB
+PASS D9 every release of com.lenovo.P34WD40.L3.firmware points to a 17EF:1123 CAB
+PASS D10 no hub CAB sits in another hub's component
+RESULT PASS (0 failures)

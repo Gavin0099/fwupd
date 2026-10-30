@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quirk>
+  <device id="a4b7a429-d343-559e-a218-a2e84d38132a">
+    <value key="Name">M25PxxA/xx</value>
+    <value key="CfiDeviceCmdChipErase">0xC7</value>
+    <value key="CfiDeviceCmdSectorErase">0x00</value>
+  </device>
+  <device id="d4bde3e2-009e-5d92-a85d-bf41dba61f51">
+    <value key="Name">PCT/SST25VFxxx/xxxA</value>
+    <value key="CfiDeviceCmdReadId">0x90</value>
+    <value key="CfiDeviceCmdChipErase">0x60</value>
+    <value key="CfiDeviceCmdSectorErase">0x20</value>
+  </device>
+  <device id="24e7e820-00bb-5784-a16b-0db073e566fe">
+    <value key="Name">PM25LDxxx</value>
+    <value key="CfiDeviceCmdReadId">0x90</value>
+    <value key="CfiDeviceCmdChipErase">0xC7</value>
+    <value key="CfiDeviceCmdSectorErase">0xD7</value>
+  </device>
+  <device id="24e7e820-00bb-5784-a16b-0db073e566fe">
+    <value key="Name">PM25LVxxx</value>
+    <value key="CfiDeviceCmdReadId">0xAB</value>
+    <value key="CfiDeviceCmdChipErase">0xC7</value>
+    <value key="CfiDeviceCmdSectorErase">0xD7</value>
+  </device>
+  <device id="c09e6a61-bdd8-58ed-979f-440e10122b82">
+    <value key="Name">W25XxxBV/W25XxxCL</value>
+    <value key="CfiDeviceCmdChipErase">0xC7</value>
+    <value key="CfiDeviceCmdSectorErase">0x20</value>
+  </device>
+  <device id="3bf8ee93-13eb-5bd7-9bc5-86416f34635f">
+    <value key="Vendor">Fujitsu</value>
+  </device>
+  <device id="c20c6a1a-b97f-5908-9c6c-499e7b6070b5">
+    <value key="Vendor">Atmel</value>
+  </device>
+  <device id="a6ae5535-07a5-55e8-832d-3c69e3e9fa47">
+    <value key="Name">AT25F512A/B</value>
+    <value key="CfiDeviceCmdReadId">0x15</value>
+    <value key="CfiDeviceCmdChipErase">0x62</value>
+    <value key="CfiDeviceCmdSectorErase">0x00</value>
+    <value key="FirmwareSizeMax">0x10000</value>
+  </device>
+  <device id="ac0bfa45-89d8-5a17-8500-ff6e6db3a2a0">
+    <value key="Vendor">EON</value>
+  </device>
+  <device id="03c35d36-5648-5ab2-8da9-a7dbef7e0619">
+    <value key="Name">EN25Fxx</value>
+    <value key="CfiDeviceCmdChipErase">0x60</value>
+    <value key="CfiDeviceCmdSectorErase">0x20</value>
+  </device>
+  <device id="1847cba9-4cb9-516a-88b9-2dae67fd3b7c">
+    <value key="Vendor">ST</value>
+  </device>
+  <device id="33d9265c-cc83-5ee0-abc3-9779a54b057b">
+    <value key="Vendor">XMC</value>
+    <value key="Name">XM25QHxxx</value>
+  </device>
+  <device id="b643b4e1-07ea-5d7c-89f0-b0b4531b8acb">
+    <value key="Name">XM25QH10</value>
+    <value key="FirmwareSizeMax">0x20000</value>
+  </device>
+  <device id="481e5635-060f-52f3-a42c-a9c1b66f96e4">
+    <value key="Name">XM25QH20</value>
+    <value key="FirmwareSizeMax">0x40000</value>
+  </device>
+  <device id="de859d20-fe28-58b7-992b-234ee30b9116">
+    <value key="Name">XM25QH40</value>
+    <value key="FirmwareSizeMax">0x80000</value>
+  </device>
+  <device id="fd9c9438-ebe9-5a75-9079-bacde7f81ded">
+    <value key="Name">XM25QH80</value>
+    <value key="FirmwareSizeMax">0x100000</value>
+  </device>
+  <device id="48fd5b42-4663-5908-87ab-7969a61ad955">
+    <value key="Name">XM25QH16</value>
+    <value key="FirmwareSizeMax">0x200000</value>
+  </device>
+  <device id="a24ca790-3fd8-58b2-9eba-4351d5c43c59">
+    <value key="Name">XM25QH32</value>
+    <value key="FirmwareSizeMax">0x400000</value>
+  </device>
+  <device id="3bf2a00e-d3ab-5059-bc5b-1d62650b2879">
+    <value key="Vendor">Catalyst</value>
+  </device>
+  <device id="0d656a1f-39bd-53f8-a327-0aba54c261a0">
+    <value key="Vendor">AMIC</value>
+  </device>
+  <device id="afba9555-8a93-5963-9902-3cc566b60270">
+    <value key="Name">A25Lxxx</value>
+    <value key="CfiDeviceCmdChipErase">0xc7</value>
+    <value key="CfiDeviceCmdSectorErase">0x20</value>
+  </device>
+  <device id="481528b6-e3a4-51f8-b5db-3a5ca133f873">
+    <value key="Vendor">SyncMOS</value>
+  </device>
+  <device id="acee278d-6978-5ed7-8c0a-ba09ed044879">
+    <value key="Vendor">ESI</value>
+  </device>
+  <device id="495cdaeb-e50d-55f0-be70-f8987eca035d">
+    <value key="Vendor">Alliance</value>
+  </device>
+  <device id="86515614-1513-5083-a6ef-4e393190a743">
+    <value key="Vendor">Tenx</value>
+  </device>
+  <device id="ad815adb-2321-5578-ba44-016c0e96ab50">
+    <value key="Vendor">Sanyo</value>
+  </device>
+  <device id="dbcbee6b-1d18-582d-8a68-886a2c389275">
+    <value key="Vendor">AMIC</value>
+  </device>
+  <device id="87039ae9-e5ee-5dac-b9b7-b4fd4c6e0909">
+    <value key="Vendor">Puya</value>
+  </device>
+  <device id="75fd14c6-73fa-58b5-8420-f2f1f71f70a9">
+    <value key="Name">P25Q21H</value>
+    <value key="FirmwareSizeMax">0x40000</value>
+  </device>
+  <device id="9cf1b823-392e-5b9c-9606-e4036d4be868">
+    <value key="Name">P25Q11H</value>
+    <value key="FirmwareSizeMax">0x20000</value>
+  </device>
+  <device id="0a51b464-2a0b-5d41-bb02-95211623cad8">
+    <value key="Name">P25Q06H</value>
+    <value key="FirmwareSizeMax">0x10000</value>
+  </device>
+  <device id="231c4eeb-218a-5da1-86cd-5f2ff13c2065">
+    <value key="Name">PY25Q40HB</value>
+    <value key="FirmwareSizeMax">0x80000</value>
+  </device>
+  <device id="92c9e6fd-9890-5521-a166-dfc228b5ac55">
+    <value key="Name">PY25Q80HB</value>
+    <value key="FirmwareSizeMax">0x100000</value>
+  </device>
+  <device id="ae0e2ae9-a12b-56cf-a5bc-d799fac98905">
+    <value key="Name">PY25Q16HB</value>
+    <value key="FirmwareSizeMax">0x200000</value>
+  </device>
+  <device id="55bed9d2-57f5-5d25-a7ee-ebb57dba5278">
+    <value key="Name">PY25Q32HB</value>
+    <value key="FirmwareSizeMax">0x400000</value>
+  </device>
+  <device id="a91ab0ff-533b-5533-be68-1c4e925e3e40">
+    <value key="Name">P25Q05H</value>
+    <value key="FirmwareSizeMax">0x10000</value>
+  </device>
+  <device id="b3d122d4-8f94-5186-bf27-058fdb7f35d4">
+    <value key="Name">P25Q10H</value>
+    <value key="FirmwareSizeMax">0x20000</value>
+  </device>
+  <device id="b2cb983b-4d3a-5bbe-8e3b-849d01162da2">
+    <value key="Name">P25Q20H</value>
+    <value key="FirmwareSizeMax">0x40000</value>
+  </device>
+  <device id="99ad9380-6b48-5f1f-aaa5-48bd231c3ded">
+    <value key="Name">P25Q40H</value>
+    <value key="FirmwareSizeMax">0x80000</value>
+  </device>
+  <device id="0bef9124-1b3a-508c-9938-efff5cb2edd2">
+    <value key="Name">P25Q80H</value>
+    <value key="FirmwareSizeMax">0x100000</value>
+  </device>
+  <device id="f76f9d8e-2051-5b23-a58e-5d23c256b946">
+    <value key="Name">P25Q16H</value>
+    <value key="FirmwareSizeMax">0x200000</value>
+  </device>
+  <device id="f914fdb8-fbdf-5a7b-8b74-04426bfeabe3">
+    <value key="Name">P25Q32H</value>
+    <value key="FirmwareSizeMax">0x400000</value>
+  </device>
+  <device id="acb6edff-5711-5dbb-a4c8-79117702cdca">
+    <value key="Name">P25Q64H</value>
+    <value key="FirmwareSizeMax">0x800000</value>
+  </device>
+  <device id="236016ee-a37b-5909-8fda-81a53003dab3">
+    <value key="Name">P25Q128H</value>
+    <value key="FirmwareSizeMax">0x1000000</value>
+  </device>
+  <device id="1e1b2dfc-6409-5925-8046-f457685678d9">
+    <value key="Vendor">Intel</value>
+  </device>
+  <device id="cdb4e3a7-3e04-533f-8a78-16e7575b0a7d">
+    <value key="Vendor">Elite</value>
+  </device>
+  <device id="2418e596-fc26-513d-b255-b6b36ee4b3bb">
+    <value key="Vendor">Texas Instruments</value>
+  </device>
+  <device id="d605612f-a029-5923-9317-00dd0223ad6f">
+    <value key="Vendor">PMC</value>
+  </device>
+  <device id="e1dbad1e-18b7-5701-85b3-a1b06137f7d8">
+    <value key="Name">PM25Lx512x</value>
+    <value key="FirmwareSizeMax">0x10000</value>
+  </device>
+  <device id="ebce2e88-4ecb-5ac2-96d9-5c6ceecad632">
+    <value key="Name">PM25LD010</value>
+    <value key="FirmwareSizeMax">0x20000</value>
+  </device>
+  <device id="be7f75fc-8085-5f76-81c2-5d5e86b37a34">
+    <value key="Vendor">Fudan</value>
+  </device>
+  <device id="83dd0956-2b1f-5c2b-9c0f-a38ff0441696">
+    <value key="Name">FM25xxx</value>
+    <value key="CfiDeviceBlockSize">0x10000</value>
+    <value key="CfiDeviceSectorSize">0x1000</value>
+    <value key="CfiDevicePageSize">0x100</value>
+    <value key="CfiDeviceCmdBlockErase">0xd8</value>
+  </device>
+  <device id="7261f682-a119-5478-8952-8a8555b0610d">
+    <value key="Name">FM25W04</value>
+    <value key="FirmwareSizeMax">0x80000</value>
+  </device>
+  <device id="ff612026-0786-503f-b75a-81736ecac125">
+    <value key="Name">FM25F01</value>
+    <value key="FirmwareSizeMax">0x20000</value>
+  </device>
+  <device id="cb5a6635-c2a8-56da-a67d-e3425446d8b5">
+    <value key="Vendor">Hyundai</value>
+  </device>
+  <device id="d45cebb9-6ba3-5c91-91b0-f51ca09f8000">
+    <value key="Vendor">Sharp</value>
+  </device>
+  <device id="a26c5b60-5832-54bb-ae5b-66a53217e612">
+    <value key="Vendor">SST</value>
+  </device>
+  <device id="aae48a6f-ecca-5754-9f05-93ac0c9974ef">
+    <value key="Vendor">Macronix</value>
+  </device>
+  <device id="f470cfec-9e5f-57d4-b32a-343d347e252d">
+    <value key="Name">MX25Lxxx/xxxC/xxxE</value>
+    <value key="CfiDeviceCmdChipErase">0x60</value>
+    <value key="CfiDeviceCmdSectorErase">0x20</value>
+    <value key="CfiDeviceCmdBlockErase">0xd8</value>
+    <value key="CfiDeviceBlockSize">0x10000</value>
+    <value key="CfiDeviceSectorSize">0x1000</value>
+    <value key="CfiDevicePageSize">0x100</value>
+  </device>
+  <device id="3dba772c-d2ac-51da-b0be-0fbccc2419b5">
+    <value key="Name">MX25L1006E</value>
+    <value key="FirmwareSizeMax">0x20000</value>
+  </device>
+  <device id="3e703ac1-0a42-536d-8d35-48ab5c6d0e43">
+    <value key="Name">MX25V2033F</value>
+    <value key="FirmwareSizeMax">0x40000</value>
+  </device>
+  <device id="4bbf079d-5718-50a5-ab55-10131750be8c">
+    <value key="Name">MX25L3236F</value>
+    <value key="FirmwareSizeMax">0x400000</value>
+  </device>
+  <device id="32169f23-61df-5102-8c7f-3340be5873a4">
+    <value key="Name">MX25Lxxx1E</value>
+    <value key="CfiDeviceCmdChipErase">0x60</value>
+    <value key="CfiDeviceCmdSectorErase">0x20</value>
+  </device>
+  <device id="df87c677-24de-5b92-a63e-ab1919c3489c">
+    <value key="Name">MX25V2035F</value>
+    <value key="FirmwareSizeMax">0x40000</value>
+  </device>
+  <device id="7cff4c2a-d8e8-5e3d-9d8d-31a0fb524ec4">
+    <value key="Vendor">GigaDevice</value>
+  </device>
+  <device id="31f17cd6-da45-5638-b2c0-f5e3bd4f59d9">
+    <value key="Name">GD25Qxxx</value>
+    <value key="CfiDeviceCmdChipErase">0xC7</value>
+    <value key="CfiDeviceCmdSectorErase">0x20</value>
+    <value key="CfiDeviceCmdBlockErase">0xd8</value>
+    <value key="CfiDeviceBlockSize">0x10000</value>
+    <value key="CfiDeviceSectorSize">0x1000</value>
+    <value key="CfiDevicePageSize">0x100</value>
+  </device>
+  <device id="483fe602-aace-5d4c-98ab-923249deff7f">
+    <value key="Name">GD25D10B</value>
+    <value key="FirmwareSizeMax">0x20000</value>
+  </device>
+  <device id="9ba9c21b-7e07-59f0-8610-d52360755860">
+    <value key="Name">GD25Q20C</value>
+    <value key="FirmwareSizeMax">0x40000</value>
+  </device>
+  <device id="db664a7a-3126-5211-b1b4-cda85d51da8a">
+    <value key="Name">GD25Q40C</value>
+    <value key="FirmwareSizeMax">0x80000</value>
+  </device>
+  <device id="e6b6b59e-2f74-5b94-900d-42673e54611e">
+    <value key="Name">GD25Q80C</value>
+    <value key="FirmwareSizeMax">0x100000</value>
+  </device>
+  <device id="9a08226d-a11f-5215-a1f1-c081b8b1a99e">
+    <value key="Name">GD25Q16C</value>
+    <value key="FirmwareSizeMax">0x200000</value>
+  </device>
+  <device id="eef6ca93-bb24-5f9f-908e-835cb43e1ad4">
+    <value key="Name">GD25Q32C</value>
+    <value key="FirmwareSizeMax">0x400000</value>
+  </device>
+  <device id="48faca78-edc4-59e8-88f5-71a89bddc694">
+    <value key="Name">GD25Q64C</value>
+    <value key="FirmwareSizeMax">0x800000</value>
+  </device>
+  <device id="e5721dde-0989-54a8-8e22-e86690f718bc">
+    <value key="Name">GD25Q127C</value>
+    <value key="FirmwareSizeMax">0x1000000</value>
+  </device>
+  <device id="2c03f3cb-a2ac-5511-9529-3cf3ef5a31a3">
+    <value key="Vendor">Nantronics</value>
+  </device>
+  <device id="2a4054e2-49b8-50d5-97bd-9a9acb8a2e9d">
+    <value key="Vendor">Winbond</value>
+  </device>
+  <device id="7bad5124-a550-5b38-a265-11166233380a">
+    <value key="Vendor">Winbond</value>
+  </device>
+  <device id="f425ca96-f1ae-5e15-8f5e-d7326ab9bc87">
+    <value key="Name">W25X05CL</value>
+    <value key="FirmwareSizeMax">0x10000</value>
+  </device>
+  <device id="15ed60ce-b129-5d7f-a525-cb2088821dff">
+    <value key="Name">W25X10CL</value>
+    <value key="FirmwareSizeMax">0x20000</value>
+  </device>
+  <device id="56953729-17f2-5954-b832-e529c975cfc3">
+    <value key="Name">W25X20X</value>
+    <value key="FirmwareSizeMax">0x40000</value>
+  </device>
+  <device id="383dcdbc-834b-5745-9847-a5a56f458733">
+    <value key="Name">W25X40</value>
+    <value key="FirmwareSizeMax">0x80000</value>
+  </device>
+  <device id="61fe5c3c-94b5-515f-8fdc-9764c5e57278">
+    <value key="Name">W25X80</value>
+    <value key="FirmwareSizeMax">0x100000</value>
+  </device>
+  <device id="5170beb9-caaa-5013-b574-3565f61cc651">
+    <value key="Name">W25X16</value>
+    <value key="FirmwareSizeMax">0x200000</value>
+  </device>
+  <device id="fdd6a6aa-1f75-5ba7-8334-8e1e25fb32e3">
+    <value key="Name">W25X32</value>
+    <value key="FirmwareSizeMax">0x400000</value>
+  </device>
+  <device id="c2fcd959-c0cb-56ef-8c07-1c8d2b725310">
+    <value key="Name">W25X64</value>
+    <value key="FirmwareSizeMax">0x800000</value>
+  </device>
+  <device id="3f4657f9-620d-5deb-85e0-e6e7bbe141fc">
+    <value key="Name">W25Q40</value>
+    <value key="FirmwareSizeMax">0x80000</value>
+  </device>
+  <device id="8619f648-5dc9-53f1-98f6-833ddda18016">
+    <value key="Name">W25Q80</value>
+    <value key="FirmwareSizeMax">0x100000</value>
+  </device>
+  <device id="191cd91e-019e-5617-b3ff-70799582daba">
+    <value key="Name">W25Q16</value>
+    <value key="FirmwareSizeMax">0x200000</value>
+  </device>
+  <device id="566b8484-98e9-5ab3-b1f9-9488eca542d1">
+    <value key="Name">W25Q32</value>
+    <value key="FirmwareSizeMax">0x400000</value>
+  </device>
+  <device id="c33921c7-c04b-50e1-8109-45029bf47d98">
+    <value key="Name">W25Q64</value>
+    <value key="FirmwareSizeMax">0x800000</value>
+  </device>
+  <device id="8e3a00c2-4470-5b22-8bdf-36e8a5ad28fe">
+    <value key="Name">W25Q128</value>
+    <value key="FirmwareSizeMax">0x1000000</value>
+  </device>
+  <device id="73f3d5df-2c68-543f-8282-32433c74492f">
+    <value key="Name">W25Q256</value>
+    <value key="FirmwareSizeMax">0x2000000</value>
+  </device>
+  <device id="a9b5f17e-9c57-5d46-a7e6-3568018b3cfc">
+    <value key="Name">W25Q512</value>
+    <value key="FirmwareSizeMax">0x4000000</value>
+  </device>
+  <device id="2d24c5e2-dacf-52fc-b3f1-ee49ea7fec8c">
+    <value key="Vendor">Fidelix</value>
+  </device>
+</quirk>
+<quirk>
+  <device id="d9a45be7-e5c8-5047-a822-6314faff60ab">
+    <value key="GenesysSupportDualBank">true</value>
+    <value key="GenesysHubBank2Address">0x8000</value>
+    <value key="GenesysHubBankCapacity">0x6000</value>
+    <value key="GenesysCodesignBank1Address">0x6000</value>
+    <value key="GenesysCodesignBank2Address">0xe000</value>
+    <value key="GenesysCodesignBankCapacity">0x400</value>
+    <value key="GenesysFwDataMaxCount">0x10000</value>
+  </device>
+  <device id="b7a0ec1b-b1e0-564c-b4d8-abe1fbcf885f">
+    <value key="GenesysSupportCodeSize">true</value>
+    <value key="GenesysHubBankCapacity">0x8000</value>
+    <value key="GenesysCodesignBank1Address">0x7c00</value>
+    <value key="GenesysCodesignBank2Address">0xfc00</value>
+  </device>
+  <device id="b0e3879a-4ebd-51b8-a8ec-69461f63a7f1">
+    <value key="GenesysSupportCodeSize">true</value>
+    <value key="GenesysHubBank2Address">0x10000</value>
+    <value key="GenesysHubBankCapacity">0x10000</value>
+    <value key="GenesysFwDataMaxCount">0x20000</value>
+  </device>
+  <device id="91d600d5-4a97-58f1-91f6-55f52a588aa9">
+    <value key="GenesysSupportDualBank">true</value>
+    <value key="GenesysSupportCodeSize">true</value>
+    <value key="GenesysHubBank2Address">0xb000</value>
+    <value key="GenesysHubBankCapacity">0xb000</value>
+    <value key="GenesysPdBank1Address">0x16000</value>
+    <value key="GenesysPdBank2Address">0x23000</value>
+    <value key="GenesysPdBankCapacity">0xd000</value>
+    <value key="GenesysDevBank1Address">0x30000</value>
+    <value key="GenesysDevBank2Address">0x38000</value>
+    <value key="GenesysDevBankCapacity">0x8000</value>
+    <value key="GenesysCodesignBank1Address">0x16000</value>
+    <value key="GenesysCodesignBank2Address">0x17000</value>
+    <value key="GenesysCodesignBankCapacity">0x1000</value>
+    <value key="GenesysFwDataMaxCount">0x40000</value>
+  </device>
+  <device id="4843bdfc-f19a-5269-9717-ac31fb4eed70">
+    <value key="GenesysHubBank2Address">0x10000</value>
+    <value key="GenesysHubBankCapacity">0x10000</value>
+    <value key="GenesysDevBank1Address">0x20000</value>
+    <value key="GenesysDevBank2Address">0x30000</value>
+    <value key="GenesysPdBank1Address">0x40000</value>
+    <value key="GenesysPdBank2Address">0x60000</value>
+    <value key="GenesysPdBankCapacity">0x20000</value>
+    <value key="GenesyswDataMaxCount">0x80000</value>
+  </device>
+  <device id="da504202-9996-5a8d-917e-004a0250b37f">
+    <value key="GenesysSupportDualBank">true</value>
+    <value key="GenesysSupportCodeSize">true</value>
+    <value key="GenesysHubBank2Address">0x10000</value>
+    <value key="GenesysHubBankCapacity">0x10000</value>
+    <value key="GenesysDevBank1Address">0x20000</value>
+    <value key="GenesysDevBank2Address">0x30000</value>
+    <value key="GenesysDevBankCapacity">0x10000</value>
+    <value key="GenesysCodesignBank1Address">0xff00</value>
+    <value key="GenesysCodesignBank2Address">0x1ff00</value>
+    <value key="GenesysCodesignBankCapacity">0x100</value>
+    <value key="GenesysFwDataMaxCount">0x40000</value>
+  </device>
+</quirk>
+<quirk>
+  <device id="7af37fe3-ca7e-55c6-b83d-0d4a2a80d88a">
+    <value key="Plugin">genesys</value>
+    <value key="GType">FuGenesysUsbhubDevice</value>
+    <value key="Flags">strict-project-check,hid-transport,require-hid-proxy,single-hid-proxy,dual-image</value>
+    <value key="GenesysHidProxyPid">0xF00F</value>
+    <value key="RemoveDelay">40000</value>
+  </device>
+  <device id="2cd186c2-51e6-5ba4-a1ed-bce98ee672c0">
+    <value key="Plugin">genesys</value>
+    <value key="GType">FuGenesysUsbhubDevice</value>
+    <value key="Flags">strict-project-check,require-hid-proxy,single-hid-proxy,dual-image</value>
+    <value key="GenesysHidProxyPid">0x4C41</value>
+    <value key="GenesysParentHubPid">0x1121</value>
+    <value key="RemoveDelay">40000</value>
+  </device>
+  <device id="d198cc75-01d3-552a-ba5e-6b57705e4f92">
+    <value key="Plugin">genesys</value>
+    <value key="GType">FuGenesysUsbhubDevice</value>
+    <value key="Flags">strict-project-check,require-hid-proxy,single-hid-proxy,dual-image</value>
+    <value key="GenesysHidProxyPid">0x4C42</value>
+    <value key="GenesysParentHubPid">0x1122</value>
+    <value key="RemoveDelay">40000</value>
+  </device>
+  <device id="5d1cbb51-4276-5272-98de-fb9d17931bdb">
+    <value key="Plugin">genesys</value>
+    <value key="GType">FuGenesysHubhidDevice</value>
+  </device>
+  <device id="e57444e2-7b97-51ec-b8f8-3b1a64aadcf2">
+    <value key="Plugin">genesys</value>
+    <value key="GType">FuGenesysHubhidDevice</value>
+  </device>
+  <device id="ed47cd1b-2e2d-54c5-9d23-25a0922dfb63">
+    <value key="Plugin">genesys</value>
+    <value key="GType">FuGenesysHubhidDevice</value>
+  </device>
+</quirk>

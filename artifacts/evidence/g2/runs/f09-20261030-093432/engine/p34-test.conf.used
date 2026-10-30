@@ -1,0 +1,7 @@
+[fwupd Remote]
+Enabled=true
+Title=P34 F09 local test remote
+Keyring=jcat
+MetadataURI=http://127.0.0.1:18091/m1.xml.gz
+FirmwareBaseURI=http://127.0.0.1:18091
+ApprovalRequired=false

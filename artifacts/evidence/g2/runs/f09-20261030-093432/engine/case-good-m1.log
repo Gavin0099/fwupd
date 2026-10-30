@@ -1,0 +1,6 @@
+01:34:44.775 FuEngine             no existing valid keyrings: Failed to open file "/tmp/f09/local/lib/fwupd/metadata/p34-test/firmware.xml.gz": No such file or directory
+01:34:44.776 FuEngine             ignoring: Error opening directory "/tmp/f09/local/lib/fwupd/local.d": No such file or directory
+01:34:44.776 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+01:34:44.839 FuEngine             4 components now in silo
+01:34:44.841 FuEngine             resetting update motd timeout
+01:34:44.846 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read

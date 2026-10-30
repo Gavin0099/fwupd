@@ -1,0 +1,62 @@
+{
+  "Releases": [
+    {
+      "AppstreamId": "org.f09.fake",
+      "RemoteId": "p34-test",
+      "Name": "F09 fake",
+      "Summary": "F09 offline remote test",
+      "Description": "<p>Fake release 1.2.3.</p>",
+      "Version": "1.2.3",
+      "Filename": "f09-fake-1.2.3.cab",
+      "Protocol": "com.acme.test",
+      "Categories": [
+        "X-Device"
+      ],
+      "Checksum": [
+        "c750445345a051049982dc6610d4a2d0db661d75",
+        "45619836edec3edbdaa2b9ac1e14997ed1b252fe20bff82a3f12000041f43fdf"
+      ],
+      "License": "LicenseRef-proprietary",
+      "Size": 27,
+      "Locations": [
+        "http://127.0.0.1:18091/f09-fake-1.2.3.cab"
+      ],
+      "Homepage": "https://example.invalid/",
+      "Urgency": "medium",
+      "Vendor": "F09",
+      "Flags": [
+        "trusted-metadata",
+        "is-upgrade"
+      ]
+    },
+    {
+      "AppstreamId": "org.f09.fake",
+      "RemoteId": "p34-test",
+      "Name": "F09 fake",
+      "Summary": "F09 offline remote test",
+      "Description": "<p>Fake release 1.2.1.</p>",
+      "Version": "1.2.1",
+      "Filename": "f09-fake-1.2.1.cab",
+      "Protocol": "com.acme.test",
+      "Categories": [
+        "X-Device"
+      ],
+      "Checksum": [
+        "9b31a7f893bbd4ef438d7c720bdf188272a91378",
+        "376ed519c6bef25a66610659a292e0926554d01500ec057ab550633c127e7f4b"
+      ],
+      "License": "LicenseRef-proprietary",
+      "Size": 27,
+      "Locations": [
+        "http://127.0.0.1:18091/f09-fake-1.2.1.cab"
+      ],
+      "Homepage": "https://example.invalid/",
+      "Urgency": "medium",
+      "Vendor": "F09",
+      "Flags": [
+        "trusted-metadata",
+        "is-downgrade"
+      ]
+    }
+  ]
+}

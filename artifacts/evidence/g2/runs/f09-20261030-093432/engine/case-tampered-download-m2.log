@@ -1,0 +1,8 @@
+01:34:47.508 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+01:34:48.115 FuRemoteList         /tmp/f09/local/lib/fwupd/metadata/p34-test/firmware.xml.gz changed, reloading all remotes
+01:34:48.115 FuRemoteList         loading remote from /tmp/f09/etc/fwupd/remotes.d/p34-test.conf
+01:34:48.116 FuRemoteList         enabled remotes: p34-test[0]
+01:34:48.116 FuEngine             ignoring: Error opening directory "/tmp/f09/local/lib/fwupd/local.d": No such file or directory
+01:34:48.116 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+01:34:48.116 FuEngine             4 components now in silo
+01:34:48.117 FuEngine             resetting update motd timeout
