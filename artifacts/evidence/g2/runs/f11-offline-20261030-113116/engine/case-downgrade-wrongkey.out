@@ -1,0 +1,7 @@
+Idle?
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+Downloading?
+Downloading?: 100.0%
+Decompressing?: 100.0%
+Idle?: 100.0%
+firmware or metadata signature missing or not trusted; set OnlyTrusted=false in /tmp/f11/etc/fwupd/fwupd.conf ONLY if you are a firmware developer

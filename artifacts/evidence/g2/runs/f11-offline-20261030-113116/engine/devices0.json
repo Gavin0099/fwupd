@@ -1,0 +1,63 @@
+{
+  "Devices": [
+    {
+      "Name": "Integrated Webcam?",
+      "DeviceId": "08d460be0f1f9f128413f816022a6439e0078018",
+      "Guid": [
+        "b585990a-003e-5270-89d5-3705a17f9a43"
+      ],
+      "Summary": "Fake webcam",
+      "Plugin": "test",
+      "Protocols": [
+        "com.acme.test"
+      ],
+      "Flags": [
+        "updatable",
+        "can-verify",
+        "can-verify-image",
+        "unsigned-payload",
+        "can-emulation-tag"
+      ],
+      "RequestFlags": [
+        "allow-generic-message"
+      ],
+      "Vendor": "ACME Corp.",
+      "VendorIds": [
+        "USB:0x046D"
+      ],
+      "Version": "1.2.2",
+      "VersionLowest": "1.2.0",
+      "VersionBootloader": "0.1.2",
+      "VersionFormat": "triplet",
+      "Icons": [
+        "camera-web"
+      ],
+      "Created": 1793331084
+    },
+    {
+      "Name": "SPI Flash",
+      "DeviceId": "8b7dd6e0677ccb26dd2102d04b20df0fc2001400",
+      "Guid": [
+        "4b0a5d4e-2c8f-4f3a-9d1e-6a7b8c9d0e1f"
+      ],
+      "Summary": "Fake flash chip connected to a programmer",
+      "Plugin": "test",
+      "Protocols": [
+        "com.acme.test"
+      ],
+      "Flags": [
+        "updatable",
+        "unsigned-payload",
+        "is-programmer-target"
+      ],
+      "Vendor": "ACME Corp.",
+      "VendorIds": [
+        "USB:0x1A86"
+      ],
+      "Icons": [
+        "computer"
+      ],
+      "Created": 1793331084
+    }
+  ]
+}

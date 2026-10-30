@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8'?>
+<components origin="p34-f11-test" version="0.9">
+  <component type="firmware">
+    <id>com.lenovo.P34WD40.L1.firmware</id>
+    <name>P34WD-40 L1 USB hub 1121</name>
+    <summary>Hub firmware for the Lenovo P34WD-40 (L1, 17EF:1121)</summary>
+    <description>
+      <p>Updates the Genesys Logic hub 17EF:1121 of the Lenovo P34WD-40 dock.</p>
+    </description>
+    <provides>
+      <firmware type="flashed">008d820f-ffc9-502d-8f25-f9313d04e8de</firmware>
+    </provides>
+    <url type="homepage">https://www.lenovo.com/</url>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>LicenseRef-proprietary</project_license>
+    <developer_name>Lenovo</developer_name>
+    <categories>
+      <category>X-Device</category>
+    </categories>
+    <releases>
+      <release urgency="medium" version="86.17" date="2026-10-28">
+        <location>http://127.0.0.1:18091/p34-L1-1121-86.17.cab</location>
+        <checksum type="sha1" filename="p34-L1-1121-86.17.cab" target="container">2350d6431ed3ca92a0665be4091904c099582545</checksum>
+        <checksum type="sha256" filename="p34-L1-1121-86.17.cab" target="container">58279fdec3a730d7c1a1fde357d83d7deaa1e0aaba950e04e1e4b860dca74764</checksum>
+        <checksum type="sha256" filename="firmware.bin" target="content">bea58f416ae7e8b046fb2cf90a42bad29d7d18c791fcd432a297d1995359fa5c</checksum>
+        <size type="installed">45056</size>
+        <size type="download">48971</size>
+        <description>
+          <p>Hub firmware 86.17.</p>
+        </description>
+      </release>
+      <release urgency="medium" version="86.24" date="2026-10-28">
+        <location>http://127.0.0.1:18091/p34-L1-1121-86.24.cab</location>
+        <checksum type="sha1" filename="p34-L1-1121-86.24.cab" target="container">fbf908e4926c92f3c41c04aa16a76e54599421f6</checksum>
+        <checksum type="sha256" filename="p34-L1-1121-86.24.cab" target="container">165a3e45d28bf46b676586df1db553870cb914a6c91b2de97ad57ad3542189e4</checksum>
+        <checksum type="sha256" filename="firmware.bin" target="content">1f38190f94988673b20808d7a7252615926c79ca477a8bd01da917f765fd929c</checksum>
+        <size type="installed">45056</size>
+        <size type="download">48972</size>
+        <description>
+          <p>Hub firmware 86.24.</p>
+        </description>
+      </release>
+    </releases>
+    <requires>
+      <id compare="ge" version="2.0.0">org.freedesktop.fwupd</id>
+    </requires>
+    <custom>
+      <value key="LVFS::VersionFormat">pair</value>
+      <value key="LVFS::UpdateProtocol">com.genesys.usbhub</value>
+    </custom>
+  </component>
+  <component type="firmware">
+    <id>com.lenovo.P34WD40.L2.firmware</id>
+    <name>P34WD-40 L2 USB hub 1122</name>
+    <summary>Hub firmware for the Lenovo P34WD-40 (L2, 17EF:1122)</summary>
+    <description>
+      <p>Updates the Genesys Logic hub 17EF:1122 of the Lenovo P34WD-40 dock.</p>
+    </description>
+    <provides>
+      <firmware type="flashed">7ea0761a-9e0c-5879-b808-e8d9b8beafae</firmware>
+    </provides>
+    <url type="homepage">https://www.lenovo.com/</url>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>LicenseRef-proprietary</project_license>
+    <developer_name>Lenovo</developer_name>
+    <categories>
+      <category>X-Device</category>
+    </categories>
+    <releases>
+      <release urgency="medium" version="87.10" date="2026-10-28">
+        <location>http://127.0.0.1:18091/p34-L2-1122-87.10.cab</location>
+        <checksum type="sha1" filename="p34-L2-1122-87.10.cab" target="container">000e7981cace6b95ba166e00472f506f7b6bbc4e</checksum>
+        <checksum type="sha256" filename="p34-L2-1122-87.10.cab" target="container">566ee918c87e840b3f73d93a90b1e6dfbd9e1d9929bb2fd8a579041c37914586</checksum>
+        <checksum type="sha256" filename="firmware.bin" target="content">7b211cc86fedbb9956613a797cae5641b4ab988b322ab9088b4fb70f4905d5b5</checksum>
+        <size type="installed">31744</size>
+        <size type="download">35657</size>
+        <description>
+          <p>Hub firmware 87.10.</p>
+        </description>
+      </release>
+      <release urgency="medium" version="87.16" date="2026-10-28">
+        <location>http://127.0.0.1:18091/p34-L2-1122-87.16.cab</location>
+        <checksum type="sha1" filename="p34-L2-1122-87.16.cab" target="container">b29649bb6f52a0fd356364ddb71bc68f158a6915</checksum>
+        <checksum type="sha256" filename="p34-L2-1122-87.16.cab" target="container">3e67381b72ab21ea81825ee74405f096f610245a71a3b210e8021aba8e790bac</checksum>
+        <checksum type="sha256" filename="firmware.bin" target="content">46db77ac78228fcf3a06177f48132e3d4e695bf7ade35a560a234c9249c588cd</checksum>
+        <size type="installed">31744</size>
+        <size type="download">35661</size>
+        <description>
+          <p>Hub firmware 87.16.</p>
+        </description>
+      </release>
+    </releases>
+    <requires>
+      <id compare="ge" version="2.0.0">org.freedesktop.fwupd</id>
+    </requires>
+    <custom>
+      <value key="LVFS::VersionFormat">pair</value>
+      <value key="LVFS::UpdateProtocol">com.genesys.usbhub</value>
+    </custom>
+  </component>
+  <component type="firmware">
+    <id>com.lenovo.P34WD40.L3.firmware</id>
+    <name>P34WD-40 L3 USB hub 1123</name>
+    <summary>Hub firmware for the Lenovo P34WD-40 (L3, 17EF:1123)</summary>
+    <description>
+      <p>Updates the Genesys Logic hub 17EF:1123 of the Lenovo P34WD-40 dock.</p>
+    </description>
+    <provides>
+      <firmware type="flashed">9a0bece0-69e7-5489-a218-6645fb94f72d</firmware>
+    </provides>
+    <url type="homepage">https://www.lenovo.com/</url>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>LicenseRef-proprietary</project_license>
+    <developer_name>Lenovo</developer_name>
+    <categories>
+      <category>X-Device</category>
+    </categories>
+    <releases>
+      <release urgency="medium" version="88.10" date="2026-10-28">
+        <location>http://127.0.0.1:18091/p34-L3-1123-88.10.cab</location>
+        <checksum type="sha1" filename="p34-L3-1123-88.10.cab" target="container">d0c74cac9569627f74f54b41997ae16575481fcf</checksum>
+        <checksum type="sha256" filename="p34-L3-1123-88.10.cab" target="container">2a34eb23ef5d7a568614bf9de8849713c13bb035230fadfe6a06314ff2dfec7b</checksum>
+        <checksum type="sha256" filename="firmware.bin" target="content">cf5f204e7da65ba9045d0ff58f0ebad86feaaeefe3becb85cc6eafebe6599b85</checksum>
+        <size type="installed">31744</size>
+        <size type="download">35660</size>
+        <description>
+          <p>Hub firmware 88.10.</p>
+        </description>
+      </release>
+      <release urgency="medium" version="88.17" date="2026-10-28">
+        <location>http://127.0.0.1:18091/p34-L3-1123-88.17.cab</location>
+        <checksum type="sha1" filename="p34-L3-1123-88.17.cab" target="container">bddd365ab7b577557fdadb70badff45d8ed19f25</checksum>
+        <checksum type="sha256" filename="p34-L3-1123-88.17.cab" target="container">f20785c7721ac6b8b4e9c592f5b5809cb210d6b8eb94f9289125032d62bdaf0d</checksum>
+        <checksum type="sha256" filename="firmware.bin" target="content">42ba39a96f7b1899f6b2f91b360fd3a34efd4dcfd1964f1a514c404c1e18c271</checksum>
+        <size type="installed">31744</size>
+        <size type="download">35659</size>
+        <description>
+          <p>Hub firmware 88.17.</p>
+        </description>
+      </release>
+    </releases>
+    <requires>
+      <id compare="ge" version="2.0.0">org.freedesktop.fwupd</id>
+    </requires>
+    <custom>
+      <value key="LVFS::VersionFormat">pair</value>
+      <value key="LVFS::UpdateProtocol">com.genesys.usbhub</value>
+    </custom>
+  </component>
+  <component type="firmware">
+    <id>org.f09.fake</id>
+    <name>F11 fake</name>
+    <summary>F11 offline downgrade test</summary>
+    <description>
+      <p>F11 offline test CAB. It targets the fwupd test-plugin fake device only.</p>
+    </description>
+    <provides>
+      <firmware type="flashed">b585990a-003e-5270-89d5-3705a17f9a43</firmware>
+    </provides>
+    <url type="homepage">https://example.invalid/</url>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>LicenseRef-proprietary</project_license>
+    <developer_name>F11</developer_name>
+    <categories>
+      <category>X-Device</category>
+    </categories>
+    <releases>
+      <release urgency="medium" version="1.2.0" date="2026-10-30">
+        <location>http://127.0.0.1:18091/f09-fake-1.2.0.cab</location>
+        <checksum type="sha1" filename="f09-fake-1.2.0.cab" target="container">d8c078d1eeb875b1685798a17cd26a2aa06fd6f1</checksum>
+        <checksum type="sha256" filename="f09-fake-1.2.0.cab" target="container">ee0ec11f528e0d5ed0207ec14153f609d66809b288ca3abc9febb35126acaa96</checksum>
+        <checksum type="sha256" filename="firmware.bin" target="content">f5026f299016e6e4a4963de32b880e8f742ddac3b5c7ac3a39c1278defd5fa1b</checksum>
+        <size type="installed">8</size>
+        <size type="download">3825</size>
+        <description>
+          <p>Fake release 1.2.0.</p>
+        </description>
+      </release>
+      <release urgency="medium" version="1.2.3" date="2026-10-30">
+        <location>http://127.0.0.1:18091/f09-fake-1.2.3.cab</location>
+        <checksum type="sha1" filename="f09-fake-1.2.3.cab" target="container">0c894a82c90c3ffbfd920c14c931c29129b68f75</checksum>
+        <checksum type="sha256" filename="f09-fake-1.2.3.cab" target="container">42a9dcaaee27ded5cacfb547f59dbe38bedfb088414daca471af7a555c3d35d2</checksum>
+        <checksum type="sha256" filename="firmware.bin" target="content">c620faa98c1bb06bbdffb1de4d554778273121f67ee60b4808c959da5cbebba4</checksum>
+        <size type="installed">8</size>
+        <size type="download">3855</size>
+        <description>
+          <p>Fake release 1.2.3.</p>
+        </description>
+      </release>
+    </releases>
+    <requires>
+      <id compare="ge" version="2.0.0">org.freedesktop.fwupd</id>
+    </requires>
+    <custom>
+      <value key="LVFS::VersionFormat">triplet</value>
+      <value key="LVFS::UpdateProtocol">com.acme.test</value>
+    </custom>
+  </component>
+</components>

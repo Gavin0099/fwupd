@@ -1,0 +1,229 @@
+03:31:27.603 FuDeviceList         no replug or re-enumerate required
+03:31:27.604 FuCabinet            verified metadata firmware.metainfo.xml: 2
+03:31:27.604 FuCabinet            processing file: firmware.metainfo.xml
+03:31:27.604 FuCabinet            processing release: 1.2.3
+03:31:27.605 FuCabinet            verified payload firmware.bin
+03:31:27.605 FuEngine             composite update 1: 08d460be0f1f9f128413f816022a6439e0078018 1.2.1->1.2.3 (n/a, order:0: priority:0)
+03:31:27.605 FuEngine             install phase now composite-prepare
+03:31:27.605 FuDeviceList         no replug or re-enumerate required
+03:31:27.605 FuEngine             failed to find CPU device
+03:31:27.605 FuEngine             failed to find CPU device
+03:31:27.676 FuEngine             install phase now prepare
+03:31:27.677 FuDeviceList         no replug or re-enumerate required
+03:31:27.677 FuEngine             prepare -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-busy
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.1
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            0
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.677 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuEngine             install phase now detach
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuEngine             detach -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-restart
+  Percentage:           1
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.1
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            0
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuEngine             install phase now install
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.679 FuEngine             update -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-write
+  Percentage:           4
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.1
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            0
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.682 FuDeviceList         no replug or re-enumerate required
+03:31:27.683 FuEngine             install phase now attach
+03:31:27.683 FuDeviceList         no replug or re-enumerate required
+03:31:27.683 FuEngine             attach -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-restart
+  Percentage:           36
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.3
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            1
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.683 FuDeviceList         no replug or re-enumerate required
+03:31:27.683 FuEngine             install phase now reload
+03:31:27.683 FuDeviceList         no replug or re-enumerate required
+03:31:27.683 FuEngine             reload -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-busy
+  Percentage:           39
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.3
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            1
+  nr-update:            1
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.684 FuDeviceList         no replug or re-enumerate required
+03:31:27.684 FuDeviceList         no replug or re-enumerate required
+03:31:27.689 FuEngine             install phase now cleanup
+03:31:27.689 FuDeviceList         no replug or re-enumerate required
+03:31:27.689 FuEngine             cleanup -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-busy
+  Percentage:           99
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                updatable|supported|can-verify|can-verify-image|unsigned-payload|can-emulation-tag
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.3
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            1
+  nr-update:            1
+  PrivateFlags:         ignore-system-power,registered
+
+03:31:27.690 FuDeviceList         no replug or re-enumerate required
+03:31:27.690 FuEngine             updating 08d460be0f1f9f128413f816022a6439e0078018 [Integrated Webcam(TM)] took 0.013518 seconds
+03:31:27.740 FuEngine             system acquiesced after 50ms
+03:31:27.740 FuEngine             install phase now composite-cleanup
+03:31:27.740 FuDeviceList         no replug or re-enumerate required
+03:31:27.740 FuEngine             install phase now setup
+03:31:27.741 FuEngine             resetting update motd timeout
+03:31:27.747 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:28.115 FuRemoteList         /tmp/f11/local/lib/fwupd/metadata/p34-test/firmware.xml.gz changed, reloading all remotes
+03:31:28.116 FuRemoteList         loading remote from /tmp/f11/etc/fwupd/remotes.d/p34-test.conf
+03:31:28.116 FuRemoteList         enabled remotes: p34-test[0]
+03:31:28.116 FuEngine             ignoring: Error opening directory "/tmp/f11/local/lib/fwupd/local.d": No such file or directory
+03:31:28.116 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+03:31:28.117 FuEngine             4 components now in silo
+03:31:28.118 FuEngine             resetting update motd timeout

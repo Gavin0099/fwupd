@@ -1,0 +1,29 @@
+Idle?
+[31m[1mWARNING[0m: This package has not been validated, it may not work properly.
+Downloading?
+Downloading?: 0.0%
+Downloading?: 100.0%
+Decompressing?: 100.0%
+Waiting?: 100.0%
+Writing?: 100.0%
+Writing?: 1.0%
+Decompressing?: 1.0%
+Restarting device?: 1.0%
+Restarting device?: 2.0%
+Writing?: 2.0%
+Writing?: 4.0%
+Writing?: 4.9%
+Decompressing?: 4.9%
+Writing?: 4.9%
+Verifying?: 4.9%
+Restarting device?: 4.9%
+Restarting device?: 36.0%
+Restarting device?: 36.9%
+Waiting?: 36.9%
+Waiting?: 39.0%
+Waiting?: 39.8%
+Waiting?: 99.0%
+Waiting?: 100.0%
+Idle?: 100.0%
+Devices with no available firmware updates:
+ ? SPI Flash

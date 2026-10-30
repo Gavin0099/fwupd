@@ -1,0 +1,23 @@
+{
+  "Remotes": [
+    {
+      "Id": "p34-test",
+      "Kind": "download",
+      "MetadataUri": "http://127.0.0.1:18091/d1.xml.gz",
+      "MetadataUriSig": "http://127.0.0.1:18091/d1.xml.gz.jcat",
+      "FirmwareBaseUri": "http://127.0.0.1:18091",
+      "Title": "P34 F11 local test remote",
+      "FilenameCache": "/tmp/f11/local/lib/fwupd/metadata/p34-test/firmware.xml.gz",
+      "FilenameCacheSig": "/tmp/f11/local/lib/fwupd/metadata/p34-test/firmware.xml.gz.jcat",
+      "FilenameSource": "/tmp/f11/etc/fwupd/remotes.d/p34-test.conf",
+      "Flags": 17,
+      "Enabled": true,
+      "ApprovalRequired": false,
+      "AutomaticReports": false,
+      "AutomaticSecurityReports": false,
+      "Priority": 0,
+      "Mtime": -1,
+      "RefreshInterval": 86400
+    }
+  ]
+}

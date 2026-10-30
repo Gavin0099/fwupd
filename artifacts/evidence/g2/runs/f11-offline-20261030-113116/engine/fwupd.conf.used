@@ -1,0 +1,7 @@
+[fwupd]
+DisabledPlugins=acpi_dmar;acpi_facp;acpi_ivrs;algoltek_usb;algoltek_usbcr;amd_gpu;amd_pmc;analogix;android_boot;asus_hid;ata;aver_hid;bcm57xx;blestech_tp;bnr_dp;ccgx;ccgx_dmc;cfu;corsair;cpu;cros_ec;dell_dock;dell_kestrel;devlink;dfu;ebitdo;egis_moc;elan_kbd;elan_ts;elanfp;elantp;emmc;ep963x;fastboot;focal_fp;focal_moc;focal_touch;fpc;framework_qmk;fresco_pd;genesys_gl32xx;goodix_moc;goodixtp;gpio;himax_tp;hpi_cfu;huddly_usb;hughski_colorhug;igsc;ilitek_its;intel_amt;intel_cvs;intel_mchi;intel_me_pci;intel_mkhi;intel_usb4;iommu;jabra;jabra_file;jabra_gnp;kinetic_dp;legion_hid;legion_hid2;lenovo_accessory;lenovo_dock;linux_display;linux_sleep;linux_swap;linux_tainted;logitech_bulkcontroller;logitech_hidpp;logitech_rallysystem;logitech_scribe;logitech_tap;lxs_touch;mediatek_scaler;mtd;nordic_hid;novatek_ts;nvme;parade_lspcon;parade_usbhub;pci_bcr;pci_psp;pixart_rf;pixart_tp;qc_firehose;qc_s5gen2;qsi_dock;raydium_tp;realtek_alc408x;realtek_mst;rp_pico;rts54hub;scsi;starlabs_coreboot;steelseries;sunplus_camera;sunwinon_hid;synaptics_cape;synaptics_cxaudio;synaptics_mst;synaptics_prometheus;synaptics_rmi;synaptics_vmm9;system76_launch;telink_dfu;thelio_io;thunderbolt;ti_tps6598x;tpm;uefi_db;uefi_dbx;uefi_esrt;uefi_kek;uefi_pk;uf2;usi_dock;vli;wacom_raw;wacom_usb;wch_ch341a;wch_ch347;wistron_dock;xy_kbms;uefi_capsule;uefi_recovery
+OnlyTrusted=true
+TestDevices=true
+
+[test]
+WriteSupported=true

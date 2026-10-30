@@ -1,0 +1,6 @@
+03:31:29.032 FuDeviceList         no replug or re-enumerate required
+03:31:29.033 FuCabinet            failed to verify firmware.metainfo.xml: signatures were required, but none verified
+03:31:29.033 FuCabinet            processing file: firmware.metainfo.xml
+03:31:29.033 FuCabinet            processing release: 1.2.0
+03:31:29.034 FuCabinet            failed to verify payload firmware.bin: failed to verify item: signatures were required, but none verified
+03:31:29.035 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read

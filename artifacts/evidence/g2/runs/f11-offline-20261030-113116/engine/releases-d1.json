@@ -1,0 +1,62 @@
+{
+  "Releases": [
+    {
+      "AppstreamId": "org.f09.fake",
+      "RemoteId": "p34-test",
+      "Name": "F11 fake",
+      "Summary": "F11 offline downgrade test",
+      "Description": "<p>Fake release 1.2.3.</p>",
+      "Version": "1.2.3",
+      "Filename": "f09-fake-1.2.3.cab",
+      "Protocol": "com.acme.test",
+      "Categories": [
+        "X-Device"
+      ],
+      "Checksum": [
+        "0c894a82c90c3ffbfd920c14c931c29129b68f75",
+        "42a9dcaaee27ded5cacfb547f59dbe38bedfb088414daca471af7a555c3d35d2"
+      ],
+      "License": "LicenseRef-proprietary",
+      "Size": 8,
+      "Locations": [
+        "http://127.0.0.1:18091/f09-fake-1.2.3.cab"
+      ],
+      "Homepage": "https://example.invalid/",
+      "Urgency": "medium",
+      "Vendor": "F11",
+      "Flags": [
+        "trusted-metadata",
+        "is-upgrade"
+      ]
+    },
+    {
+      "AppstreamId": "org.f09.fake",
+      "RemoteId": "p34-test",
+      "Name": "F11 fake",
+      "Summary": "F11 offline downgrade test",
+      "Description": "<p>Fake release 1.2.1.</p>",
+      "Version": "1.2.1",
+      "Filename": "f09-fake-1.2.1.cab",
+      "Protocol": "com.acme.test",
+      "Categories": [
+        "X-Device"
+      ],
+      "Checksum": [
+        "fb4b11519b3a721e133b3e1233b1af90d9f670f9",
+        "fae9af7b20027bf08e1c1eb1fe68f7dce382269367895738ed97bc7b2f02bba3"
+      ],
+      "License": "LicenseRef-proprietary",
+      "Size": 8,
+      "Locations": [
+        "http://127.0.0.1:18091/f09-fake-1.2.1.cab"
+      ],
+      "Homepage": "https://example.invalid/",
+      "Urgency": "medium",
+      "Vendor": "F11",
+      "Flags": [
+        "trusted-metadata",
+        "is-downgrade"
+      ]
+    }
+  ]
+}

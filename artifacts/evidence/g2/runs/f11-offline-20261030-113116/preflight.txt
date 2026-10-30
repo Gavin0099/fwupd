@@ -1,0 +1,11 @@
+container: fwupd-p40w-cleanbuild-20261022
+PASS container has no /dev/bus/usb and no /dev/hidraw*
+PASS container fwupd is the F04-F06 bundle binary (43c17546583d2c4ed76393d297b7e76b96a0de550d4d2ae02665c619543ce760)
+PASS container fwupdmgr is the F04-F06 bundle binary (e13db820053ec8128434b93eaee16e2edeacef054f6d328622bb5e32071b4497)
+PASS container fwupdtool is the F04-F06 bundle binary (31a97260601a0a1eb713c008c830ad3e57e9e4cd14250eb279ddc0d48309972b)
+PASS real signed CAB p34-L1-1121-86.17.cab matches SHA256SUMS.f04
+PASS real signed CAB p34-L1-1121-86.24.cab matches SHA256SUMS.f04
+PASS real signed CAB p34-L2-1122-87.10.cab matches SHA256SUMS.f04
+PASS real signed CAB p34-L2-1122-87.16.cab matches SHA256SUMS.f04
+PASS real signed CAB p34-L3-1123-88.10.cab matches SHA256SUMS.f04
+PASS real signed CAB p34-L3-1123-88.17.cab matches SHA256SUMS.f04

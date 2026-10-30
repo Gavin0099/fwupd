@@ -1,0 +1,26 @@
+FAKE_ID 08d460be0f1f9f128413f816022a6439e0078018
+FAKE_VER0 1.2.2
+REFRESH good-d1 rc=0
+RELS_D1 1.2.1[is-downgrade,trusted-metadata] 1.2.3[is-upgrade,trusted-metadata]
+DOWNS_D1 1.2.1[is-downgrade,trusted-metadata]
+UPS_D1 1.2.3[is-upgrade,trusted-metadata]
+CMD refuse-install-older fwupdmgr install --assume-yes --no-reboot-check --no-unreported-check --no-metadata-check --no-remote-check --no-device-prompt 08d460be0f1f9f128413f816022a6439e0078018 1.2.1
+RUN refuse-install-older rc=1 before=1.2.2 after=1.2.2 phases=0
+CMD downgrade-ok fwupdmgr downgrade --assume-yes --no-reboot-check --no-unreported-check --no-metadata-check --no-remote-check --no-device-prompt 08d460be0f1f9f128413f816022a6439e0078018
+RUN downgrade-ok rc=0 before=1.2.2 after=1.2.1 phases=3
+UPS_AFTER_DOWN 1.2.3[is-upgrade,trusted-metadata]
+DOWNS_AFTER_DOWN NONE
+CMD update-back fwupdmgr update --assume-yes --no-reboot-check --no-unreported-check --no-metadata-check --no-remote-check --no-device-prompt 08d460be0f1f9f128413f816022a6439e0078018
+RUN update-back rc=0 before=1.2.1 after=1.2.3 phases=3
+DOWNS_AFTER_UP 1.2.1[is-downgrade,trusted-metadata]
+UPS_AFTER_UP NONE
+REFRESH good-d2 rc=0
+DOWNS_D2 1.2.0[is-downgrade,trusted-metadata]
+CMD downgrade-wrongkey fwupdmgr downgrade --assume-yes --no-reboot-check --no-unreported-check --no-metadata-check --no-remote-check --no-device-prompt 08d460be0f1f9f128413f816022a6439e0078018
+RUN downgrade-wrongkey rc=1 before=1.2.3 after=1.2.3 phases=0
+REFRESH good-d3 rc=0
+DOWNS_D3 1.2.1[is-downgrade,trusted-metadata]
+CMD downgrade-altered fwupdmgr downgrade --assume-yes --no-reboot-check --no-unreported-check --no-metadata-check --no-remote-check --no-device-prompt 08d460be0f1f9f128413f816022a6439e0078018
+RUN downgrade-altered rc=1 before=1.2.3 after=1.2.3 phases=0
+FAKE_VER_END 1.2.3
+DONE

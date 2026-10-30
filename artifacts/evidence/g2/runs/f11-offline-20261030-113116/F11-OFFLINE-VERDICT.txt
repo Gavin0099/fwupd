@@ -1,0 +1,34 @@
+PASS A0 private daemon ran all cases to DONE
+PASS A1 OnlyTrusted=true in the daemon configuration
+PASS A2 fake device starts at 1.2.2 (1.2.2)
+PASS A3 signed metadata d1 accepted (good-d1 rc=0)
+PASS E1a the only downgrade offered is 1.2.1 and it carries is-downgrade: 1.2.1[is-downgrade,trusted-metadata]
+PASS E1b the downgrade release carries trusted-metadata: 1.2.1[is-downgrade,trusted-metadata]
+PASS E1c the only upgrade offered is 1.2.3, not flagged as downgrade: 1.2.3[is-upgrade,trusted-metadata]
+PASS E1d both releases come from remote p34-test ([('1.2.3', 'p34-test'), ('1.2.1', 'p34-test')])
+PASS E2a install of the older 1.2.1 without the downgrade command: refused, no install phase, device stays 1.2.2 ({'rc': '1', 'before': '1.2.2', 'after': '1.2.2', 'phases': '0'})
+PASS E2b refused for the expected reason 'older than installed'
+INFO   E2: is package has not been validated, it may not work properly. | Downloading? | Downloading?: 100.0% | Decompressing?: 100.0% | Idle?: 100.0% | Specified firmware is older than installed '1.2.1 < 1.2.2'
+PASS E3a downgrade command: exit 0, 1.2.2 -> 1.2.1, install phases ran ({'rc': '0', 'before': '1.2.2', 'after': '1.2.1', 'phases': '3'})
+PASS E3b the remote http server served f09-fake-1.2.1.cab for the refused install and for the downgrade (3 GETs)
+PASS E3c the downgrade used the downgrade command: ['downgrade-ok fwupdmgr downgrade --assume-yes --no-reboot-check --no-unreported-check --no-metadata-check --no-remote-check --no-device-prompt 08d460be0f1f9f128413f816022a6439e0078018']
+PASS E3d no command of the run carried --force, --disable-ssl-strict, --allow-older, --allow-reinstall or --ignore-* (5 commands)
+PASS E3e the same release 1.2.1 is refused by the install command and accepted by the downgrade command (only the downgrade command adds ALLOW_OLDER; src/fu-cli.c fu_cli_downgrade, src/fu-release.c)
+INFO   E3 client output: ressing?: 4.9% | Writing?: 4.9% | Verifying?: 4.9% | Restarting device?: 4.9% | Restarting device?: 36.0% | Restarting device?: 36.9% | Waiting?: 36.9% | Waiting?: 39.0% | Waiting?: 39.8% | Waiting?: 99.0% | Waiting?: 100.0% | Idle?: 100.0%
+PASS E4a after the downgrade the remote offers 1.2.3 as the upgrade: 1.2.3[is-upgrade,trusted-metadata]
+PASS E4b at the lowest release no further downgrade is offered: NONE
+PASS E4c update back through the remote: 1.2.1 -> 1.2.3 ({'rc': '0', 'before': '1.2.1', 'after': '1.2.3', 'phases': '3'})
+PASS E4d at 1.2.3 the older 1.2.1 is again only a downgrade: 1.2.1[is-downgrade,trusted-metadata]
+PASS E5/6 downgrade-wrongkey: the engine offers 1.2.0 as the downgrade (1.2.0[is-downgrade,trusted-metadata])
+PASS E5/6 downgrade-wrongkey: refused before any install phase, device stays 1.2.3 ({'rc': '1', 'before': '1.2.3', 'after': '1.2.3', 'phases': '0'})
+PASS E5/6 downgrade-wrongkey: refused for the expected reason 'signature missing or not trusted'
+INFO   downgrade-wrongkey: rk properly. | Downloading? | Downloading?: 100.0% | Decompressing?: 100.0% | Idle?: 100.0% | firmware or metadata signature missing or not trusted; set OnlyTrusted=false in /tmp/f11/etc/fwupd/fwupd.conf ONLY if you are a firmware developer
+PASS E5/6 downgrade-altered: the engine offers 1.2.1 as the downgrade (1.2.1[is-downgrade,trusted-metadata])
+PASS E5/6 downgrade-altered: refused before any install phase, device stays 1.2.3 ({'rc': '1', 'before': '1.2.3', 'after': '1.2.3', 'phases': '0'})
+PASS E5/6 downgrade-altered: refused for the expected reason 'checksum invalid'
+INFO   downgrade-altered: en validated, it may not work properly. | Downloading? | Downloading?: 100.0% | checksum invalid, expected fae9af7b20027bf08e1c1eb1fe68f7dce382269367895738ed97bc7b2f02bba3 got 16ea00f30ffd9953299edb77fc83364dc081fb0ac0eee380c4a6af1d8ce4b49a
+PASS E5/6 end state of the fake device 1.2.3 (1.2.3)
+PASS E7 DOWNS_D1 shows no P34 version for the fake device (1.2.1[is-downgrade,trusted-metadata])
+PASS E7 UPS_D1 shows no P34 version for the fake device (1.2.3[is-upgrade,trusted-metadata])
+PASS E7 RELS_D1 shows no P34 version for the fake device (1.2.1[is-downgrade,trusted-metadata] 1.2.3[is-upgrade,trusted-metadata])
+RESULT PASS (0 failures)

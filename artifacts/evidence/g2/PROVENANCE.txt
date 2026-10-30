@@ -47,5 +47,16 @@ Added 2026-10-30 (F03/F07/F09 milestone)
 - F01-F09-ACCEPTANCE-SUMMARY.md, F11-1123-DAEMON-VERSION-CHANGE-PLAN.md and the added stop conditions in
   F07-SEQUENTIAL-UPDATE-SPEC.md: offline write-ups from recorded evidence; the F11 plan was not run and is not authorised.
 
+- runs/f11-offline-20261030-113116 (PASS) and g2-f11-offline.sh: offline fake-device downgrade test (container
+  fwupd-p40w-cleanbuild-20261022, no USB hardware, throw-away test cert; keys are not in this directory). Same fwupdmgr downgrade
+  flags as the planned real F11a command. It shows how the engine behaves; it is not a hardware result.
+
+- g2-f11a-daemon-downgrade-1123.sh: single-run 1123 downgrade 88.17 -> 88.10 through the signed test remote and a private daemon,
+  with cold-cycle verification. Only syntax, --preflight-only and preflight mutation checks were run. Real mode was never run and is
+  not authorised; it needs the owner's explicit one-time write authorisation.
+
+- F11-C05-UPPER-PAGE-ANALYSIS.md: offline analysis of the 0x10000-0x3ffff change seen at C05 (numbers re-measured from the dumps in
+  /home/gene/p34-payloads, which are not copied here). Cause not proven.
+
 Integrity: SHA256SUMS.workspace lists every file in this directory except itself.
 Everything here is evidence of what was run. It is not proof that the hubs update correctly.

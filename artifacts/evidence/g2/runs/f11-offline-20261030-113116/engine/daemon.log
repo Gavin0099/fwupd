@@ -1,0 +1,578 @@
+03:31:23.932 FuDebug              verbose to info (on console 0)
+03:31:23.932 FuQuirks             loading quirks from /tmp/f11/quirks
+03:31:23.933 FuQuirks             loading quirks from /tmp/f11/local/lib/fwupd/quirks.d
+03:31:23.988 FuConfig             fixing /tmp/f11/etc/fwupd/fwupd.conf from mode 0664 to 0640
+03:31:23.988 FuContext            failed to load smbios: SMBIOS tables not found at /sys/firmware/dmi/tables
+03:31:23.989 FuContext            failed to load fdt: cannot find /sys/firmware/fdt or override /tmp/f11/local/lib/fwupd/system.dtb
+03:31:23.990 FuContext            Failed to get block devices: failed to get system bus: Could not connect: No such file or directory
+03:31:23.991 FuRemoteList         loading remote from /tmp/f11/etc/fwupd/remotes.d/p34-test.conf
+03:31:23.992 FuRemoteList         enabled remotes: p34-test[0]
+03:31:24.445 FuEngine             client certificate now exists: nothing to do
+03:31:24.446 FuHistory            building initial database
+03:31:24.459 FuContext            added udev subsystem watch of hidraw
+03:31:24.460 FuEngine             ignoring: Error opening directory "/tmp/f11/local/lib/fwupd/local.d": No such file or directory
+03:31:24.460 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+03:31:24.463 FuEngine             failed to setup backend bluez: Could not connect: No such file or directory
+03:31:24.464 FuContext            added udev subsystem watch of i2c
+03:31:24.464 FuContext            added udev subsystem watch of usb
+03:31:24.465 FuContext            added udev subsystem watch of msr for plugin msr
+03:31:24.465 FuEngine             plugins disabled: uefi_capsule, acpi_dmar, acpi_facp, acpi_ivrs, algoltek_usb, algoltek_usbcr, amd_pmc, amd_gpu, analogix, android_boot, asus_hid, ata, aver_hid, bcm57xx, blestech_tp, bnr_dp, ccgx, ccgx_dmc, cfu, corsair, cpu, cros_ec, dell_dock, dell_kestrel, devlink, dfu, ebitdo, egis_moc, elan_ts, elantp, elanfp, elan_kbd, emmc, ep963x, fastboot, focal_fp, focal_touch, focal_moc, fpc, framework_qmk, fresco_pd, genesys_gl32xx, goodix_moc, goodixtp, gpio, himax_tp, hpi_cfu, huddly_usb, hughski_colorhug, ilitek_its, intel_amt, intel_cvs, igsc, intel_mchi, intel_me_pci, intel_mkhi, intel_usb4, iommu, jabra, jabra_file, jabra_gnp, kinetic_dp, legion_hid, legion_hid2, lenovo_accessory, lenovo_dock, linux_display, linux_sleep, linux_swap, linux_tainted, logitech_hidpp, logitech_bulkcontroller, logitech_rallysystem, logitech_scribe, logitech_tap, lxs_touch, mediatek_scaler, mtd, nordic_hid, novatek_ts, nvme, parade_lspcon, parade_usbhub, pci_bcr, pci_psp, pixart_rf, pixart_tp, qc_firehose, qc_s5gen2, qsi_dock, raydium_tp, realtek_alc408x, realtek_mst, rp_pico, rts54hub, starlabs_coreboot, steelseries, sunplus_camera, scsi, sunwinon_hid, synaptics_cape, synaptics_cxaudio, synaptics_mst, synaptics_prometheus, synaptics_rmi, synaptics_vmm9, system76_launch, telink_dfu, thelio_io, thunderbolt, ti_tps6598x, tpm, uefi_db, uefi_dbx, uefi_esrt, uefi_kek, uefi_pk, uefi_recovery, uf2, usi_dock, vli, wacom_raw, wacom_usb, wch_ch341a, wch_ch347, wistron_dock, xy_kbms
+03:31:24.466 FuContext            battery threshold now 10
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using amd_afc: AFC requires an AMD platform
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using amd_kria: only for aarch64
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using bios: system does not support UEFI
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using dell: firmware updating not supported: no structures with type de
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using hp_bios_cfg: unsupported manufacturer, got Intel(R) Client Systems
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using lenovo_thinklmi: unsupported manufacturer
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using linux_fwattr: Error opening directory "/sys/class/firmware-attributes": No such file or directory
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using linux_lockdown: Kernel doesn't offer lockdown support.
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using logind: failed to connect to logind: Could not connect: No such file or directory
+03:31:24.467 FuEngine             disabling plugin because: failed to startup using msr: missing kernel support
+03:31:24.468 FuEngine             disabling plugin because: failed to startup using powerd: failed to connect to powerd: Could not connect: No such file or directory
+03:31:24.468 FuEngine             disabling plugin because: failed to startup using redfish: no username and password specified, and no vendor quirk for 'ipmi-create-user'
+03:31:24.468 FuEngine             disabling plugin because: failed to startup using snap: not run as a snap and no snap FDE
+03:31:24.468 FuEngine             disabling plugin because: failed to startup using uefi_mok: /sys/firmware/efi/mok-variables/HSIStatus does not exist
+03:31:24.468 FuEngine             disabling plugin because: failed to startup using uefi_sbat: SecureBoot is not available
+03:31:24.468 FuEngine             disabling plugin because: failed to startup using upower: failed to connect to upower: Could not connect: No such file or directory
+03:31:24.469 FuEngine             disabling plugin because: failed to coldplug using acpi_phat: Failed to open file "/sys/firmware/acpi/tables/PHAT": No such file or directory
+03:31:24.469 FuEngine             disabling plugin because: failed to coldplug using acpi_sbom: Failed to open file "/sys/firmware/acpi/tables/SBOM": No such file or directory
+03:31:24.469 FuEngine             disabling plugin because: failed to coldplug using intel_me_smbios: no structures with type dd
+03:31:24.470 FuDeviceList         ::added 08d460be0f1f9f128413f816022a6439e0078018 [Integrated Webcam(TM)]
+03:31:24.471 FuDeviceList         ::added 8b7dd6e0677ccb26dd2102d04b20df0fc2001400 [SPI Flash]
+03:31:24.471 FuEngine             disabling plugin because: failed to coldplug using vbe: cannot find /sys/firmware/fdt or override /tmp/f11/local/lib/fwupd/system.dtb
+03:31:24.471 FuEngine             using plugins: genesys, test, test_ble
+03:31:24.510 FuEngine             resetting update motd timeout
+03:31:24.513 FuMain               using socket address: unix:path=/tmp/f11/f.sock
+03:31:24.514 FuMain               fwupd 2.2.1 ready for requests (locale (null))
+03:31:24.941 FuPluginLinuxLockdown failed to ensure attribute fix flags: missing executable grubby in PATH
+03:31:24.941 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Lockdown (from linux_lockdown) had unknown result
+03:31:24.941 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Tainted (from linux_tainted) had unknown result
+03:31:25.016 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:25.057 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:25.080 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:25.097 FuEngine             no existing valid keyrings: Failed to open file "/tmp/f11/local/lib/fwupd/metadata/p34-test/firmware.xml.gz": No such file or directory
+03:31:25.097 FuEngine             ignoring: Error opening directory "/tmp/f11/local/lib/fwupd/local.d": No such file or directory
+03:31:25.097 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+03:31:25.101 FuEngine             4 components now in silo
+03:31:25.102 FuEngine             resetting update motd timeout
+03:31:25.108 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:25.121 FuPluginLinuxLockdown failed to ensure attribute fix flags: missing executable grubby in PATH
+03:31:25.121 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Lockdown (from linux_lockdown) had unknown result
+03:31:25.121 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Tainted (from linux_tainted) had unknown result
+03:31:25.123 FuEngine             skipping writing HSI attrs to database as unchanged
+03:31:25.127 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:25.146 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:25.162 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:25.188 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:25.212 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:25.243 FuDeviceList         no replug or re-enumerate required
+03:31:25.245 FuCabinet            verified metadata firmware.metainfo.xml: 2
+03:31:25.245 FuCabinet            processing file: firmware.metainfo.xml
+03:31:25.245 FuCabinet            processing release: 1.2.1
+03:31:25.246 FuCabinet            verified payload firmware.bin
+03:31:25.247 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:26.269 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:26.295 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:26.324 FuDeviceList         no replug or re-enumerate required
+03:31:26.325 FuCabinet            verified metadata firmware.metainfo.xml: 2
+03:31:26.325 FuCabinet            processing file: firmware.metainfo.xml
+03:31:26.326 FuCabinet            processing release: 1.2.1
+03:31:26.326 FuCabinet            verified payload firmware.bin
+03:31:26.327 FuEngine             composite update 1: 08d460be0f1f9f128413f816022a6439e0078018 1.2.2->1.2.1 (n/a, order:0: priority:0)
+03:31:26.327 FuEngine             install phase now composite-prepare
+03:31:26.327 FuDeviceList         no replug or re-enumerate required
+03:31:26.327 FuEngine             failed to find CPU device
+03:31:26.327 FuEngine             failed to find CPU device
+03:31:26.393 FuEngine             install phase now prepare
+03:31:26.394 FuDeviceList         no replug or re-enumerate required
+03:31:26.394 FuEngine             prepare -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-busy
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.2
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:26
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:26.394 FuDeviceList         no replug or re-enumerate required
+03:31:26.395 FuDeviceList         no replug or re-enumerate required
+03:31:26.395 FuDeviceList         no replug or re-enumerate required
+03:31:26.395 FuEngine             install phase now detach
+03:31:26.395 FuDeviceList         no replug or re-enumerate required
+03:31:26.395 FuDeviceList         no replug or re-enumerate required
+03:31:26.395 FuEngine             detach -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-restart
+  Percentage:           1
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.2
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:26
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:26.395 FuDeviceList         no replug or re-enumerate required
+03:31:26.395 FuEngine             install phase now install
+03:31:26.395 FuDeviceList         no replug or re-enumerate required
+03:31:26.395 FuEngine             update -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-write
+  Percentage:           4
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.2
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:26
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:26.399 FuDeviceList         no replug or re-enumerate required
+03:31:26.399 FuEngine             install phase now attach
+03:31:26.399 FuDeviceList         no replug or re-enumerate required
+03:31:26.400 FuEngine             attach -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-restart
+  Percentage:           36
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.1
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:26
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-update:            0
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:26.400 FuDeviceList         no replug or re-enumerate required
+03:31:26.400 FuEngine             install phase now reload
+03:31:26.400 FuDeviceList         no replug or re-enumerate required
+03:31:26.400 FuEngine             reload -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-busy
+  Percentage:           39
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.1
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:26
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            0
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:26.401 FuDeviceList         no replug or re-enumerate required
+03:31:26.401 FuDeviceList         no replug or re-enumerate required
+03:31:26.407 FuEngine             install phase now cleanup
+03:31:26.407 FuDeviceList         no replug or re-enumerate required
+03:31:26.407 FuEngine             cleanup -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-busy
+  Percentage:           99
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                updatable|supported|can-verify|can-verify-image|unsigned-payload|can-emulation-tag
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.1
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:26
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            0
+  PrivateFlags:         ignore-system-power,registered
+
+03:31:26.407 FuDeviceList         no replug or re-enumerate required
+03:31:26.407 FuEngine             updating 08d460be0f1f9f128413f816022a6439e0078018 [Integrated Webcam(TM)] took 0.013857 seconds
+03:31:26.458 FuEngine             system acquiesced after 50ms
+03:31:26.458 FuEngine             install phase now composite-cleanup
+03:31:26.458 FuDeviceList         no replug or re-enumerate required
+03:31:26.458 FuEngine             install phase now setup
+03:31:26.459 FuEngine             resetting update motd timeout
+03:31:26.466 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:27.491 FuPluginLinuxLockdown failed to ensure attribute fix flags: missing executable grubby in PATH
+03:31:27.491 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Lockdown (from linux_lockdown) had unknown result
+03:31:27.491 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Tainted (from linux_tainted) had unknown result
+03:31:27.493 FuEngine             skipping writing HSI attrs to database as unchanged
+03:31:27.498 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:27.522 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:27.547 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:27.574 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:27.603 FuDeviceList         no replug or re-enumerate required
+03:31:27.604 FuCabinet            verified metadata firmware.metainfo.xml: 2
+03:31:27.604 FuCabinet            processing file: firmware.metainfo.xml
+03:31:27.604 FuCabinet            processing release: 1.2.3
+03:31:27.605 FuCabinet            verified payload firmware.bin
+03:31:27.605 FuEngine             composite update 1: 08d460be0f1f9f128413f816022a6439e0078018 1.2.1->1.2.3 (n/a, order:0: priority:0)
+03:31:27.605 FuEngine             install phase now composite-prepare
+03:31:27.605 FuDeviceList         no replug or re-enumerate required
+03:31:27.605 FuEngine             failed to find CPU device
+03:31:27.605 FuEngine             failed to find CPU device
+03:31:27.676 FuEngine             install phase now prepare
+03:31:27.677 FuDeviceList         no replug or re-enumerate required
+03:31:27.677 FuEngine             prepare -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-busy
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.1
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            0
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.677 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuEngine             install phase now detach
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuEngine             detach -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-restart
+  Percentage:           1
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.1
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            0
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.678 FuEngine             install phase now install
+03:31:27.678 FuDeviceList         no replug or re-enumerate required
+03:31:27.679 FuEngine             update -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-write
+  Percentage:           4
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.1
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            0
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.682 FuDeviceList         no replug or re-enumerate required
+03:31:27.683 FuEngine             install phase now attach
+03:31:27.683 FuDeviceList         no replug or re-enumerate required
+03:31:27.683 FuEngine             attach -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-restart
+  Percentage:           36
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.3
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            0
+  nr-update:            1
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.683 FuDeviceList         no replug or re-enumerate required
+03:31:27.683 FuEngine             install phase now reload
+03:31:27.683 FuDeviceList         no replug or re-enumerate required
+03:31:27.683 FuEngine             reload -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-busy
+  Percentage:           39
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                supported|can-verify|can-verify-image|updatable-hidden|unsigned-payload|can-emulation-tag
+  Problems:             update-in-progress
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.3
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            1
+  nr-update:            1
+  PrivateFlags:         ignore-system-power,registered
+  Inhibit:              [update-in-progress] An update is in progress
+
+03:31:27.684 FuDeviceList         no replug or re-enumerate required
+03:31:27.684 FuDeviceList         no replug or re-enumerate required
+03:31:27.689 FuEngine             install phase now cleanup
+03:31:27.689 FuDeviceList         no replug or re-enumerate required
+03:31:27.689 FuEngine             cleanup -> FuTestDevice:
+  DeviceId:             08d460be0f1f9f128413f816022a6439e0078018
+  Name:                 Integrated Webcam(TM)
+  Status:               device-busy
+  Percentage:           99
+  Guid:                 b585990a-003e-5270-89d5-3705a17f9a43
+  Summary:              Fake webcam
+  Plugin:               test
+  Protocol:             com.acme.test
+  Flags:                updatable|supported|can-verify|can-verify-image|unsigned-payload|can-emulation-tag
+  RequestFlags:         allow-generic-message
+  Vendor:               ACME Corp.
+  VendorId:             USB:0x046D
+  Version:              1.2.3
+  VersionLowest:        1.2.0
+  VersionBootloader:    0.1.2
+  VersionFormat:        triplet
+  Icon:                 camera-web
+  Created:              2026-10-30 03:31:24
+  Modified:             2026-10-30 03:31:27
+  UpdateState:          success
+  InstanceId[vi,qu]:    b585990a-003e-5270-89d5-3705a17f9a43
+  AcquiesceDelay:       50
+  Order:                0
+  BestDevice:           /dev/urandom
+  nr-attach:            1
+  nr-update:            1
+  PrivateFlags:         ignore-system-power,registered
+
+03:31:27.690 FuDeviceList         no replug or re-enumerate required
+03:31:27.690 FuEngine             updating 08d460be0f1f9f128413f816022a6439e0078018 [Integrated Webcam(TM)] took 0.013518 seconds
+03:31:27.740 FuEngine             system acquiesced after 50ms
+03:31:27.740 FuEngine             install phase now composite-cleanup
+03:31:27.740 FuDeviceList         no replug or re-enumerate required
+03:31:27.740 FuEngine             install phase now setup
+03:31:27.741 FuEngine             resetting update motd timeout
+03:31:27.747 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:28.115 FuRemoteList         /tmp/f11/local/lib/fwupd/metadata/p34-test/firmware.xml.gz changed, reloading all remotes
+03:31:28.116 FuRemoteList         loading remote from /tmp/f11/etc/fwupd/remotes.d/p34-test.conf
+03:31:28.116 FuRemoteList         enabled remotes: p34-test[0]
+03:31:28.116 FuEngine             ignoring: Error opening directory "/tmp/f11/local/lib/fwupd/local.d": No such file or directory
+03:31:28.116 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+03:31:28.117 FuEngine             4 components now in silo
+03:31:28.118 FuEngine             resetting update motd timeout
+03:31:28.772 FuPluginLinuxLockdown failed to ensure attribute fix flags: missing executable grubby in PATH
+03:31:28.772 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Lockdown (from linux_lockdown) had unknown result
+03:31:28.772 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Tainted (from linux_tainted) had unknown result
+03:31:28.774 FuEngine             skipping writing HSI attrs to database as unchanged
+03:31:28.778 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:28.803 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:28.829 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:28.855 FuEngine             timestamp increased, so no rollback
+03:31:28.926 FuEngine             ignoring: Error opening directory "/tmp/f11/local/lib/fwupd/local.d": No such file or directory
+03:31:28.926 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+03:31:28.932 FuEngine             4 components now in silo
+03:31:28.933 FuEngine             resetting update motd timeout
+03:31:28.938 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:28.955 FuRemoteList         /tmp/f11/local/lib/fwupd/metadata/p34-test/firmware.xml.gz.ONJ6X3 changed, reloading all remotes
+03:31:28.956 FuRemoteList         loading remote from /tmp/f11/etc/fwupd/remotes.d/p34-test.conf
+03:31:28.956 FuRemoteList         enabled remotes: p34-test[0]
+03:31:28.956 FuEngine             ignoring: Error opening directory "/tmp/f11/local/lib/fwupd/local.d": No such file or directory
+03:31:28.956 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+03:31:28.957 FuEngine             4 components now in silo
+03:31:28.958 FuEngine             resetting update motd timeout
+03:31:28.966 FuPluginLinuxLockdown failed to ensure attribute fix flags: missing executable grubby in PATH
+03:31:28.966 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Lockdown (from linux_lockdown) had unknown result
+03:31:28.966 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Tainted (from linux_tainted) had unknown result
+03:31:28.970 FuEngine             skipping writing HSI attrs to database as unchanged
+03:31:28.976 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:29.003 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:29.032 FuDeviceList         no replug or re-enumerate required
+03:31:29.033 FuCabinet            failed to verify firmware.metainfo.xml: signatures were required, but none verified
+03:31:29.033 FuCabinet            processing file: firmware.metainfo.xml
+03:31:29.033 FuCabinet            processing release: 1.2.0
+03:31:29.034 FuCabinet            failed to verify payload firmware.bin: failed to verify item: signatures were required, but none verified
+03:31:29.035 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:30.063 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:30.090 FuEngine             timestamp increased, so no rollback
+03:31:30.161 FuEngine             ignoring: Error opening directory "/tmp/f11/local/lib/fwupd/local.d": No such file or directory
+03:31:30.162 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+03:31:30.166 FuEngine             4 components now in silo
+03:31:30.168 FuEngine             resetting update motd timeout
+03:31:30.173 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:30.190 FuRemoteList         /tmp/f11/local/lib/fwupd/metadata/p34-test/firmware.xml.gz.7VI1X3 changed, reloading all remotes
+03:31:30.191 FuRemoteList         loading remote from /tmp/f11/etc/fwupd/remotes.d/p34-test.conf
+03:31:30.191 FuRemoteList         enabled remotes: p34-test[0]
+03:31:30.191 FuEngine             ignoring: Error opening directory "/tmp/f11/local/lib/fwupd/local.d": No such file or directory
+03:31:30.191 FuEngine             ignoring: Error opening directory "/usr/local/share/fwupd/local.d": No such file or directory
+03:31:30.192 FuEngine             4 components now in silo
+03:31:30.194 FuEngine             resetting update motd timeout
+03:31:30.200 FuPluginLinuxLockdown failed to ensure attribute fix flags: missing executable grubby in PATH
+03:31:30.201 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Lockdown (from linux_lockdown) had unknown result
+03:31:30.201 FuEngine             HSI attribute org.fwupd.hsi.Kernel.Tainted (from linux_tainted) had unknown result
+03:31:30.204 FuEngine             skipping writing HSI attrs to database as unchanged
+03:31:30.210 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:30.238 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:30.266 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:31.294 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:31.319 FuMain               client connection closed: Underlying GIOStream returned 0 bytes on an async read
+03:31:31.329 FuMain               Received SIGTERM
