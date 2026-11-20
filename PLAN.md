@@ -2,7 +2,7 @@
 <!-- governance-baseline: overridable -->
 <!-- baseline_version: 1.0.0 -->
 
-> **最後更新**: 2026-10-29
+> **最後更新**: 2026-11-20
 > **Owner**: fwupd maintainers
 > **Freshness**: Sprint (7d)
 
