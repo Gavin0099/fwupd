@@ -5,12 +5,12 @@
   "tool_mode": "apply",
   "repo_root": "/home/gene/proj/fwupd-p40w",
   "framework_root": "/home/gene/proj/fwupd-p40w/ai-governance-framework",
-  "framework_before": "1bee2d31be5a9f94a8a2e48bbed85cbe604f42ed",
+  "framework_before": "170a00afb281c284dab360b08328649234058a18",
   "framework_after": "170a00afb281c284dab360b08328649234058a18",
   "lock_adopted_commit": "170a00afb281c284dab360b08328649234058a18",
   "lock_matches_checkout": true,
-  "update_status": "failed",
-  "generated_at_utc": "2026-11-20T07:38:01Z",
+  "update_status": "already_current",
+  "generated_at_utc": "2026-11-20T07:38:30Z",
   "claim_boundary": [
     "receipt is review evidence, not proof",
     "no fetch truth is implied unless explicitly recorded",
@@ -31,8 +31,5 @@
     "target_fresh_upstream_verified": true,
     "target_claim_boundary": "fresh upstream target verified; already_current/updated claims are allowed",
     "target_head": "170a00afb281c284dab360b08328649234058a18"
-  },
-  "warnings": [
-    "git -C /home/gene/proj/fwupd-p40w commit -m chore(governance): update ai-governance-framework submodule to 170a00a failed: [governance] memory workflow advisory: report-only warnings detected\n  run: python -m governance_tools.memory_workflow --check --repo . --run-guard\n  warning_codes=test_evidence_artifact_metadata_missing\n  completion_claim_allowed=True\n  note: pre-commit advisory only; commit is not blocked by this check\n\n[governance] manual update advisory: governed update evidence is incomplete\n  signal: lock_vs_checkout_mismatch\n  lock_consistency: inconsistent\n  update_receipt_status: present\n  touched_update_paths:\n    - ai-governance-framework\n    - governance/.update-receipt.json\n    - governance/framework.lock.json\n  reasons:\n    - update-related paths changed while lock_consistency is not consistent\n    - framework lock and checkout are not consistent\n    - framework lock change includes a staged update receipt\n    - lock_file_dirty=true\n    - lock_adopted_commit=170a00afb281c284dab360b08328649234058a18\n    - framework_head=170a00afb281c284dab360b08328649234058a18\n    - no fetch was performed; this is a local lock-vs-checkout comparison\n    - working-tree lock matches checkout HEAD but is not committed\n  recommended_action: If this is a manual update, report manual_update and do not claim completed/latest/full adoption. To complete a governed update, run the updater/F-7 path and relay the human_readable_adoption_summary table.\n  cannot_claim:\n    - framework lock matches checked-out framework commit\n    - governed updater/F-7 path was used\n    - full governance adoption\n    - hook/CI enforcement\n  note: advisory only; commit is not blocked by this check\n\n🔴 [governance] PLAN.md 嚴重過期：已 22d 未更新（臨界值: 14d）\n   計畫可能已失效，請更新後再 commit：\n\n   1. 更新 PLAN.md 的「最後更新」欄位（格式: YYYY-MM-DD）\n   2. 更新「本週聚焦」或「變更歷史」\n   3. git add PLAN.md && git commit\n\n   如需跳過此檢查（不建議）: git commit --no-verify"
-  ]
+  }
 }
