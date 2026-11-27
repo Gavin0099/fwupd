@@ -50,7 +50,7 @@ default_load: always
 先輸出並確認：
 
 ```text
-LANG  = C | C++ | C# | ObjC | Swift | JS | Python | Verilog | SystemVerilog
+LANG  = C | C++ | C# | ObjC | Swift | JS | Python | Verilog | SystemVerilog | GDScript
 LEVEL = L0 | L1 | L2
 SCOPE = feature | refactor | bugfix | I/O | tooling | review | governance | kernel-driver
 ```
@@ -179,7 +179,7 @@ SESSION  = <YYYY-MM-DD-NN>  # optional; required when AGENT_ID is present
 ```
 
 欄位規則：
-- `LANG`: 取自 `C | C++ | C# | ObjC | Swift | JS | Python | Verilog | SystemVerilog`。
+- `LANG`: 取自 `C | C++ | C# | ObjC | Swift | JS | Python | Verilog | SystemVerilog | GDScript`。
   單一語言直接填該值；跨語言任務以逗號分隔，每個元素都必須是上列值之一（例：`C, C++`）。
   不得把多個語言寫成單一 token（例：`C/C++`）：`/` 已是 `SCOPE` 的 `I/O` 值的一部分，
   在同一個 block 內不能再兼作清單分隔符。分隔符與 `LOADED` 一致。
@@ -288,7 +288,8 @@ Agent 輸出應以 **繁體中文** 為主；只有 source code 或必要 techni
 
 ### 4.2 Visual Protocol
 
-- 以 **[Decision Summary]** 開頭
+- 回報的開頭形式由 `RESPONSE_ENVELOPE_CONTRACT.md` 決定：完成與部分完成的回報，前三行依序是「結果／原因／下一步」；診斷、審查與概念解釋，採該契約允許的形式。
+- 不要求每則回覆以 `[Decision Summary]` 開頭；它仍可作為審查報告中的區段名稱。
 - 對風險、決策、stop condition 使用 **粗體**
 - 只有當表格比 prose 更清楚時才用表格
 
