@@ -522,6 +522,8 @@ def run_lifecycle_event(
     event_type: str,
     surface: str,
     dry_run: bool = False,
+    enable_memory_delivery: bool = False,
+    memory_delivery_max_chars: int = 600,
 ) -> dict[str, Any]:
     normalized = normalize_lifecycle_payload(
         payload,
@@ -578,6 +580,40 @@ def run_lifecycle_event(
                if envelope.get("binding_reason") else {}),
         }
         result.update(_session_id_context(result, verified_provider=envelope.get("verified_provider")))
+        if enable_memory_delivery and result.get("ok"):
+            # Optional delivery never runs before mandatory identity binding succeeds.
+            try:
+                from runtime_hooks.core.memory_delivery import build_memory_delivery, format_platform_envelope
+
+                delivery = build_memory_delivery(
+                    normalized["project_root"], session_id=None,
+                    max_chars=memory_delivery_max_chars,
+                )
+                platform = "vscode_copilot" if normalized["surface"] == "vscode" else "copilot_cli"
+                memory_envelope = format_platform_envelope(delivery, platform)
+                context = memory_envelope.get("additionalContext", "")
+                inject = delivery["inject"] is True and bool(context)
+                source = delivery.get("source") or next(
+                    (line[len("source: "):] for line in delivery.get("payload", "").splitlines()
+                     if line.startswith("source: ")), None,
+                )
+                result["memory_delivery"] = {
+                    "inject": inject,
+                    "reason": "empty_envelope" if delivery["inject"] is True and not context else delivery["reason"],
+                    "source": source,
+                    "self_cost": delivery.get("self_cost", delivery.get("telemetry", {})),
+                }
+                if inject:
+                    existing_context = result.get("additionalContext")
+                    result["additionalContext"] = (
+                        existing_context + "\n\n" + context if existing_context else context
+                    )
+            except Exception as exc:
+                # Fail closed to the original read flow without changing lifecycle success.
+                result["memory_delivery"] = {
+                    "inject": False, "reason": f"unexpected_error:{type(exc).__name__}",
+                    "source": None, "self_cost": {},
+                }
         return result
 
     prepared = _prepared_session_end(normalized, framework_root)
@@ -625,6 +661,11 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Normalize and resolve the payload without writing an envelope or invoking session_end.",
     )
+    parser.add_argument(
+        "--enable-memory-delivery", action="store_true",
+        help="Deliver verified memory context (also enabled by AI_GOVERNANCE_ENABLE_MEMORY_DELIVERY=1)",
+    )
+    parser.add_argument("--memory-delivery-max-chars", type=int, default=600)
     return parser
 
 
@@ -678,6 +719,9 @@ def main(argv: Sequence[str] | None = None) -> int:
             event_type=args.event_type,
             surface=args.surface,
             dry_run=args.dry_run,
+            enable_memory_delivery=(args.enable_memory_delivery
+                                    or os.environ.get("AI_GOVERNANCE_ENABLE_MEMORY_DELIVERY") == "1"),
+            memory_delivery_max_chars=args.memory_delivery_max_chars,
         )
     except Exception as exc:  # noqa: BLE001
         result = {
