@@ -2,7 +2,7 @@
   "version": 1,
   "files": {
     ".github/hooks/ai-governance-copilot.json": "f1e621b216c37f11d9897ad333ab643a5d54f453b7c78fda3c838c4761659c68",
-    ".github/hooks/ai-governance-lifecycle.py": "bf95813a8ce46f770262c9fe085f9385f68adb15a67ab483448ddde8b44ca6de",
+    ".github/hooks/ai-governance-lifecycle.py": "1888619e11547ee549f697002b0eb800b48260fa6879071a0e14bdcdc6d8ff7d",
     ".github/hooks/ai-governance-vscode.json": "38c55dc51b2a2a6dcaa8f6817bd993bb8dcfca3e1dc5c7c15eb303330e8ed445"
   }
 }

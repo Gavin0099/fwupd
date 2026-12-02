@@ -16,3 +16,4 @@ evidence_roots:
   - artifacts
   - memory/evidence
 validators:
+  - governance/validators/genesys_quirk_safety_validator.py

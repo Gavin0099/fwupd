@@ -121,6 +121,11 @@ def _git_hook_config_path(project_root: Path) -> Path | None:
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
         check=False,
+        # The copied bridge has no framework imports yet. Discover it with no
+        # inherited Git settings, then validate the original environment before
+        # lifecycle dispatch below. Never sanitize an unsafe setting into trust.
+        env={key: value for key, value in os.environ.items()
+             if not key.upper().startswith("GIT_")},
     )
     raw_path = (completed.stdout or "").strip()
     if completed.returncode != 0 or not raw_path:
@@ -129,6 +134,18 @@ def _git_hook_config_path(project_root: Path) -> Path | None:
     if not path.is_absolute():
         path = project_root / path
     return path.resolve()
+
+
+def _isolated_child_environment() -> dict[str, str]:
+    # A copied bridge can target a framework older than the Git-env validator.
+    # With no Git settings there is nothing to validate; preserve that legacy
+    # path. Any Git setting still requires the complete validator, fail-closed.
+    environment = dict(os.environ)
+    if not any(key.upper().startswith("GIT_") for key in environment):
+        return environment
+    from runtime_hooks.core._git_environment import isolated_git_environment
+
+    return isolated_git_environment()
 
 
 def resolve_framework_root(project_root: Path) -> Path:
@@ -188,6 +205,7 @@ def _require_installed_root(project_root: Path, installed_root: Path) -> None:
         ["git", "-C", str(project_root), "rev-parse", "--show-toplevel"],
         text=True, encoding="utf-8", errors="replace",
         stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=False, timeout=5,
+        env=_isolated_child_environment(),
     )
     toplevel = (completed.stdout or "").strip()
     expected = os.path.normcase(str(installed_root.resolve()))
@@ -332,6 +350,7 @@ def _protected_closeout(root: Path, sid: str, transcript: Path | None, framework
     completed = subprocess.run(
         command, input=json.dumps({"session_id": sid, "transcript_path": str(transcript) if transcript else None}),
         capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600,
+        env=_isolated_child_environment(),
     )
     try:
         entry = json.loads(completed.stdout) if completed.stdout.strip() else {}
@@ -376,8 +395,8 @@ def _prepared_session_end(normalized: dict[str, Any], framework_root: Path) -> d
     through the protected entry; the direct session_end hook never produces release proof
     and would leave the owner OWNED. The transcript is the runtime's own record of the
     session (session-state/<id>/events.jsonl) when the payload names none; the entry
-    validates it exactly as for VS Code. None means no prepared candidate: the existing
-    session_end path runs unchanged.
+    validates it exactly as for VS Code. None leaves dispatch to the unprepared
+    session-end handling; only CLI sessions retain the legacy closeout path.
     """
     root = normalized["project_root"]
     sid = normalized["session_id"]
@@ -398,6 +417,32 @@ def _prepared_session_end(normalized: dict[str, Any], framework_root: Path) -> d
     if transcript is None:
         transcript = copilot_session_state.session_state_dir(sid) / "events.jsonl"
     return _protected_closeout(root, sid, transcript, framework_root)
+
+
+def _is_unprepared_vscode_end(normalized: dict[str, Any], *, surface: str) -> bool:
+    if normalized["surface"] == "vscode":
+        return True
+
+    from runtime_hooks.core._canonical_closeout import read_session_envelope
+
+    sid = normalized["session_id"]
+    envelope = read_session_envelope(sid, normalized["project_root"]) or {}
+    provider = envelope.get("provider")
+    if provider in COPILOT_PROVIDERS or surface != "auto":
+        return provider == VSCODE_PROVIDER
+
+    # The shared hook can receive a VS Code event before any valid session
+    # envelope exists. Runtime identity can select the no-write route.
+    try:
+        from governance_tools.copilot_session_state import provider_for_session
+    except ModuleNotFoundError as exc:
+        if exc.name != _SESSION_STATE_MODULE:
+            raise
+        return False
+    try:
+        return provider_for_session(sid) == VSCODE_PROVIDER
+    except ValueError:
+        return False
 
 
 def _session_id_context(result: dict[str, Any], *, verified_provider: str | None) -> dict[str, Any]:
@@ -552,6 +597,8 @@ def run_lifecycle_event(
             "would_invoke_session_end": event_type == "session_end",
         }
 
+    _isolated_child_environment()  # Reject unsafe host settings before any lifecycle writes.
+
     if event_type == "agent_stop":
         return {**common, **_agent_stop(normalized, framework_root)}
 
@@ -629,6 +676,9 @@ def run_lifecycle_event(
             "status": "turn_stop_ignored",
             "hook_event_name": normalized["hook_event_name"],
         }
+
+    if _is_unprepared_vscode_end(normalized, surface=surface):
+        return {**common, "ok": True, "status": "no_prepared_candidate"}
 
     result = _run_session_end(
         normalized["project_root"],

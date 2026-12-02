@@ -110,8 +110,9 @@ the §6.1 alias schema.
 
 ### 2.2.1 Context Reset / Compaction Recovery
 
-After a context reset/compaction, reload `governance/SYSTEM_PROMPT.md` before any
-`[Governance Contract]` output; this is mandatory before emitting a new contract.
+After a context reset, compaction, or native resume, verify the current Git
+worktree against the authorized task and reload `governance/SYSTEM_PROMPT.md` before
+any `[Governance Contract]` output. This is mandatory before emitting a new contract.
 Do not reuse the prior contract or infer `LOADED` from a summary. If the canonical
 document cannot be loaded, emit `[Governance Contract: UNAVAILABLE]` as specified
 by the entry surface; do not claim it was read.
@@ -122,6 +123,15 @@ without full historical logs. Subagents re-anchor to the explicit brief and
 confirm its PLAN boundary; obtain missing state from the parent or the scoped
 current files. This restores context, not authorization. Continuity history
 remains conditional under §2.2, not an automatic recovery read set.
+
+Before emitting a full `[Governance Contract]` or acting, complete the
+re-anchoring for your role and the §2.7 memory pressure check. Use the measured
+counts in `PRESSURE`.
+
+Before acting, confirm the task boundary and next step with the current sources
+for your role. If a saved conversation is stale, belongs to a different worktree,
+or conflicts with current verified sources, recover from the current sources.
+Obtain the current brief if the authorized scope cannot be verified.
 
 ### 2.3 Pre-Exploration Gate
 
@@ -287,7 +297,7 @@ repo-local governance 真相應維持單一邊界，不應讓 workspace 層、ad
 
 | Tier | Document | Condition |
 |---|---|---|
-| 0 | `SYSTEM_PROMPT.md` | Every conversation; inherited loaded context may be reused, but reset/compaction requires reload (§2.2.1) |
+| 0 | `SYSTEM_PROMPT.md` | Every conversation. Inherited loaded context may be reused unless §2.2.1 requires a recovery reload. |
 | 0 | `PLAN.md` | Main Session when present; subagents use the brief's current boundary, read for scoped work or missing/stale/conflicting boundary; recovery re-verifies it (§2.2.1) |
 | 1 | `AGENT.md` | L1/L2 engineering tasks; L0 only for task scope or escalation |
 | 1 | `ARCHITECTURE.md` | New features, refactors, boundary changes, or L2 critical work |

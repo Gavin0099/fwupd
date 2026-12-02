@@ -1,8 +1,8 @@
 {
   "framework_repo": "https://github.com/Gavin0099/ai-governance-framework.git",
   "adopted_release": "1.3.0",
-  "adopted_commit": "2c46f947abba0aff85d01ff9780c4ae9e58f16f9",
+  "adopted_commit": "ba30e2bcde833aa8b1dc1d137d809a1fa9b13d4f",
   "framework_interface_version": "1",
   "framework_compatible": ">=1.0.0,<2.0.0",
-  "updated_at": "2026-11-30T02:21:46.013460+00:00"
+  "updated_at": "2026-12-02T08:59:56.318555+00:00"
 }
