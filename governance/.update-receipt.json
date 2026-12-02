@@ -5,12 +5,12 @@
   "tool_mode": "apply",
   "repo_root": "/home/gene/proj/fwupd-p40w",
   "framework_root": "/home/gene/proj/fwupd-p40w/ai-governance-framework",
-  "framework_before": "2c46f947abba0aff85d01ff9780c4ae9e58f16f9",
-  "framework_after": "ba30e2bcde833aa8b1dc1d137d809a1fa9b13d4f",
-  "lock_adopted_commit": "ba30e2bcde833aa8b1dc1d137d809a1fa9b13d4f",
+  "framework_before": "ba30e2bcde833aa8b1dc1d137d809a1fa9b13d4f",
+  "framework_after": "cd664684dc4f6eb4c0be973ef3920a089e54392d",
+  "lock_adopted_commit": "cd664684dc4f6eb4c0be973ef3920a089e54392d",
   "lock_matches_checkout": true,
   "update_status": "partially_updated",
-  "generated_at_utc": "2026-12-02T08:59:56Z",
+  "generated_at_utc": "2026-12-02T11:05:00Z",
   "claim_boundary": [
     "receipt is review evidence, not proof",
     "no fetch truth is implied unless explicitly recorded",
@@ -30,6 +30,6 @@
     "target_source": "fresh_remote_fetch_head",
     "target_fresh_upstream_verified": true,
     "target_claim_boundary": "fresh upstream target verified; already_current/updated claims are allowed",
-    "target_head": "ba30e2bcde833aa8b1dc1d137d809a1fa9b13d4f"
+    "target_head": "cd664684dc4f6eb4c0be973ef3920a089e54392d"
   }
 }
