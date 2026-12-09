@@ -73,7 +73,11 @@ Deriving a new run from an existing script (verified recipe, F05/F04 to F10): `s
 - check whether the start state really changed: compare the sha of the post-run dump with the previous start-state dump. A same-version rewrite leaves the flash identical, so `BACKUP` and `BACKUP_SHA` stay.
 - Do not start the new script's non-readonly modes. Hand the commands to the owner.
 
-For a different version (upgrade or downgrade), the same-version script is not enough: the expected post-write flash, bank rule (`check_update_bank`, `check_bank_runs_target` for GL3525) and `--allow-older` handling differ. Use `g2-c06-cab-1122.sh` (downgrade) as the model.
+For a different version (upgrade or downgrade), the same-version script is not enough: the expected post-write flash, dual-bank safety invariants, and `--allow-older` handling differ. Verify by **observable behavior** rather than hardcoded C function names (which may change during upstream refactors):
+- GL3525 higher-version downgrade refusal (when both banks hold a valid newer version, refuse before erase/write rather than writing an unbootable older image).
+- GL3523 Bank 1→Bank 2 backup preservation (ensure `BACKUP_HUB_BANK1` is preserved across multi-`fw_type` loops in `prepare()` and actually backed up before Bank 1 erase).
+- Sole checksum-valid bank protection and fail-closed behavior on `UNKNOWN`/invalid running bank.
+Use `g2-c06-cab-1122.sh` (downgrade) as the model.
 
 ## L5: LVFS-type remote and metadata
 
@@ -82,6 +86,18 @@ For a different version (upgrade or downgrade), the same-version script is not e
 3. First test with the fwupd test-plugin fake GUID (`b585990a-003e-5270-89d5-3705a17f9a43`) in the container.
 4. Then a read-only host check that maps the real P34 GUIDs to the right releases and offers nothing to the wrong hub. No write.
 5. Not covered by a test remote: real LVFS release signing.
+
+## S15 P0 safety gates and upstream baseline
+
+Upstream P34WD-40 support merged in `fwupd/fwupd#11477` (`dec534bc9` / merge `ecb604a29`, 2026-12-08); full history, PR lineage, and lessons live in [2026-12-p34-upstream-retrospective.md](../../../docs/retrospectives/2026-12-p34-upstream-retrospective.md).
+
+Before any upstream push or release claim on a P34 code change, run the four P0 safety gates (`artifacts/s15-hw/run-s15-safety-gates.sh`, bound to `SHA256SUMS.<sha>`) plus the 3-hub composite update (`L3 -> L2 -> L1` with shared `CompositeId`, `artifacts/s15-hw/run-s15-regression.sh`):
+1. **Gate 1 (`verify-project`):** Mismatched `PROJECT` payload (`L30` on `L20`) rejected before write.
+2. **Gate 2 (Parent GUID `<requires depth="1">`):** Mismatched parent GUID rejected before `prepare`.
+3. **Gate 3 (Missing HID proxy):** Overridden proxy PID fails closed (`no suitable HID proxy`) without exposing the hub as updatable.
+4. **Gate 4 (GL3525 unbootable downgrade):** `86.24 -> 86.17 --allow-older` rejected in `check_firmware()` before `write_firmware()`. Note: `prepare()` still enters ISP to read bank versions, so never claim "zero ISP"; do not rely solely on log-string absence (`! failed to write-firmware`, `! erase_flash|write_flash`) or unchanged sysfs `bcdDevice` as standalone proof of zero flash modification — combine execution-phase trace, communication/capture evidence when available, and post-check device state, and disclose remaining evidence limits.
+
+Known pending items (never claim as verified until executed): P40 physical hardware compatibility, L1 cross-version upgrade, dual-identical-P34 simultaneous attachment, full 3-hub emulation replay, and LVFS release E2E.
 
 ## Reporting
 
